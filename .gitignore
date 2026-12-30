@@ -1,0 +1,22 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# OS / Editor / Temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+
+# Local secrets (NEVER commit API keys or auth tokens)
+.env
+.env.local
+*.secret.json
+
+# Raw heavy binaries (keep PDFs in parent workspace, keep distilled knowledge & scripts in repo)
+*.pdf

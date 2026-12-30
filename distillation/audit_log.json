@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-30T16:28:00Z",
+  "chief_architect": "Antigravity (Gemini Neon)",
+  "primary_execution_engine": "OpenAI Codex (gpt-6.3-astra)",
+  "fallback_engine": "DeepSeek (deepseek-v4-pro)",
+  "fallback_triggered_during_build": false,
+  "corpus_summary": {
+    "total_pdfs": 258,
+    "total_pages": 4887,
+    "total_body_words": 2271561,
+    "unique_journals": 52,
+    "q1_papers": 236,
+    "q2_papers": 22,
+    "publication_years": {
+      "2024": 141,
+      "2025": 98,
+      "2026": 19
+    },
+    "pdf_to_md_converted": 258,
+    "pdf_to_md_failures": 0,
+    "probable_supplements_flagged": 15,
+    "primary_non_supplement_papers": 243
+  },
+  "phases": [
+    {
+      "phase": "01_quota_orchestrator",
+      "engine": "gpt-6.3-astra",
+      "audit_status": "AUDIT_PASSED",
+      "outputs": [
+        "scripts/codex_quota_orchestrator.py",
+        "scripts/watch_codex_quota.ps1",
+        "state/pipeline_state.json"
+      ],
+      "verification": "py_compile PASS, init-state PASS, offline 4-transition selftest PASS, PowerShell 5.1 -Status PASS"
+    },
+    {
+      "phase": "02_pdf_to_md_and_quantitative_mining",
+      "engine": "gpt-6.3-astra",
+      "audit_status": "AUDIT_PASSED",
+      "outputs": [
+        "scripts/pdf_to_md_batch.py",
+        "scripts/corpus_mining.py",
+        "distillation/pdf_to_md_report.json",
+        "distillation/per_paper_structure.jsonl",
+        "distillation/corpus_quantitative_metrics.json",
+        "distillation/corpus_quantitative_metrics.md"
+      ],
+      "verification": "258/258 PDFs converted to Markdown (0 failures, 22.03 MB, byte-identical reproducibility); 2,271,561 body words mined"
+    },
+    {
+      "phase": "03_domain_qualitative_distillation",
+      "engine": "gpt-6.3-astra",
+      "audit_status": "AUDIT_PASSED",
+      "outputs": [
+        "distillation/domains/01_Causal_Inference_and_Biostatistics.json",
+        "distillation/domains/01_Causal_Inference_and_Biostatistics.md",
+        "distillation/domains/02_Epidemiological_Methods_and_Study_Design.json",
+        "distillation/domains/02_Epidemiological_Methods_and_Study_Design.md",
+        "distillation/domains/03_Evidence_Synthesis_Meta_Analysis_and_Reporting.json",
+        "distillation/domains/03_Evidence_Synthesis_Meta_Analysis_and_Reporting.md",
+        "distillation/domains/04_Infectious_Disease_and_Pandemic_Epidemiology.json",
+        "distillation/domains/04_Infectious_Disease_and_Pandemic_Epidemiology.md",
+        "distillation/domains/05_Chronic_Disease_NCD_and_Clinical_Epidemiology.json",
+        "distillation/domains/05_Chronic_Disease_NCD_and_Clinical_Epidemiology.md",
+        "distillation/domains/06_Environmental_Social_and_Occupational_Health.json",
+        "distillation/domains/06_Environmental_Social_and_Occupational_Health.md",
+        "distillation/domains/07_Global_Public_Health_Policy_Systems_and_Digital_Health.json",
+        "distillation/domains/07_Global_Public_Health_Policy_Systems_and_Digital_Health.md"
+      ],
+      "verification": "258/258 corpus IDs accounted for across 7 domains; 167 verified exemplars across 52 close-read manuscripts; 0 DOI mismatches; 15 flagged supplements excluded from primary exemplars"
+    },
+    {
+      "phase": "04_diagnostic_and_verification_scripts",
+      "engine": "gpt-6.3-astra",
+      "audit_status": "AUDIT_PASSED",
+      "outputs": [
+        "scripts/style_metrics.py",
+        "scripts/check_evidence_alignment.py",
+        "scripts/check_figures_tables.py",
+        "scripts/verify_skills_repo.py"
+      ],
+      "verification": "py_compile PASS; clean & flawed manuscript smoke tests PASS; all 258 ID-DOI pairs validated"
+    },
+    {
+      "phase": "05_modular_english_skills_suite",
+      "engine": "gpt-6.3-astra + Antigravity Chief Architect",
+      "audit_status": "AUDIT_PASSED",
+      "outputs": [
+        "SKILL.md",
+        "README.md",
+        "QUICKSTART.md",
+        "ARCHITECTURE.md",
+        "skills/01-topic-entry-and-gap-framing/",
+        "skills/02-section-and-paragraph-architecture/",
+        "skills/03-surface-language-and-academic-register/",
+        "skills/04-argumentation-and-evidence-synthesis/",
+        "skills/05-interpretation-boundaries-and-limitations/",
+        "skills/06-figure-table-and-visual-synergy/",
+        "skills/07-biostat-and-epi-methodological-rigor/",
+        "skills/08-peer-review-audit-and-revision-defense/"
+      ],
+      "verification": "8/8 skills + root SKILL.md validated; 72/72 skill exemplars verified with 0 DOI mismatches; 0 CJK characters across all repository files"
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "domain": "05_Chronic_Disease_NCD_and_Clinical_Epidemiology",
+  "title": "Chronic Disease, NCD and Clinical Epidemiology",
+  "paper_count": 36,
+  "primary_non_supplement_count": 35,
+  "provenance": "gpt-6.3-astra",
+  "audit_status": "VERIFIED",
+  "audited_by": "gpt-6.3-astra",
+  "corpus_ids_analyzed": [
+    "EPB-150",
+    "EPB-151",
+    "EPB-152",
+    "EPB-153",
+    "EPB-154",
+    "EPB-155",
+    "EPB-156",
+    "EPB-157",
+    "EPB-158",
+    "EPB-159",
+    "EPB-160",
+    "EPB-161",
+    "EPB-162",
+    "EPB-163",
+    "EPB-164",
+    "EPB-165",
+    "EPB-166",
+    "EPB-167",
+    "EPB-168",
+    "EPB-169",
+    "EPB-170",
+    "EPB-171",
+    "EPB-172",
+    "EPB-173",
+    "EPB-174",
+    "EPB-175",
+    "EPB-176",
+    "EPB-177",
+    "EPB-178",
+    "EPB-179",
+    "EPB-180",
+    "EPB-181",
+    "EPB-182",
+    "EPB-183",
+    "EPB-184",
+    "EPB-185"
+  ],
+  "probable_supplement_ids": [
+    "EPB-178"
+  ],
+  "quantitative_profile": {
+    "year_distribution": {
+      "2025": 18,
+      "2024": 15,
+      "2026": 3
+    },
+    "quartile_split": {
+      "Q1": 31,
+      "Q2": 5
+    },
+    "median_body_words": 7278.0,
+    "top_journals": {
+      "BMC Medicine": 9,
+      "Obesity Reviews": 8,
+      "International Journal of Behavioral Nutrition and Physical Activity": 3,
+      "The Lancet Digital Health": 2,
+      "Frontiers in Public Health": 2,
+      "International Journal for Equity in Health": 2,
+      "Biometrical Journal": 1,
+      "Journal of Clinical Epidemiology": 1,
+      "Journal of Exposure Science & Environmental Epidemiology": 1,
+      "PLOS Neglected Tropical Diseases": 1,
+      "PLOS Medicine": 1,
+      "Statistics in Medicine": 1,
+      "Health Research Policy and Systems": 1,
+      "Globalization and Health": 1,
+      "JAMA Network Open": 1,
+      "Trials": 1
+    },
+    "review_subtypes": {
+      "narrative_or_commission_review": 22,
+      "scoping_review": 6,
+      "systematic_review_meta_analysis": 6,
+      "methodological_tutorial_or_framework": 2
+    },
+    "reporting_guidelines": {
+      "PRISMA": 12,
+      "PRISMA-ScR": 5,
+      "TRIPOD": 3,
+      "NOS": 2,
+      "STROBE": 2,
+      "MOOSE": 2,
+      "RoB 2": 1,
+      "CONSORT": 1,
+      "STARD": 1,
+      "GRADE": 1,
+      "ROBINS-I": 1
+    },
+    "biostat_epi_methods": {
+      "Bayesian": 6,
+      "sensitivity analysis": 5,
+      "propensity score": 4,
+      "random-effects": 4,
+      "survival / Cox / competing risks": 4,
+      "multiple imputation": 3,
+      "meta-regression": 3,
+      "instrumental variable / Mendelian randomization": 3,
+      "fixed-effects": 2,
+      "I-squared / I2": 2,
+      "DAG": 2,
+      "Egger": 2,
+      "IPTW": 1,
+      "TMLE": 1,
+      "g-computation / g-formula": 1,
+      "negative control": 1,
+      "funnel plot": 1,
+      "interrupted time series": 1
+    },
+    "section_shares": {
+      "abstract": {
+        "detected": 35,
+        "median_body_percent": 3.61
+      },
+      "intro": {
+        "detected": 35,
+        "median_body_percent": 6.86
+      },
+      "methods": {
+        "detected": 17,
+        "median_body_percent": 9.15
+      },
+      "results": {
+        "detected": 18,
+        "median_body_percent": 38.86
+      },
+      "discussion": {
+        "detected": 16,
+        "median_body_percent": 20.51
+      },
+      "conclusions": {
+        "detected": 30,
+        "median_body_percent": 3.21
+      }
+    },
+    "primary_only": {
+      "year_distribution": {
+        "2025": 18,
+        "2024": 14,
+        "2026": 3
+      },
+      "quartile_split": {
+        "Q1": 30,
+        "Q2": 5
+      },
+      "median_body_words": 7302,
+      "top_journals": {
+        "BMC Medicine": 9,
+        "Obesity Reviews": 8,
+        "International Journal of Behavioral Nutrition and Physical Activity": 3,
+        "The Lancet Digital Health": 2,
+        "Frontiers in Public Health": 2,
+        "International Journal for Equity in Health": 2,
+        "Biometrical Journal": 1,
+        "Journal of Clinical Epidemiology": 1,
+        "Journal of Exposure Science & Environmental Epidemiology": 1,
+        "PLOS Neglected Tropical Diseases": 1,
+        "PLOS Medicine": 1,
+        "Statistics in Medicine": 1,
+        "Health Research Policy and Systems": 1,
+        "Globalization and Health": 1,
+        "Trials": 1
+      },
+      "review_subtypes": {
+        "narrative_or_commission_review": 22,
+        "scoping_review": 6,
+        "systematic_review_meta_analysis": 5,
+        "methodological_tutorial_or_framework": 2
+      },
+      "reporting_guidelines": {
+        "PRISMA": 12,
+        "PRISMA-ScR": 5,
+        "TRIPOD": 3,
+        "NOS": 2,
+        "STROBE": 2,
+        "MOOSE": 2,
+        "RoB 2": 1,
+        "CONSORT": 1,
+        "STARD": 1,
+        "GRADE": 1,
+        "ROBINS-I": 1
+      },
+      "biostat_epi_methods": {
+        "Bayesian": 6,
+        "sensitivity analysis": 5,
+        "propensity score": 4,
+        "random-effects": 4,
+        "survival / Cox / competing risks": 4,
+        "multiple imputation": 3,
+        "meta-regression": 3,
+        "instrumental variable / Mendelian randomization": 3,
+        "fixed-effects": 2,
+        "I-squared / I2": 2,
+        "DAG": 2,
+        "Egger": 2,
+        "IPTW": 1,
+        "TMLE": 1,
+        "g-computation / g-formula": 1,
+        "negative control": 1,
+        "funnel plot": 1,
+        "interrupted time series": 1
+      },
+      "section_shares": {
+        "abstract": {
+          "detected": 35,
+          "median_body_percent": 3.61
+        },
+        "intro": {
+          "detected": 35,
+          "median_body_percent": 6.86
+        },
+        "methods": {
+          "detected": 17,
+          "median_body_percent": 9.15
+        },
+        "results": {
+          "detected": 18,
+          "median_body_percent": 38.86
+        },
+        "discussion": {
+          "detected": 16,
+          "median_body_percent": 20.51
+        },
+        "conclusions": {
+          "detected": 30,
+          "median_body_percent": 3.21
+        }
+      }
+    },
+    "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."
+  },
+  "dimensions": {
+    "topic_entry_and_gap_framing": {
+      "core_patterns": [
+        "Anchor a treatment question at initiation, continuation or withdrawal.",
+        "Distinguish risk-factor coverage from evidence on diagnosis and adherence.",
+        "Specify whether the endpoint is a vascular marker or a clinical event.",
+        "Frame a methodological audit around the information needed to reproduce a design decision."
+      ],
+      "rhetorical_moves_and_templates": [
+        "After [therapy] stops, how does [outcome] change over [interval]?",
+        "Although [risk data] cover [settings], comparable data on [care stage] are available for [subset].",
+        "Can [design criterion] be reconstructed from published [inputs]?"
+      ],
+      "anti_patterns": [
+        "Opening with obesity prevalence while omitting the withdrawal question.",
+        "Assuming mortality surveillance describes access to treatment.",
+        "Equating an imaging correlate with an incident event."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-161",
+          "journal": "BMC Medicine",
+          "year": 2025,
+          "doi": "10.1186/s12916-025-04200-0",
+          "excerpt_or_observation": "The review begins from concern about weight regain after medication cessation."
+        },
+        {
+          "corpus_id": "EPB-168",
+          "journal": "PLOS Medicine",
+          "year": 2025,
+          "doi": "10.1371/journal.pmed.1004592",
+          "excerpt_or_observation": "The investigators sought sex-disaggregated care cascades for eight conditions and found them for three."
+        },
+        {
+          "corpus_id": "EPB-160",
+          "journal": "Journal of Clinical Epidemiology",
+          "year": 2025,
+          "doi": "10.1016/j.jclinepi.2025.111675",
+          "excerpt_or_observation": "The authors distinguish reporting a sample size justification from supplying enough information to reconstruct one."
+        }
+      ]
+    },
+    "section_and_paragraph_architecture": {
+      "core_patterns": [
+        "Order chronic care sections by detection, coding and disclosure.",
+        "Align trial eligibility, extraction and results around the same follow-up clock.",
+        "Introduce activity domains before separating cardiovascular endpoints.",
+        "In design audits report the eligible set before the subset with calculable criteria."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We consider [recording step] before [patient communication].",
+        "At [weeks since withdrawal], [contrast] was estimated from [trials].",
+        "Of [eligible reports], [subset] provided the inputs for [calculation]."
+      ],
+      "anti_patterns": [
+        "Restarting follow-up at an unspecified visit.",
+        "Combining documentation and disclosure into one stage.",
+        "Changing denominators silently between screening and analysis."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-181",
+          "journal": "BMC Medicine",
+          "year": 2024,
+          "doi": "10.1186/s12916-024-03555-0",
+          "excerpt_or_observation": "The discussion explicitly places diagnosis and coding before disclosure."
+        },
+        {
+          "corpus_id": "EPB-161",
+          "journal": "BMC Medicine",
+          "year": 2025,
+          "doi": "10.1186/s12916-025-04200-0",
+          "excerpt_or_observation": "Eligibility requires at least four weeks of treatment and four weeks of subsequent observation, and results follow time since cessation."
+        },
+        {
+          "corpus_id": "EPB-160",
+          "journal": "Journal of Clinical Epidemiology",
+          "year": 2025,
+          "doi": "10.1016/j.jclinepi.2025.111675",
+          "excerpt_or_observation": "Only 17 of 36 studies supplied sufficient information for a minimum sample size calculation."
+        }
+      ]
+    },
+    "surface_language_and_register": {
+      "core_patterns": [
+        "Use association verbs for prospective activity comparisons.",
+        "Reserve sex for disaggregated measurements and specify the social mechanism when discussing gender.",
+        "Name the anatomical compartment and measurement technique for ectopic fat.",
+        "Qualify statistical findings by drug class and assessment week."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Each [dose increment] of [activity domain] was associated with [relative change] in [outcome].",
+        "Data were disaggregated by [recorded variable], while [social mechanism] was not measured directly.",
+        "At [week], evidence of [change] was confined to [drug subgroup]."
+      ],
+      "anti_patterns": [
+        "Writing exercise prescriptions from cohort slopes.",
+        "Attributing a sex difference to a single behavioural cause.",
+        "Using weight loss and fat loss interchangeably."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-175",
+          "journal": "International Journal of Behavioral Nutrition and Physical Activity",
+          "year": 2024,
+          "doi": "10.1186/s12966-024-01593-8",
+          "excerpt_or_observation": "The cohort synthesis expresses leisure-time activity in increments of 20 metabolic equivalent hours per week."
+        },
+        {
+          "corpus_id": "EPB-168",
+          "journal": "PLOS Medicine",
+          "year": 2025,
+          "doi": "10.1371/journal.pmed.1004592",
+          "excerpt_or_observation": "The analysis describes sex-specific risk factors and access to diagnosis and treatment within gendered pathways."
+        },
+        {
+          "corpus_id": "EPB-164",
+          "journal": "Obesity Reviews",
+          "year": 2025,
+          "doi": "10.1111/obr.13914",
+          "excerpt_or_observation": "The review specifies intrapancreatic fat deposition and tabulates computed tomography measures including attenuation."
+        }
+      ]
+    },
+    "argumentation_and_evidence_synthesis": {
+      "core_patterns": [
+        "Separate linear summaries from nonlinear exposure curves.",
+        "Pool comparable vascular measures and narrate remaining endpoint families separately.",
+        "Explain which studies lack dose information before interpreting a fitted curve.",
+        "Connect study-level bias assessment to outcome-level certainty."
+      ],
+      "rhetorical_moves_and_templates": [
+        "A linear increment suggested [association], but the fitted curve for [endpoint] showed [shape].",
+        "We pooled [compatible measure] and described [other measures] by design.",
+        "For [endpoint], certainty was judged against [bias domains and precision]."
+      ],
+      "anti_patterns": [
+        "Applying an average slope across a turning point.",
+        "Pooling plaque presence with arterial stiffness on an unspecified scale.",
+        "Treating a random-effects model as a correction for selection bias."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-175",
+          "journal": "International Journal of Behavioral Nutrition and Physical Activity",
+          "year": 2024,
+          "doi": "10.1186/s12966-024-01593-8",
+          "excerpt_or_observation": "The atrial fibrillation curve was U-shaped despite a reported linear summary, and the assessment combined ROBINS-I with GRADE."
+        },
+        {
+          "corpus_id": "EPB-164",
+          "journal": "Obesity Reviews",
+          "year": 2025,
+          "doi": "10.1111/obr.13914",
+          "excerpt_or_observation": "The authors used random effects where pooling was possible within a broader review of 16 studies."
+        },
+        {
+          "corpus_id": "EPB-161",
+          "journal": "BMC Medicine",
+          "year": 2025,
+          "doi": "10.1186/s12916-025-04200-0",
+          "excerpt_or_observation": "The review uses random effects and separates estimates by follow-up time and medication class."
+        }
+      ]
+    },
+    "interpretation_boundaries_and_limitations": {
+      "core_patterns": [
+        "Restrict post-treatment trajectories to the strategies actually reviewed.",
+        "Distinguish an imprecise individual response from evidence of clinical equivalence.",
+        "State which cascade transitions cannot be compared across diseases.",
+        "Identify whether a design audit reveals missing reporting or demonstrably inadequate design."
+      ],
+      "rhetorical_moves_and_templates": [
+        "These estimates apply after [therapy] and do not establish the trajectory after [excluded strategy].",
+        "The interval still permits [clinically important response] for this patient.",
+        "For [conditions], missing [stage] data preclude a comparison of [transition]."
+      ],
+      "anti_patterns": [
+        "Extending drug withdrawal estimates to surgery.",
+        "Reading a nonsignificant individual trial as proof of no benefit.",
+        "Classifying an unreported calculation as a failed calculation."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-161",
+          "journal": "BMC Medicine",
+          "year": 2025,
+          "doi": "10.1186/s12916-025-04200-0",
+          "excerpt_or_observation": "Exclusion of lifestyle interventions and bariatric surgery limits extrapolation of the trajectory."
+        },
+        {
+          "corpus_id": "EPB-184",
+          "journal": "Trials",
+          "year": 2024,
+          "doi": "10.1186/s13063-024-08100-1",
+          "excerpt_or_observation": "The discussion cautions that a nonsignificant result can coexist with a clinically meaningful individual effect."
+        },
+        {
+          "corpus_id": "EPB-160",
+          "journal": "Journal of Clinical Epidemiology",
+          "year": 2025,
+          "doi": "10.1016/j.jclinepi.2025.111675",
+          "excerpt_or_observation": "One study reported a justification, whereas the authors could independently assess a larger subset."
+        }
+      ]
+    },
+    "figure_table_and_visual_synergy": {
+      "core_patterns": [
+        "Use a time plot with withdrawal as the explicit origin.",
+        "Give baseline case mix its own table before comparing vascular phenotypes.",
+        "Label audit data and external risk estimates separately when mapping stages.",
+        "Show protocols alongside completed studies only with explicit status labels."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Figure [n] displays [change] by weeks since [event].",
+        "Table [n] aligns [stage] from [audit] with [risk estimate] from [independent source].",
+        "Columns separate [rare conditions], [other conditions] and [total], with [status] in rows."
+      ],
+      "anti_patterns": [
+        "Connecting pooled time points as if the same patients contributed throughout.",
+        "Implying individual linkage between independent data sources.",
+        "Hiding protocol-only records in a trial total."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-161",
+          "journal": "BMC Medicine",
+          "year": 2025,
+          "doi": "10.1186/s12916-025-04200-0",
+          "excerpt_or_observation": "Figure 2 depicts the weight trajectory at successive post-discontinuation assessments."
+        },
+        {
+          "corpus_id": "EPB-164",
+          "journal": "Obesity Reviews",
+          "year": 2025,
+          "doi": "10.1111/obr.13914",
+          "excerpt_or_observation": "Table 1 gives country, design, sample composition, age and body mass index."
+        },
+        {
+          "corpus_id": "EPB-181",
+          "journal": "BMC Medicine",
+          "year": 2024,
+          "doi": "10.1186/s12916-024-03555-0",
+          "excerpt_or_observation": "Table 2 maps kidney stages from a national audit to mortality hazard ratios from OpenSAFELY."
+        },
+        {
+          "corpus_id": "EPB-184",
+          "journal": "Trials",
+          "year": 2024,
+          "doi": "10.1186/s13063-024-08100-1",
+          "excerpt_or_observation": "Table 1 separates rare and non-rare conditions and identifies protocols."
+        }
+      ]
+    },
+    "domain_specific_methodological_rigor": {
+      "core_patterns": [
+        "Define the exposure increment and outcome-specific risk contrast before fitting dose response.",
+        "Specify treatment periods, crossovers and washout for within-person designs.",
+        "For prediction studies document shrinkage assumptions and the population to which they apply.",
+        "Report which eligible cohorts can contribute to each secondary analysis."
+      ],
+      "rhetorical_moves_and_templates": [
+        "For each [increment], we estimated [risk contrast] separately for [endpoints].",
+        "We extracted [period length], [crossovers] and [washout duration].",
+        "Minimum sample size was evaluated under [shrinkage criterion] in [target population]."
+      ],
+      "anti_patterns": [
+        "Counting repeated periods as independent patients.",
+        "Using a single events-per-variable threshold without a prediction objective.",
+        "Assuming all eligible studies inform the dose curve."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-184",
+          "journal": "Trials",
+          "year": 2024,
+          "doi": "10.1186/s13063-024-08100-1",
+          "excerpt_or_observation": "Extraction covers period counts and lengths, crossovers, washout and blinding."
+        },
+        {
+          "corpus_id": "EPB-160",
+          "journal": "Journal of Clinical Epidemiology",
+          "year": 2025,
+          "doi": "10.1016/j.jclinepi.2025.111675",
+          "excerpt_or_observation": "The sample size criteria include expected global shrinkage of predictor effects of at most 10%."
+        },
+        {
+          "corpus_id": "EPB-175",
+          "journal": "International Journal of Behavioral Nutrition and Physical Activity",
+          "year": 2024,
+          "doi": "10.1186/s12966-024-01593-8",
+          "excerpt_or_observation": "Thirty-eight studies lacked the information required for the leisure-time dose-response analysis."
+        }
+      ]
+    }
+  },
+  "paper_level_reading_notes": [
+    {
+      "corpus_id": "EPB-150",
+      "doi": "10.1016/j.landig.2026.101001",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify the clinical decision behind each fairness metric."
+    },
+    {
+      "corpus_id": "EPB-151",
+      "doi": "10.1111/obr.70079",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate nutritional recommendations from evidence collected during incretin treatment."
+    },
+    {
+      "corpus_id": "EPB-152",
+      "doi": "10.1002/bimj.70188",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate randomisation and replication at the field experiment level."
+    },
+    {
+      "corpus_id": "EPB-153",
+      "doi": "10.1016/j.landig.2025.01.013",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Relate training sample size to the intended prediction task."
+    },
+    {
+      "corpus_id": "EPB-154",
+      "doi": "10.1186/s12916-025-04323-4",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish antibiofilm activity from feasibility of therapeutic delivery."
+    },
+    {
+      "corpus_id": "EPB-155",
+      "doi": "10.3389/fpubh.2025.1633487",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Connect biomarker measurement burden to prospective model use."
+    },
+    {
+      "corpus_id": "EPB-156",
+      "doi": "10.1186/s12916-024-03814-0",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate treatment of co-occurring symptoms from autism diagnosis."
+    },
+    {
+      "corpus_id": "EPB-157",
+      "doi": "10.1111/obr.13956",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Position adipose inflammation as a candidate mediator of comorbidity."
+    },
+    {
+      "corpus_id": "EPB-158",
+      "doi": "10.3389/fpubh.2025.1512429",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the regulatory or clinical question a real-world dataset can answer."
+    },
+    {
+      "corpus_id": "EPB-159",
+      "doi": "10.1186/s12939-025-02495-2",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Preserve differences among Indigenous populations and national contexts."
+    },
+    {
+      "corpus_id": "EPB-160",
+      "doi": "10.1016/j.jclinepi.2025.111675",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Distinguish reported justification from reconstructible sample size requirements."
+    },
+    {
+      "corpus_id": "EPB-161",
+      "doi": "10.1186/s12916-025-04200-0",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Anchor weight change to the date treatment stopped."
+    },
+    {
+      "corpus_id": "EPB-162",
+      "doi": "10.1111/obr.13885",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Differentiate medication persistence from adherence while receiving therapy."
+    },
+    {
+      "corpus_id": "EPB-163",
+      "doi": "10.1038/s41370-025-00766-2",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify whether cardiovascular findings concern exposure, dysfunction or diagnosed disease."
+    },
+    {
+      "corpus_id": "EPB-164",
+      "doi": "10.1111/obr.13914",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Separate imaging measures of pancreatic fat from vascular outcomes."
+    },
+    {
+      "corpus_id": "EPB-165",
+      "doi": "10.1111/obr.13915",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Connect hyperphagia to both clinical and psychosocial burden."
+    },
+    {
+      "corpus_id": "EPB-166",
+      "doi": "10.1371/journal.pntd.0012990",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Keep economic costs and health-related quality of life on separate scales."
+    },
+    {
+      "corpus_id": "EPB-167",
+      "doi": "10.1186/s12966-025-01766-z",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Move from causal system maps to points of intervention."
+    },
+    {
+      "corpus_id": "EPB-168",
+      "doi": "10.1371/journal.pmed.1004592",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Locate missing sex-disaggregated observations at specific cascade stages."
+    },
+    {
+      "corpus_id": "EPB-169",
+      "doi": "10.1002/sim.70034",
+      "evidence_basis": "Digest",
+      "analytical_focus": "State the target quantity before describing targeted maximum likelihood estimation."
+    },
+    {
+      "corpus_id": "EPB-170",
+      "doi": "10.1186/s12961-025-01305-z",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish individual salt exposure from implementation of population policy."
+    },
+    {
+      "corpus_id": "EPB-171",
+      "doi": "10.1111/obr.13841",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Report muscle function alongside changes in lean mass."
+    },
+    {
+      "corpus_id": "EPB-172",
+      "doi": "10.1186/s12916-024-03617-3",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate prenatal associations from hypotheses about developmental mechanisms."
+    },
+    {
+      "corpus_id": "EPB-173",
+      "doi": "10.1111/obr.13856",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify the tissue and metabolic pathway implicated in amino acid signalling."
+    },
+    {
+      "corpus_id": "EPB-174",
+      "doi": "10.1186/s12916-024-03607-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "State the assumptions limiting causal interpretation of genetic instruments."
+    },
+    {
+      "corpus_id": "EPB-175",
+      "doi": "10.1186/s12966-024-01593-8",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Contrast occupational and leisure activity before fitting dose curves."
+    },
+    {
+      "corpus_id": "EPB-176",
+      "doi": "10.1186/s12916-024-03566-x",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Match longitudinal prediction inputs to the relevant life stage."
+    },
+    {
+      "corpus_id": "EPB-177",
+      "doi": "10.1186/s12992-024-01040-0",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate attributable cardiovascular burden from pollutant associations."
+    },
+    {
+      "corpus_id": "EPB-178",
+      "doi": "10.1001/jamanetworkopen.2024.0427",
+      "evidence_basis": "Supplementary record only",
+      "analytical_focus": "Retain the indexed topic of kidney disease representation for coverage only."
+    },
+    {
+      "corpus_id": "EPB-179",
+      "doi": "10.1186/s12916-024-03775-4",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish a proposed glioblastoma research framework from treatment evidence."
+    },
+    {
+      "corpus_id": "EPB-180",
+      "doi": "10.1186/s12916-024-03763-8",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate long-term glycaemic exposure from proposed cerebral mechanisms."
+    },
+    {
+      "corpus_id": "EPB-181",
+      "doi": "10.1186/s12916-024-03555-0",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Follow detected kidney disease through coding and disclosure."
+    },
+    {
+      "corpus_id": "EPB-182",
+      "doi": "10.1186/s12939-024-02230-3",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the secondary prevention stage at which inequalities emerge."
+    },
+    {
+      "corpus_id": "EPB-183",
+      "doi": "10.1111/obr.13877",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Trace feedback loops linking production and consumption of processed foods."
+    },
+    {
+      "corpus_id": "EPB-184",
+      "doi": "10.1186/s13063-024-08100-1",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Record treatment periods and washout before interpreting individual responses."
+    },
+    {
+      "corpus_id": "EPB-185",
+      "doi": "10.1186/s12966-024-01622-6",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the behaviour that glucose feedback is intended to change."
+    }
+  ]
+}

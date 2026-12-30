@@ -1,0 +1,1113 @@
+{
+  "domain": "03_Evidence_Synthesis_Meta_Analysis_and_Reporting",
+  "title": "Evidence Synthesis, Meta-Analysis and Reporting",
+  "paper_count": 38,
+  "primary_non_supplement_count": 25,
+  "provenance": "gpt-6.3-astra",
+  "audit_status": "VERIFIED",
+  "audited_by": "gpt-6.3-astra",
+  "corpus_ids_analyzed": [
+    "EPB-074",
+    "EPB-075",
+    "EPB-076",
+    "EPB-077",
+    "EPB-078",
+    "EPB-079",
+    "EPB-080",
+    "EPB-081",
+    "EPB-082",
+    "EPB-083",
+    "EPB-084",
+    "EPB-085",
+    "EPB-086",
+    "EPB-087",
+    "EPB-088",
+    "EPB-089",
+    "EPB-090",
+    "EPB-091",
+    "EPB-092",
+    "EPB-093",
+    "EPB-094",
+    "EPB-095",
+    "EPB-096",
+    "EPB-097",
+    "EPB-098",
+    "EPB-099",
+    "EPB-100",
+    "EPB-101",
+    "EPB-102",
+    "EPB-103",
+    "EPB-104",
+    "EPB-105",
+    "EPB-106",
+    "EPB-107",
+    "EPB-108",
+    "EPB-109",
+    "EPB-110",
+    "EPB-111"
+  ],
+  "quantitative_profile": {
+    "n": 38,
+    "year_distribution": {
+      "2024": 23,
+      "2025": 14,
+      "2026": 1
+    },
+    "quartiles": {
+      "Q1": 38
+    },
+    "median_body_words": 7355.5,
+    "top_journals": {
+      "Journal of Medical Internet Research": 9,
+      "JAMA Network Open": 9,
+      "npj Digital Medicine": 5,
+      "BMJ": 4,
+      "BMC Medicine": 2,
+      "The Lancet Public Health": 2,
+      "International Journal of Behavioral Nutrition and Physical Activity": 1,
+      "BMJ Global Health": 1,
+      "BMC Medical Research Methodology": 1,
+      "American Journal of Epidemiology": 1,
+      "Clinical Infectious Diseases": 1,
+      "Implementation Science": 1,
+      "PLOS Neglected Tropical Diseases": 1
+    },
+    "review_subtypes": {
+      "systematic_review_meta_analysis": 28,
+      "umbrella_review": 5,
+      "network_meta_analysis": 3,
+      "methodological_tutorial_or_framework": 2
+    },
+    "reporting_guidelines": {
+      "PRISMA": 25,
+      "GRADE": 8,
+      "RoB 2": 8,
+      "NOS": 5,
+      "AMSTAR": 5,
+      "ROBINS-I": 4,
+      "CONSORT": 3,
+      "QUADAS-2": 3,
+      "PROBAST": 1,
+      "PRISMA-ScR": 1,
+      "PRISMA-NMA": 1
+    },
+    "biostat_epi_methods": {
+      "funnel plot": 23,
+      "random-effects": 20,
+      "I-squared / I2": 19,
+      "meta-regression": 17,
+      "sensitivity analysis": 16,
+      "Egger": 10,
+      "prediction interval": 7,
+      "fixed-effects": 4,
+      "tau-squared": 4,
+      "Bayesian": 3,
+      "interrupted time series": 1,
+      "target trial": 1,
+      "propensity score": 1,
+      "instrumental variable / Mendelian randomization": 1,
+      "DAG": 1
+    },
+    "section_shares": {
+      "abstract": {
+        "detected": 25,
+        "median_body_percent": 4.84
+      },
+      "intro": {
+        "detected": 19,
+        "median_body_percent": 7.42
+      },
+      "methods": {
+        "detected": 26,
+        "median_body_percent": 16.35
+      },
+      "results": {
+        "detected": 23,
+        "median_body_percent": 34.57
+      },
+      "discussion": {
+        "detected": 23,
+        "median_body_percent": 16.18
+      },
+      "limitations": {
+        "detected": 15,
+        "median_body_percent": 4.08
+      },
+      "conclusions": {
+        "detected": 19,
+        "median_body_percent": 1.45
+      }
+    },
+    "excluding_probable_supplements": {
+      "n": 25,
+      "year_distribution": {
+        "2024": 16,
+        "2025": 9
+      },
+      "quartiles": {
+        "Q1": 25
+      },
+      "median_body_words": 6788,
+      "top_journals": {
+        "Journal of Medical Internet Research": 9,
+        "npj Digital Medicine": 5,
+        "BMC Medicine": 2,
+        "International Journal of Behavioral Nutrition and Physical Activity": 1,
+        "BMJ Global Health": 1,
+        "BMJ": 1,
+        "BMC Medical Research Methodology": 1,
+        "American Journal of Epidemiology": 1,
+        "The Lancet Public Health": 1,
+        "Clinical Infectious Diseases": 1,
+        "Implementation Science": 1,
+        "PLOS Neglected Tropical Diseases": 1
+      },
+      "review_subtypes": {
+        "systematic_review_meta_analysis": 17,
+        "umbrella_review": 4,
+        "methodological_tutorial_or_framework": 2,
+        "network_meta_analysis": 2
+      },
+      "reporting_guidelines": {
+        "PRISMA": 23,
+        "GRADE": 5,
+        "RoB 2": 5,
+        "AMSTAR": 4,
+        "ROBINS-I": 3,
+        "QUADAS-2": 3,
+        "CONSORT": 2,
+        "PROBAST": 1,
+        "PRISMA-ScR": 1,
+        "PRISMA-NMA": 1,
+        "NOS": 1
+      },
+      "biostat_epi_methods": {
+        "random-effects": 16,
+        "funnel plot": 15,
+        "I-squared / I2": 11,
+        "meta-regression": 10,
+        "Egger": 9,
+        "sensitivity analysis": 8,
+        "prediction interval": 5,
+        "fixed-effects": 3,
+        "tau-squared": 3,
+        "Bayesian": 2,
+        "propensity score": 1,
+        "instrumental variable / Mendelian randomization": 1,
+        "DAG": 1
+      },
+      "section_shares": {
+        "abstract": {
+          "detected": 25,
+          "median_body_percent": 4.84
+        },
+        "intro": {
+          "detected": 19,
+          "median_body_percent": 7.42
+        },
+        "methods": {
+          "detected": 23,
+          "median_body_percent": 15.94
+        },
+        "results": {
+          "detected": 23,
+          "median_body_percent": 34.57
+        },
+        "discussion": {
+          "detected": 23,
+          "median_body_percent": 16.18
+        },
+        "limitations": {
+          "detected": 15,
+          "median_body_percent": 4.08
+        },
+        "conclusions": {
+          "detected": 19,
+          "median_body_percent": 1.45
+        }
+      }
+    },
+    "probable_supplement_ids": [
+      "EPB-074",
+      "EPB-076",
+      "EPB-077",
+      "EPB-080",
+      "EPB-082",
+      "EPB-087",
+      "EPB-089",
+      "EPB-091",
+      "EPB-095",
+      "EPB-098",
+      "EPB-103",
+      "EPB-106",
+      "EPB-109"
+    ],
+    "measurement_note": "Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation."
+  },
+  "interpretive_summary": "Follow the evidence from records to studies, comparisons and judgements about certainty. In EPB-090, the network diagram describes the volume of evidence while CINeMA qualifies confidence in specific comparisons. In EPB-102, the same primary study can recur across reviews. Counting reviews therefore cannot establish independent corroboration.",
+  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Flagged records contribute to descriptive counts only. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
+  "dimensions": {
+    "topic_entry_and_gap_framing": {
+      "comparative_reading": "EPB-090 asks which exercise to prescribe, whereas EPB-101 asks how much morbidity services may face. A comparison network suits the first question. Condition-specific prevalence and dispersion address the second.",
+      "core_patterns": [
+        "Translate disagreement among recommendations into a comparison clinicians can act on.",
+        "Identify the population or intervention feature that previous summaries obscured.",
+        "State whether the evidence unit is a primary study, comparison or review.",
+        "For methods software, begin with the incompatible reporting formats that obstruct synthesis."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Existing guidance differs on which [modality] to recommend for [population].",
+        "We asked whether [intervention] improves [outcome] specifically among [age group].",
+        "Across reviews of [condition], we assessed both [burden] and [credibility indicator]."
+      ],
+      "anti_patterns": [
+        "Using publication volume as the sole rationale for an update",
+        "Promising a treatment ranking from disconnected comparisons",
+        "Presenting reviews as independent patient samples"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-090",
+          "journal": "BMJ",
+          "year": 2024,
+          "doi": "10.1136/bmj-2023-075847",
+          "excerpt_or_observation": "Disagreement about exercise prescription motivates comparison of modalities for depression.",
+          "source_anchor": "disagree on how to prescribe",
+          "markdown_line": 46
+        },
+        {
+          "corpus_id": "EPB-083",
+          "journal": "Journal of Medical Internet Research",
+          "year": 2025,
+          "doi": "10.2196/79850",
+          "excerpt_or_observation": "The opening narrows chatbot effectiveness to adolescents and young adults.",
+          "source_anchor": "unique challenges",
+          "markdown_line": 30
+        },
+        {
+          "corpus_id": "EPB-101",
+          "journal": "The Lancet Public Health",
+          "year": 2024,
+          "doi": "10.1016/s2468-2667(24)00023-9",
+          "excerpt_or_observation": "The prison morbidity synthesis links burden estimates to service and policy development.",
+          "source_anchor": "service and policy",
+          "markdown_line": 20
+        },
+        {
+          "corpus_id": "EPB-097",
+          "journal": "BMC Medical Research Methodology",
+          "year": 2024,
+          "doi": "10.1186/s12874-024-02356-6",
+          "excerpt_or_observation": "The software rationale begins with inconsistent reporting and computational obstacles.",
+          "source_anchor": "inconsistent data reporting",
+          "markdown_line": 24
+        }
+      ]
+    },
+    "section_and_paragraph_architecture": {
+      "comparative_reading": "Deduplication in EPB-111 precedes screening, yet repeated trials still require a separate overlap analysis. In EPB-102, the results also need separate units for review counts, primary studies and thematic findings.",
+      "core_patterns": [
+        "Separate protocol decisions, search, selection and extraction before describing the statistical model.",
+        "Align each eligibility criterion with a field in the extraction table.",
+        "Organise umbrella results into distinct strands for effects, implementation and experience.",
+        "In a methods primer, establish review types before walking through the decisions within a review."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Eligible studies enrolled [population], compared [arms] and reported [outcome] by [time].",
+        "After deduplication in [system], records entered [screening process].",
+        "We present effects by [outcome] and implementation findings by [framework domain]."
+      ],
+      "anti_patterns": [
+        "Interleaving exclusions with effect interpretation",
+        "Treating implementation narratives as additional trials",
+        "Leaving changes in the unit of counting implicit"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-083",
+          "journal": "Journal of Medical Internet Research",
+          "year": 2025,
+          "doi": "10.2196/79850",
+          "excerpt_or_observation": "The methods sequence runs from registration through sources, eligibility and extraction to analysis.",
+          "source_anchor": "Protocol Registration and Study Design",
+          "markdown_line": 68
+        },
+        {
+          "corpus_id": "EPB-111",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01172-y",
+          "excerpt_or_observation": "The authors distinguish deduplication in EndNote from subsequent transfer to Covidence.",
+          "source_anchor": "eliminate duplicates",
+          "markdown_line": 141
+        },
+        {
+          "corpus_id": "EPB-102",
+          "journal": "BMC Medicine",
+          "year": 2024,
+          "doi": "10.1186/s12916-024-03260-y",
+          "excerpt_or_observation": "Implementation outcomes receive a framework-based table alongside separate accounts of experience.",
+          "source_anchor": "CFIR domain",
+          "markdown_line": 434
+        },
+        {
+          "corpus_id": "EPB-100",
+          "journal": "American Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/aje/kwae232",
+          "excerpt_or_observation": "The primer introduces review types before the steps of conducting a review.",
+          "source_anchor": "Types of systematic reviews",
+          "markdown_line": 54
+        }
+      ]
+    },
+    "surface_language_and_register": {
+      "comparative_reading": "The combined proportion in EPB-094 includes uncertain assessments and concerns about applicability. Describing every contributing study as biased would silently change the numerator.",
+      "core_patterns": [
+        "Keep the direction of an effect distinct from confidence in the corresponding comparison.",
+        "Use separate terms for methodological bias and applicability to the intended setting.",
+        "When describing umbrella evidence, attach each count to its unit.",
+        "Use conditional language for reconstructed summary statistics and specify the distributional premise."
+      ],
+      "rhetorical_moves_and_templates": [
+        "The estimate favoured [arm], with [level] confidence for this comparison.",
+        "Of [n] studies, [k] raised concerns about [domain] for [intended use].",
+        "Conversion from [quantiles] to [moments] assumes [distributional feature]."
+      ],
+      "anti_patterns": [
+        "Using significance as a synonym for certainty",
+        "Describing unclear risk as demonstrated bias",
+        "Reporting converted values as directly observed measurements"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-090",
+          "journal": "BMJ",
+          "year": 2024,
+          "doi": "10.1136/bmj-2023-075847",
+          "excerpt_or_observation": "CINeMA confidence differs between walking or jogging and the remaining modalities.",
+          "source_anchor": "very low for other treatments",
+          "markdown_line": 54
+        },
+        {
+          "corpus_id": "EPB-094",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01106-8",
+          "excerpt_or_observation": "The headline proportion combines high or unclear risk of bias with applicability concerns, a distinction essential to its interpretation.",
+          "source_anchor": "applicability concerns",
+          "markdown_line": 22
+        },
+        {
+          "corpus_id": "EPB-097",
+          "journal": "BMC Medical Research Methodology",
+          "year": 2024,
+          "doi": "10.1186/s12874-024-02356-6",
+          "excerpt_or_observation": "The warning about median and interquartile range conversion explicitly invokes distributional assumptions.",
+          "source_anchor": "strong assumptions",
+          "markdown_line": 176
+        },
+        {
+          "corpus_id": "EPB-102",
+          "journal": "BMC Medicine",
+          "year": 2024,
+          "doi": "10.1186/s12916-024-03260-y",
+          "excerpt_or_observation": "The results distinguish 35 included reviews from the 426 primary studies they represent.",
+          "source_anchor": "426 primary studies",
+          "markdown_line": 28
+        }
+      ]
+    },
+    "argumentation_and_evidence_synthesis": {
+      "comparative_reading": "EPB-083 imposes a trial-count threshold, EPB-094 models paired outcomes and EPB-100 describes a narrative alternative. These decisions answer separate questions about evidence volume, dependence and reporting completeness.",
+      "core_patterns": [
+        "Define clinically comparable groups before selecting a model for residual variation.",
+        "Preserve the joint structure of sensitivity and specificity in diagnostic synthesis.",
+        "For synthesis without meta-analysis, group by outcome and compare direction, magnitude and uncertainty using a stated ordering rule.",
+        "Distinguish dispersion across settings from uncertainty in the pooled mean and investigate credible modifiers."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We pooled [contrast] within [group] because [clinical features] were comparable.",
+        "Where [missing statistic] prevented pooling, we tabulated [outcome] by [prespecified grouping].",
+        "For [condition], the pooled interval describes [mean], whereas the prediction interval addresses [new setting]."
+      ],
+      "anti_patterns": [
+        "Assuming random effects resolve clinical incompatibility",
+        "Counting significant findings as a measure of effect",
+        "Treating separate diagnostic margins as independent evidence"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-094",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01106-8",
+          "excerpt_or_observation": "The diagnostic review specifies a bivariate random-effects model and additional subgroup analyses.",
+          "source_anchor": "bivariate random effects",
+          "markdown_line": 22
+        },
+        {
+          "corpus_id": "EPB-100",
+          "journal": "American Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/aje/kwae232",
+          "excerpt_or_observation": "The primer directs descriptive synthesis to the outcome level when reporting prevents meta-analysis.",
+          "source_anchor": "at the outcome level",
+          "markdown_line": 143
+        },
+        {
+          "corpus_id": "EPB-101",
+          "journal": "The Lancet Public Health",
+          "year": 2024,
+          "doi": "10.1016/s2468-2667(24)00023-9",
+          "excerpt_or_observation": "The umbrella review calculates prediction intervals separately for each condition.",
+          "source_anchor": "95% prediction intervals",
+          "markdown_line": 90
+        },
+        {
+          "corpus_id": "EPB-083",
+          "journal": "Journal of Medical Internet Research",
+          "year": 2025,
+          "doi": "10.2196/79850",
+          "excerpt_or_observation": "The chatbot review specifies a minimum of three trials for symptom-specific synthesis, a review-specific decision.",
+          "source_anchor": "at least 3 trials",
+          "markdown_line": 115
+        }
+      ]
+    },
+    "interpretation_boundaries_and_limitations": {
+      "comparative_reading": "EPB-083 limits inference over time, whereas EPB-094 limits inference across disease areas. A useful research recommendation specifies whether longer observation or broader sampling would resolve the uncertainty.",
+      "core_patterns": [
+        "Tie confidence judgments to the outcome or network comparison they constrain.",
+        "Identify sparse follow-up as a limit on durability even when immediate effects are estimable.",
+        "Interpret high diagnostic accuracy alongside validation weaknesses and gaps in disease coverage.",
+        "In umbrella reviews, assess whether repeated primary studies amplify apparent agreement."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Evidence for [comparison] was rated [level] because [domain] limited confidence.",
+        "The available follow-up supports inference through [time] only.",
+        "Repeated inclusion of [studies] means that agreement across [reviews] may reflect shared data."
+      ],
+      "anti_patterns": [
+        "Extrapolating short follow-up to persistent benefit",
+        "Equating high accuracy with readiness for deployment",
+        "Interpreting concordant overlapping reviews as replication"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-083",
+          "journal": "Journal of Medical Internet Research",
+          "year": 2025,
+          "doi": "10.2196/79850",
+          "excerpt_or_observation": "The discussion acknowledges insufficient follow-up information for checking assumptions about later outcomes.",
+          "source_anchor": "insufficient follow-up",
+          "markdown_line": 235
+        },
+        {
+          "corpus_id": "EPB-094",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01106-8",
+          "excerpt_or_observation": "The discussion calls for investigation beyond the disease areas well represented in the evidence.",
+          "source_anchor": "other disease areas are underrepresented",
+          "markdown_line": 213
+        },
+        {
+          "corpus_id": "EPB-102",
+          "journal": "BMC Medicine",
+          "year": 2024,
+          "doi": "10.1186/s12916-024-03260-y",
+          "excerpt_or_observation": "The overlap analysis identifies a primary study represented in nine reviews.",
+          "source_anchor": "maximum of nine",
+          "markdown_line": 132
+        },
+        {
+          "corpus_id": "EPB-101",
+          "journal": "The Lancet Public Health",
+          "year": 2024,
+          "doi": "10.1016/s2468-2667(24)00023-9",
+          "excerpt_or_observation": "High heterogeneity and small-study effects qualify the morbidity estimates.",
+          "source_anchor": "smallstudy effects",
+          "markdown_line": 24
+        }
+      ]
+    },
+    "figure_table_and_visual_synergy": {
+      "comparative_reading": "A thick edge in EPB-090 indicates frequent comparison. The low confidence ratings in the same paper show why a network plot requires an accompanying appraisal.",
+      "core_patterns": [
+        "Use the selection diagram to reconcile record counts before presenting outcome-specific denominators.",
+        "Define each network encoding separately, including the distinction between patients and comparisons.",
+        "Give diagnostic forest plots explicit outcome labels and pair them with domain-level appraisal.",
+        "In software reports, make the table an input specification that readers can check against source data."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Figure [n] traces [records] to [included reports] and [unique studies].",
+        "Node area represents [participants] and line thickness represents [comparisons].",
+        "For each [conversion], Table [n] lists [required inputs] and [assumption]."
+      ],
+      "anti_patterns": [
+        "Confusing network connectivity with evidence certainty",
+        "Omitting the diagnostic quantity from a forest plot caption",
+        "Leaving readers to infer conversion inputs from a screenshot"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-083",
+          "journal": "Journal of Medical Internet Research",
+          "year": 2025,
+          "doi": "10.2196/79850",
+          "excerpt_or_observation": "Figure 1 presents study selection through a PRISMA flow chart.",
+          "source_anchor": "flow chart",
+          "markdown_line": 137
+        },
+        {
+          "corpus_id": "EPB-090",
+          "journal": "BMJ",
+          "year": 2024,
+          "doi": "10.1136/bmj-2023-075847",
+          "excerpt_or_observation": "Figure 2 assigns arm size to points and comparison frequency to line thickness.",
+          "source_anchor": "Network geometry",
+          "markdown_line": 170
+        },
+        {
+          "corpus_id": "EPB-094",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01106-8",
+          "excerpt_or_observation": "Figure 4 is introduced as a display of sensitivity for whole-slide image applications.",
+          "source_anchor": "forest plots",
+          "markdown_line": 64
+        },
+        {
+          "corpus_id": "EPB-097",
+          "journal": "BMC Medical Research Methodology",
+          "year": 2024,
+          "doi": "10.1186/s12874-024-02356-6",
+          "excerpt_or_observation": "Table 1 links available conversions to the inputs they require.",
+          "source_anchor": "required inputs",
+          "markdown_line": 142
+        }
+      ]
+    },
+    "domain_specific_methodological_rigor": {
+      "comparative_reading": "EPB-102 records adaptations to a review appraisal instrument. EPB-111 quantifies shared trials. A well-conducted review can still share most of its evidence with another review, so the two checks answer different questions.",
+      "core_patterns": [
+        "Distinguish PRISMA reporting from study appraisal and outcome-level certainty assessment.",
+        "Identify any adaptation of a risk-of-bias or review appraisal tool and where readers can inspect it.",
+        "In networks, examine potential effect modifiers across comparisons alongside statistical checks for incoherence.",
+        "Quantify shared trials across reviews and explain how recurring evidence affects interpretation."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We adapted [instrument] for [design] and documented [changes] in [appendix].",
+        "Across comparisons, we examined [modifier distributions] and evaluated inconsistency using [test].",
+        "We assessed overlap using [measure] based on [unique studies] and [total occurrences]."
+      ],
+      "anti_patterns": [
+        "Treating a completed checklist as a quality rating",
+        "Declaring transitivity established by a nonsignificant test",
+        "Assuming record deduplication removes overlap among reviews"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-102",
+          "journal": "BMC Medicine",
+          "year": 2024,
+          "doi": "10.1186/s12916-024-03260-y",
+          "excerpt_or_observation": "The authors document adaptations for scoping reviews and qualitative syntheses in an appendix.",
+          "source_anchor": "adapted the AMSTAR 2",
+          "markdown_line": 104
+        },
+        {
+          "corpus_id": "EPB-111",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01172-y",
+          "excerpt_or_observation": "Corrected covered area assesses repeated randomised trials across included reviews.",
+          "source_anchor": "using the CCA",
+          "markdown_line": 143
+        },
+        {
+          "corpus_id": "EPB-090",
+          "journal": "BMJ",
+          "year": 2024,
+          "doi": "10.1136/bmj-2023-075847",
+          "excerpt_or_observation": "The authors report a global design-by-treatment interaction test when discussing transitivity.",
+          "source_anchor": "design-by-treatment",
+          "markdown_line": 153
+        },
+        {
+          "corpus_id": "EPB-100",
+          "journal": "American Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/aje/kwae232",
+          "excerpt_or_observation": "The primer distinguishes levels of certainty and discusses the domains underlying GRADE judgments.",
+          "source_anchor": "GRADE approach",
+          "markdown_line": 149
+        }
+      ]
+    }
+  },
+  "paper_reading_guide": [
+    {
+      "corpus_id": "EPB-074",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check the time origin for weight regain.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 5341,
+      "method_signals": [
+        "meta-regression",
+        "funnel plot",
+        "sensitivity analysis",
+        "interrupted time series"
+      ]
+    },
+    {
+      "corpus_id": "EPB-075",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish perceived trust from observed reliance.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 7830,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-076",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check the criteria for rating chatbot advice.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 3964,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-077",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check diagnostic thresholds for depression and anxiety.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 19423,
+      "method_signals": [
+        "I-squared / I2",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-078",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare human and algorithmic performance on common cases.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 6408,
+      "method_signals": [
+        "random-effects",
+        "meta-regression",
+        "funnel plot"
+      ]
+    },
+    {
+      "corpus_id": "EPB-079",
+      "role": "Primary corpus",
+      "reading_prompt": "Trace summary estimates back to user inputs.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5034,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "tau-squared",
+        "prediction interval",
+        "funnel plot",
+        "Egger"
+      ]
+    },
+    {
+      "corpus_id": "EPB-080",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check component coding against intervention arms.",
+      "detected_subtype": "network_meta_analysis",
+      "body_words": 53451,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "tau-squared",
+        "prediction interval",
+        "meta-regression",
+        "funnel plot",
+        "target trial",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-081",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate educational outcomes from changes in practice.",
+      "detected_subtype": "umbrella_review",
+      "body_words": 10192,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-082",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check the dose scale used for screen exposure.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 4312,
+      "method_signals": [
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-083",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish symptom-specific from aggregate distress outcomes.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 9677,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "Egger",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-084",
+      "role": "Primary corpus",
+      "reading_prompt": "Align follow-up across conversational interventions.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 6264,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "Egger",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-085",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate physical, psychological and social outcome families.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 5174,
+      "method_signals": [
+        "random-effects",
+        "funnel plot",
+        "Egger",
+        "propensity score",
+        "instrumental variable / Mendelian randomization"
+      ]
+    },
+    {
+      "corpus_id": "EPB-086",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish generative systems from rule-based comparators.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 10002,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "tau-squared",
+        "prediction interval",
+        "meta-regression",
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-087",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check comparator definitions across exercise regimens.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 8840,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot"
+      ]
+    },
+    {
+      "corpus_id": "EPB-088",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare thresholds for financial hardship.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 6788,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "Egger",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-089",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check whether exposure reviews share primary cohorts.",
+      "detected_subtype": "umbrella_review",
+      "body_words": 5063,
+      "method_signals": [
+        "I-squared / I2",
+        "prediction interval",
+        "meta-regression"
+      ]
+    },
+    {
+      "corpus_id": "EPB-090",
+      "role": "Primary corpus",
+      "reading_prompt": "Evaluate confidence for each exercise comparison.",
+      "detected_subtype": "network_meta_analysis",
+      "body_words": 9413,
+      "method_signals": [
+        "prediction interval",
+        "meta-regression",
+        "funnel plot",
+        "Egger",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-091",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check whether burnout and safety share a reporting source.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 19568,
+      "method_signals": [
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-092",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish invented references from inaccurate bibliographic details.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 4490,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-093",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate ethical concerns from observed adverse outcomes.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 5919,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-094",
+      "role": "Primary corpus",
+      "reading_prompt": "Preserve paired diagnostic outcomes across disease groups.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 8175,
+      "method_signals": [
+        "random-effects",
+        "DAG",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-095",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check how discharge and readmission windows are defined.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 3562,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-096",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare population denominators across injury surveillance systems.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 6180,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "Egger"
+      ]
+    },
+    {
+      "corpus_id": "EPB-097",
+      "role": "Primary corpus",
+      "reading_prompt": "Audit assumptions behind conversions of summary statistics.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 3456,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-098",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check temporality between physical activity and cognitive decline.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 10391,
+      "method_signals": [
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-099",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare model versions within examination formats.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 7638,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-100",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify when outcome-level narrative synthesis is warranted.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 4747,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-101",
+      "role": "Primary corpus",
+      "reading_prompt": "Contrast pooled morbidity with variation across prison settings.",
+      "detected_subtype": "umbrella_review",
+      "body_words": 6717,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "prediction interval",
+        "meta-regression",
+        "Egger"
+      ]
+    },
+    {
+      "corpus_id": "EPB-102",
+      "role": "Primary corpus",
+      "reading_prompt": "Trace overlap across effectiveness and implementation reviews.",
+      "detected_subtype": "umbrella_review",
+      "body_words": 21515,
+      "method_signals": [
+        "I-squared / I2",
+        "tau-squared"
+      ]
+    },
+    {
+      "corpus_id": "EPB-103",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check the educational exposure increment.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 7073,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-104",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate diagnostic speed from the contribution of stewardship.",
+      "detected_subtype": "network_meta_analysis",
+      "body_words": 6425,
+      "method_signals": [
+        "random-effects",
+        "prediction interval",
+        "funnel plot"
+      ]
+    },
+    {
+      "corpus_id": "EPB-105",
+      "role": "Primary corpus",
+      "reading_prompt": "Check whether clinicians and algorithms assessed identical material.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 12568,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-106",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check dose units across exercise interventions.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 22240,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "Egger"
+      ]
+    },
+    {
+      "corpus_id": "EPB-107",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish practice change from downstream patient outcomes.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 12493,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-108",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare morbidity ascertainment across regions.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 7703,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2",
+        "funnel plot",
+        "Egger",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-109",
+      "role": "Descriptive counts only",
+      "reading_prompt": "Check how study populations were classified.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 11090,
+      "method_signals": [
+        "I-squared / I2",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-110",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate literacy gains from mental health outcomes.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 11078,
+      "method_signals": [
+        "random-effects",
+        "meta-regression",
+        "funnel plot"
+      ]
+    },
+    {
+      "corpus_id": "EPB-111",
+      "role": "Primary corpus",
+      "reading_prompt": "Quantify repeated trials across reviews.",
+      "detected_subtype": "umbrella_review",
+      "body_words": 5646,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "funnel plot"
+      ]
+    }
+  ]
+}

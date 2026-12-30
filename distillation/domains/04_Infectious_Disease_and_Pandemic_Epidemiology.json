@@ -1,0 +1,725 @@
+{
+  "domain": "04_Infectious_Disease_and_Pandemic_Epidemiology",
+  "title": "Infectious Disease and Pandemic Epidemiology",
+  "paper_count": 38,
+  "primary_non_supplement_count": 38,
+  "provenance": "gpt-6.3-astra",
+  "audit_status": "VERIFIED",
+  "audited_by": "gpt-6.3-astra",
+  "corpus_ids_analyzed": [
+    "EPB-112",
+    "EPB-113",
+    "EPB-114",
+    "EPB-115",
+    "EPB-116",
+    "EPB-117",
+    "EPB-118",
+    "EPB-119",
+    "EPB-120",
+    "EPB-121",
+    "EPB-122",
+    "EPB-123",
+    "EPB-124",
+    "EPB-125",
+    "EPB-126",
+    "EPB-127",
+    "EPB-128",
+    "EPB-129",
+    "EPB-130",
+    "EPB-131",
+    "EPB-132",
+    "EPB-133",
+    "EPB-134",
+    "EPB-135",
+    "EPB-136",
+    "EPB-137",
+    "EPB-138",
+    "EPB-139",
+    "EPB-140",
+    "EPB-141",
+    "EPB-142",
+    "EPB-143",
+    "EPB-144",
+    "EPB-145",
+    "EPB-146",
+    "EPB-147",
+    "EPB-148",
+    "EPB-149"
+  ],
+  "probable_supplement_ids": [],
+  "quantitative_profile": {
+    "year_distribution": {
+      "2024": 21,
+      "2025": 14,
+      "2026": 3
+    },
+    "quartile_split": {
+      "Q1": 34,
+      "Q2": 4
+    },
+    "median_body_words": 5555.0,
+    "top_journals": {
+      "Emerging Infectious Diseases": 10,
+      "Infectious Diseases of Poverty": 6,
+      "BMJ Global Health": 4,
+      "PLOS Neglected Tropical Diseases": 3,
+      "The Lancet Infectious Diseases": 3,
+      "Clinical Infectious Diseases": 2,
+      "BMC Infectious Diseases": 2,
+      "Journal of Infectious Diseases": 1,
+      "The Lancet Public Health": 1,
+      "Journal of Global Health": 1,
+      "Eurosurveillance": 1,
+      "Globalization and Health": 1,
+      "Frontiers in Public Health": 1,
+      "The Lancet Global Health": 1,
+      "BMC Public Health": 1
+    },
+    "review_subtypes": {
+      "narrative_or_commission_review": 32,
+      "scoping_review": 4,
+      "systematic_review_meta_analysis": 2
+    },
+    "reporting_guidelines": {
+      "PRISMA": 4,
+      "PRISMA-ScR": 2,
+      "GRADE": 1,
+      "AMSTAR": 1
+    },
+    "biostat_epi_methods": {
+      "I-squared / I2": 1,
+      "Egger": 1,
+      "Bayesian": 1,
+      "funnel plot": 1,
+      "sensitivity analysis": 1,
+      "meta-regression": 1
+    },
+    "section_shares": {
+      "abstract": {
+        "detected": 37,
+        "median_body_percent": 4.04
+      },
+      "intro": {
+        "detected": 24,
+        "median_body_percent": 7.75
+      },
+      "methods": {
+        "detected": 19,
+        "median_body_percent": 9.01
+      },
+      "results": {
+        "detected": 11,
+        "median_body_percent": 45.44
+      },
+      "discussion": {
+        "detected": 9,
+        "median_body_percent": 22.39
+      },
+      "conclusions": {
+        "detected": 29,
+        "median_body_percent": 4.16
+      }
+    },
+    "primary_only": {
+      "year_distribution": {
+        "2024": 21,
+        "2025": 14,
+        "2026": 3
+      },
+      "quartile_split": {
+        "Q1": 34,
+        "Q2": 4
+      },
+      "median_body_words": 5555.0,
+      "top_journals": {
+        "Emerging Infectious Diseases": 10,
+        "Infectious Diseases of Poverty": 6,
+        "BMJ Global Health": 4,
+        "PLOS Neglected Tropical Diseases": 3,
+        "The Lancet Infectious Diseases": 3,
+        "Clinical Infectious Diseases": 2,
+        "BMC Infectious Diseases": 2,
+        "Journal of Infectious Diseases": 1,
+        "The Lancet Public Health": 1,
+        "Journal of Global Health": 1,
+        "Eurosurveillance": 1,
+        "Globalization and Health": 1,
+        "Frontiers in Public Health": 1,
+        "The Lancet Global Health": 1,
+        "BMC Public Health": 1
+      },
+      "review_subtypes": {
+        "narrative_or_commission_review": 32,
+        "scoping_review": 4,
+        "systematic_review_meta_analysis": 2
+      },
+      "reporting_guidelines": {
+        "PRISMA": 4,
+        "PRISMA-ScR": 2,
+        "GRADE": 1,
+        "AMSTAR": 1
+      },
+      "biostat_epi_methods": {
+        "I-squared / I2": 1,
+        "Egger": 1,
+        "Bayesian": 1,
+        "funnel plot": 1,
+        "sensitivity analysis": 1,
+        "meta-regression": 1
+      },
+      "section_shares": {
+        "abstract": {
+          "detected": 37,
+          "median_body_percent": 4.04
+        },
+        "intro": {
+          "detected": 24,
+          "median_body_percent": 7.75
+        },
+        "methods": {
+          "detected": 19,
+          "median_body_percent": 9.01
+        },
+        "results": {
+          "detected": 11,
+          "median_body_percent": 45.44
+        },
+        "discussion": {
+          "detected": 9,
+          "median_body_percent": 22.39
+        },
+        "conclusions": {
+          "detected": 29,
+          "median_body_percent": 4.16
+        }
+      }
+    },
+    "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."
+  },
+  "dimensions": {
+    "topic_entry_and_gap_framing": {
+      "core_patterns": [
+        "Begin with the decision that changes when a suspected case becomes a confirmed infection.",
+        "Locate residual disease after prevention gains by age group and setting.",
+        "Define the susceptible contact before asking whether breakthrough cases sustain spread.",
+        "Use a scoping question when service disruption spans delivery, financing and research."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Although [outcome] declined in [group], it plateaued in [group].",
+        "Among contacts of [case definition], how often did [secondary event] occur?",
+        "We mapped interruptions to [programme] across [delivery stages]."
+      ],
+      "anti_patterns": [
+        "Opening with global incidence while leaving the local diagnostic dilemma implicit.",
+        "Treating a newly detected lineage as evidence of faster spread.",
+        "Calling a programme inventory an effectiveness review."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-119",
+          "journal": "The Lancet Infectious Diseases",
+          "year": 2025,
+          "doi": "10.1016/s1473-3099(25)00292-0",
+          "excerpt_or_observation": "Declines in tetanus deaths give way to a plateau among children and adults."
+        },
+        {
+          "corpus_id": "EPB-147",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2024,
+          "doi": "10.3201/eid3009.240150",
+          "excerpt_or_observation": "The review narrows infectiousness to onward transmission after secondary vaccination failure."
+        },
+        {
+          "corpus_id": "EPB-143",
+          "journal": "Infectious Diseases of Poverty",
+          "year": 2024,
+          "doi": "10.1186/s40249-024-01223-2",
+          "excerpt_or_observation": "The review considers pandemic interruptions against neglected tropical disease elimination targets."
+        }
+      ]
+    },
+    "section_and_paragraph_architecture": {
+      "core_patterns": [
+        "Organise recognition reviews from exposure history through signs to diagnostic support.",
+        "Order surveillance paragraphs by the stage at which a signal becomes observable.",
+        "In susceptibility reviews introduce authorised agents before tabulating mutations.",
+        "After study selection, move from geographic coverage to the consequences of testing."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Ask first about [exposure], then assess [syndrome] using [severity scale].",
+        "At [stage], [source] can signal [risk] before [outcome].",
+        "Of [studies] in [countries], [subset] documented [management decision]."
+      ],
+      "anti_patterns": [
+        "Burying exposure history in a molecular account.",
+        "Alternating between drug and lineage without a stable comparison axis.",
+        "Reporting treatment patterns before defining eligibility."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-119",
+          "journal": "The Lancet Infectious Diseases",
+          "year": 2025,
+          "doi": "10.1016/s1473-3099(25)00292-0",
+          "excerpt_or_observation": "The clinical account pairs targeted questions about injuries and injections with severity assessment using the modified Ablett score."
+        },
+        {
+          "corpus_id": "EPB-124",
+          "journal": "BMJ Global Health",
+          "year": 2025,
+          "doi": "10.1136/bmjgh-2024-016870",
+          "excerpt_or_observation": "Compartmental stages organise the discussion of transmission risk and candidate data sources."
+        },
+        {
+          "corpus_id": "EPB-123",
+          "journal": "PLOS Neglected Tropical Diseases",
+          "year": 2025,
+          "doi": "10.1371/journal.pntd.0013196",
+          "excerpt_or_observation": "Eligibility specifies West African adults before the results enumerate ten studies in four countries."
+        }
+      ]
+    },
+    "surface_language_and_register": {
+      "core_patterns": [
+        "Reserve detection for a laboratory or surveillance observation.",
+        "Attach susceptibility verbs to a named agent and assay endpoint.",
+        "Use conditional language when explaining variation in case fatality across populations.",
+        "Name the decision maker when converting diagnostic evidence into clinical advice."
+      ],
+      "rhetorical_moves_and_templates": [
+        "[Substitution] reduced susceptibility to [agent] under [assay conditions].",
+        "Differences in [case fatality] may reflect [testing or access].",
+        "We suggest asking about [specific portal of entry] in patients with [presentation]."
+      ],
+      "anti_patterns": [
+        "Using virulence as a synonym for observed case fatality.",
+        "Describing laboratory escape as treatment failure.",
+        "Calling an unascertained exposure absent."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-128",
+          "journal": "Eurosurveillance",
+          "year": 2025,
+          "doi": "10.2807/1560-7917.es.2025.30.10.2400252",
+          "excerpt_or_observation": "The results attribute reduced nirmatrelvir susceptibility to specified substitutions in nsp5."
+        },
+        {
+          "corpus_id": "EPB-121",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2025,
+          "doi": "10.3201/eid3108.241551",
+          "excerpt_or_observation": "The discussion qualifies fatality comparisons by testing, demographic composition and access to care."
+        },
+        {
+          "corpus_id": "EPB-119",
+          "journal": "The Lancet Infectious Diseases",
+          "year": 2025,
+          "doi": "10.1016/s1473-3099(25)00292-0",
+          "excerpt_or_observation": "The authors recommend asking specifically about motorbike accidents, piercings and injections."
+        }
+      ]
+    },
+    "argumentation_and_evidence_synthesis": {
+      "core_patterns": [
+        "Keep exposed contacts, susceptible contacts and transmitting index cases in separate counts.",
+        "Pair the magnitude of a susceptibility shift with the frequency of the mutation.",
+        "Synthesize diagnostic studies by the action taken after a result.",
+        "For service disruptions, distinguish reports of interruption from forecasts of delayed elimination."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Of [exposed contacts], [number] were susceptible and [number] became cases.",
+        "Although [shift] was large, [mutation] occurred in [fraction].",
+        "Despite [test result], [treatment] was prescribed in [number] studies."
+      ],
+      "anti_patterns": [
+        "Dividing secondary cases by all index cases and calling the result an attack rate.",
+        "Weighting rare escape mutations by fold change alone.",
+        "Inferring individual prescribing prevalence from study counts."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-147",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2024,
+          "doi": "10.3201/eid3009.240150",
+          "excerpt_or_observation": "More than 3,030 contacts were exposed, but only 180 were classified as susceptible."
+        },
+        {
+          "corpus_id": "EPB-128",
+          "journal": "Eurosurveillance",
+          "year": 2025,
+          "doi": "10.2807/1560-7917.es.2025.30.10.2400252",
+          "excerpt_or_observation": "A reduction of at least 100-fold in sotrovimab susceptibility is discussed alongside mutation frequencies below 0.01%."
+        },
+        {
+          "corpus_id": "EPB-123",
+          "journal": "PLOS Neglected Tropical Diseases",
+          "year": 2025,
+          "doi": "10.1371/journal.pntd.0013196",
+          "excerpt_or_observation": "Five studies reported systematic antimalarial prescribing despite negative malaria results."
+        }
+      ]
+    },
+    "interpretation_boundaries_and_limitations": {
+      "core_patterns": [
+        "Explain how failure to report uneventful investigations could inflate apparent spread.",
+        "Separate genomic differences from evidence of a change in clinical severity.",
+        "State which assay differences weaken comparisons across variants.",
+        "Identify the service record needed to test a proposed disruption pathway."
+      ],
+      "rhetorical_moves_and_templates": [
+        "If investigations with [few events] were less often reported, [risk] may be overstated.",
+        "The observed deletion establishes [sequence difference], while [phenotypic consequence] remains uncertain.",
+        "To assess [interruption], compare [delivery records] across [periods]."
+      ],
+      "anti_patterns": [
+        "Declaring zero transmission from sparse follow-up.",
+        "Attributing fatality differences to lineage alone.",
+        "Projecting an elimination date from funding changes."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-147",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2024,
+          "doi": "10.3201/eid3009.240150",
+          "excerpt_or_observation": "The authors consider selective reporting of outbreaks with few or no transmission events."
+        },
+        {
+          "corpus_id": "EPB-121",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2025,
+          "doi": "10.3201/eid3108.241551",
+          "excerpt_or_observation": "The report describes a 1,142-base-pair deletion relative to clade Ia and separately discusses biases in fatality estimates."
+        },
+        {
+          "corpus_id": "EPB-128",
+          "journal": "Eurosurveillance",
+          "year": 2025,
+          "doi": "10.2807/1560-7917.es.2025.30.10.2400252",
+          "excerpt_or_observation": "Variation in neutralisation results limits interpretation of susceptibility comparisons."
+        }
+      ]
+    },
+    "figure_table_and_visual_synergy": {
+      "core_patterns": [
+        "Use a diagnostic table to align supportive findings, pitfalls and recommendations.",
+        "Identify omitted lineages and the distance scale directly in a phylogeny caption.",
+        "Cross-reference drug, variant and substitution in a lookup table.",
+        "Direct readers to sparse studies in the plot when discussing reporting bias."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Table [n] pairs each test with [supportive finding] and [pitfall].",
+        "Panel [letter] excludes [clade]. Scale bars denote [unit].",
+        "For [agent], see [table] for fold changes by [variant and substitution]."
+      ],
+      "anti_patterns": [
+        "Leaving the tree scale implicit.",
+        "Repeating every mutation in prose.",
+        "Listing tests without describing how to interpret the result."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-119",
+          "journal": "The Lancet Infectious Diseases",
+          "year": 2025,
+          "doi": "10.1016/s1473-3099(25)00292-0",
+          "excerpt_or_observation": "Table 2 places advantages, pitfalls and recommendations beside supportive diagnostic findings."
+        },
+        {
+          "corpus_id": "EPB-121",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2025,
+          "doi": "10.3201/eid3108.241551",
+          "excerpt_or_observation": "The tree caption specifies the exclusion of clade Ia from panel B and defines substitutions per site."
+        },
+        {
+          "corpus_id": "EPB-128",
+          "journal": "Eurosurveillance",
+          "year": 2025,
+          "doi": "10.2807/1560-7917.es.2025.30.10.2400252",
+          "excerpt_or_observation": "Supplementary Table 1 links amino acid substitutions and fold changes to agents, variants and references."
+        },
+        {
+          "corpus_id": "EPB-147",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2024,
+          "doi": "10.3201/eid3009.240150",
+          "excerpt_or_observation": "Figure 2 relates study effects to case counts and is revisited in the reporting-bias discussion."
+        }
+      ]
+    },
+    "domain_specific_methodological_rigor": {
+      "core_patterns": [
+        "Specify the immune history defining the index case.",
+        "Report attack rates separately from the estimated reproduction number and its interval.",
+        "Fix the regulatory jurisdiction and approval cutoff for therapeutic inventories.",
+        "Distinguish serological measures of susceptibility from participatory reports of illness."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We defined index cases by [vaccination history and laboratory criteria].",
+        "Across [studies], attack rates ranged from [a] to [b], whereas estimated reproduction was [estimate and interval].",
+        "Eligible agents held [authority] approval by [date]."
+      ],
+      "anti_patterns": [
+        "Equating a proportion of transmitters with mean secondary infections.",
+        "Assuming a drug list applies across regulatory settings.",
+        "Treating voluntary symptom reports as a representative serosurvey."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-147",
+          "journal": "Emerging Infectious Diseases",
+          "year": 2024,
+          "doi": "10.3201/eid3009.240150",
+          "excerpt_or_observation": "The synthesis reports attack rates of 0–6.25% separately from an effective reproduction estimate of 0.063."
+        },
+        {
+          "corpus_id": "EPB-128",
+          "journal": "Eurosurveillance",
+          "year": 2025,
+          "doi": "10.2807/1560-7917.es.2025.30.10.2400252",
+          "excerpt_or_observation": "The scope specifies 14 variants and therapeutics authorised in the European Union or European Economic Area."
+        },
+        {
+          "corpus_id": "EPB-124",
+          "journal": "BMJ Global Health",
+          "year": 2025,
+          "doi": "10.1136/bmjgh-2024-016870",
+          "excerpt_or_observation": "The authors discuss embedded serosurveys for susceptibility and volunteer participation as distinct surveillance options."
+        }
+      ]
+    }
+  },
+  "paper_level_reading_notes": [
+    {
+      "corpus_id": "EPB-112",
+      "doi": "10.1093/cid/ciaf673",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish acute symptom relief from prevention of recurrent candidiasis."
+    },
+    {
+      "corpus_id": "EPB-113",
+      "doi": "10.1093/infdis/jiag096",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate immune recognition of phages from loss of therapeutic activity."
+    },
+    {
+      "corpus_id": "EPB-114",
+      "doi": "10.1186/s40249-025-01405-6",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Trace residues, resistant organisms and resistance genes through distinct waste pathways."
+    },
+    {
+      "corpus_id": "EPB-115",
+      "doi": "10.1371/journal.pntd.0012735",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Connect each antileishmanial target to a treatment constraint."
+    },
+    {
+      "corpus_id": "EPB-116",
+      "doi": "10.1186/s12879-025-10478-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify the resistant Salmonella phenotype before assessing control options."
+    },
+    {
+      "corpus_id": "EPB-117",
+      "doi": "10.1016/s2468-2667(25)00095-7",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Stratify workplace interventions by outcome, particularly stress reduction."
+    },
+    {
+      "corpus_id": "EPB-118",
+      "doi": "10.3201/eid3109.241700",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Use local transmission ecology to examine the designation of endemicity."
+    },
+    {
+      "corpus_id": "EPB-119",
+      "doi": "10.1016/s1473-3099(25)00292-0",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Connect minor injuries to the exposure history that prompts recognition."
+    },
+    {
+      "corpus_id": "EPB-120",
+      "doi": "10.1186/s12879-025-11784-8",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Compare clades within defined outbreak periods and ascertainment systems."
+    },
+    {
+      "corpus_id": "EPB-121",
+      "doi": "10.3201/eid3108.241551",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Distinguish sequence divergence from differences in clinical severity."
+    },
+    {
+      "corpus_id": "EPB-122",
+      "doi": "10.1136/bmjgh-2024-016711",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify how gendered access or exposure may alter antimicrobial use."
+    },
+    {
+      "corpus_id": "EPB-123",
+      "doi": "10.1371/journal.pntd.0013196",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Trace negative malaria tests through subsequent prescribing decisions."
+    },
+    {
+      "corpus_id": "EPB-124",
+      "doi": "10.1136/bmjgh-2024-016870",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Ask which risk signals precede routine case detection."
+    },
+    {
+      "corpus_id": "EPB-125",
+      "doi": "10.1186/s40249-025-01337-1",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Allocate prevention responsibilities across human, animal and environmental systems."
+    },
+    {
+      "corpus_id": "EPB-126",
+      "doi": "10.1186/s40249-025-01378-6",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish mobility connections from contacts capable of transmission."
+    },
+    {
+      "corpus_id": "EPB-127",
+      "doi": "10.7189/jogh.15.03025",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate regional coordination within particular antimicrobial resistance pathways."
+    },
+    {
+      "corpus_id": "EPB-128",
+      "doi": "10.2807/1560-7917.es.2025.30.10.2400252",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Pair each mutation with an agent, assay result and frequency."
+    },
+    {
+      "corpus_id": "EPB-129",
+      "doi": "10.3201/eid3003.231098",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish naturally infected mammalian hosts from sustained transmission chains."
+    },
+    {
+      "corpus_id": "EPB-130",
+      "doi": "10.1186/s12992-024-01046-8",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Link each development objective to a specific resistance mechanism or policy."
+    },
+    {
+      "corpus_id": "EPB-131",
+      "doi": "10.1016/s1473-3099(24)00455-9",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate active vaccination from passive protection by recipient group."
+    },
+    {
+      "corpus_id": "EPB-132",
+      "doi": "10.3389/fpubh.2024.1445961",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify which population contributes to the wastewater catchment."
+    },
+    {
+      "corpus_id": "EPB-133",
+      "doi": "10.1016/s2214-109x(23)00554-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Contrast resource allocation with the geography of resistance priorities."
+    },
+    {
+      "corpus_id": "EPB-134",
+      "doi": "10.1016/s1473-3099(24)00438-9",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Define the viral sublineage before inferring expansion across hosts."
+    },
+    {
+      "corpus_id": "EPB-135",
+      "doi": "10.1186/s12889-024-17766-w",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Differentiate campaign reach from measured changes in antimicrobial use."
+    },
+    {
+      "corpus_id": "EPB-136",
+      "doi": "10.3201/eid3005.231647",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Connect tick exposure and geography to the clinical differential."
+    },
+    {
+      "corpus_id": "EPB-137",
+      "doi": "10.1093/cid/ciae302",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Make the criteria for continuing suppressive antibiotics explicit."
+    },
+    {
+      "corpus_id": "EPB-138",
+      "doi": "10.3201/eid3003.230861",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Keep concurrent clade circulation distinct from temporal replacement in Cameroon."
+    },
+    {
+      "corpus_id": "EPB-139",
+      "doi": "10.1136/bmjgh-2023-014386",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the outbreak decision that faster testing could advance."
+    },
+    {
+      "corpus_id": "EPB-140",
+      "doi": "10.1186/s40249-024-01257-6",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate stigma reduction from changes in mental health."
+    },
+    {
+      "corpus_id": "EPB-141",
+      "doi": "10.1186/s40249-024-01207-2",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Condition projections of West Nile virus circulation on local ecology."
+    },
+    {
+      "corpus_id": "EPB-142",
+      "doi": "10.3201/eid3005.231646",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Move from viral interactions to clinically relevant pathogenic hypotheses."
+    },
+    {
+      "corpus_id": "EPB-143",
+      "doi": "10.1186/s40249-024-01223-2",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Identify the delivery channel interrupted by pandemic restrictions."
+    },
+    {
+      "corpus_id": "EPB-144",
+      "doi": "10.1371/journal.pntd.0012282",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Relate diagnostic sensitivity to low-intensity infections during elimination."
+    },
+    {
+      "corpus_id": "EPB-145",
+      "doi": "10.3201/eid3011.241220",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate observed Oropouche outbreaks from prospective geographic risk."
+    },
+    {
+      "corpus_id": "EPB-146",
+      "doi": "10.1136/bmjgh-2023-012874",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Name the parties bearing the costs of resistance control."
+    },
+    {
+      "corpus_id": "EPB-147",
+      "doi": "10.3201/eid3009.240150",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Preserve susceptible contacts as the denominator for secondary attack."
+    },
+    {
+      "corpus_id": "EPB-148",
+      "doi": "10.3201/eid3008.240181",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish microbiome membership from a demonstrated pathogenic role."
+    },
+    {
+      "corpus_id": "EPB-149",
+      "doi": "10.3201/eid3006.231338",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the reservoir targeted by each decolonisation strategy."
+    }
+  ]
+}

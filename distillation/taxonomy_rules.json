@@ -1,0 +1,312 @@
+{
+  "taxonomy": [
+    {
+      "folder": "01_Causal_Inference_and_Biostatistics",
+      "title": "Causal Inference and Biostatistics",
+      "description": "Reviews on causal identification, statistical modeling, measurement error, missing data, and advanced biostatistical methods for epidemiologic data.",
+      "target_quota": 35,
+      "strong_keywords": [
+        "causal inference",
+        "target trial emulation",
+        "propensity score",
+        "instrumental variable",
+        "marginal structural model",
+        "g-computation",
+        "directed acyclic graph",
+        "collider bias",
+        "mediation analysis",
+        "time-varying confounding",
+        "multiple imputation",
+        "measurement error",
+        "Bayesian hierarchical model",
+        "survival analysis",
+        "heterogeneity of treatment effect"
+      ],
+      "general_keywords": [
+        "confounding",
+        "selection bias",
+        "sensitivity analysis",
+        "longitudinal data",
+        "generalized estimating equations",
+        "mixed effects model",
+        "prediction modeling",
+        "discrimination",
+        "calibration",
+        "cross-validation",
+        "overfitting",
+        "statistical power"
+      ],
+      "distillation_focus": [
+        "causal assumptions and identifiability conditions",
+        "bias taxonomy and sources of confounding",
+        "effect metrics and target estimands",
+        "model specification and diagnostics",
+        "limitations and future research directions"
+      ]
+    },
+    {
+      "folder": "02_Epidemiological_Methods_and_Study_Design",
+      "title": "Epidemiological Methods and Study Design",
+      "description": "Reviews covering cohort, case-control, cross-sectional, case-crossover, registry-based, and pragmatic study designs, including validity and bias prevention.",
+      "target_quota": 38,
+      "strong_keywords": [
+        "cohort study",
+        "case-control study",
+        "cross-sectional design",
+        "case-crossover design",
+        "registry-based study",
+        "pragmatic trial",
+        "cluster randomized trial",
+        "stepped wedge design",
+        "sampling strategy",
+        "ascertainment bias",
+        "loss to follow-up",
+        "misclassification",
+        "information bias",
+        "recall bias",
+        "validity and reliability"
+      ],
+      "general_keywords": [
+        "observational study",
+        "risk factor",
+        "incidence",
+        "prevalence",
+        "follow-up",
+        "exposure assessment",
+        "outcome ascertainment",
+        "study protocol",
+        "generalizability",
+        "temporality",
+        "dose-response",
+        "screening"
+      ],
+      "distillation_focus": [
+        "study design strengths and weaknesses",
+        "bias prevention and control",
+        "sampling and selection procedures",
+        "outcome and exposure definitions",
+        "reproducibility and reporting gaps"
+      ]
+    },
+    {
+      "folder": "03_Evidence_Synthesis_Meta_Analysis_and_Reporting",
+      "title": "Evidence Synthesis, Meta-Analysis and Reporting",
+      "description": "Reviews on systematic reviews, meta-analysis, network meta-analysis, risk-of-bias assessment, and reporting standards such as PRISMA and GRADE.",
+      "target_quota": 38,
+      "strong_keywords": [
+        "systematic review",
+        "meta-analysis",
+        "network meta-analysis",
+        "individual participant data meta-analysis",
+        "publication bias",
+        "heterogeneity",
+        "I-squared statistic",
+        "random effects model",
+        "fixed effects model",
+        "risk of bias",
+        "GRADE certainty",
+        "PRISMA guideline",
+        "subgroup analysis",
+        "meta-regression",
+        "umbrella review"
+      ],
+      "general_keywords": [
+        "effect pooling",
+        "forest plot",
+        "funnel plot",
+        "sensitivity analysis",
+        "trial sequential analysis",
+        "evidence quality",
+        "study selection",
+        "data extraction",
+        "protocol registration",
+        "living systematic review",
+        "rapid review",
+        "scoping review"
+      ],
+      "distillation_focus": [
+        "synthesis model assumptions",
+        "heterogeneity quantification and exploration",
+        "publication and selective reporting bias",
+        "certainty of evidence grading",
+        "reporting checklist adherence"
+      ]
+    },
+    {
+      "folder": "04_Infectious_Disease_and_Pandemic_Epidemiology",
+      "title": "Infectious Disease and Pandemic Epidemiology",
+      "description": "Reviews on transmission dynamics, outbreak analytics, vaccine effectiveness, antimicrobial resistance, and epidemic preparedness and response.",
+      "target_quota": 38,
+      "strong_keywords": [
+        "reproduction number",
+        "transmission dynamics",
+        "serial interval",
+        "incubation period",
+        "vaccine effectiveness",
+        "herd immunity",
+        "antimicrobial resistance",
+        "outbreak investigation",
+        "contact tracing",
+        "phylodynamics",
+        "seasonal influenza",
+        "SARS-CoV-2",
+        "pandemic preparedness",
+        "zoonotic spillover",
+        "infection fatality rate"
+      ],
+      "general_keywords": [
+        "infectious disease",
+        "epidemic curve",
+        "surveillance",
+        "immunization",
+        "pathogen genomics",
+        "healthcare-associated infection",
+        "vector-borne disease",
+        "quarantine",
+        "isolation",
+        "seroprevalence",
+        "asymptomatic transmission",
+        "public health response"
+      ],
+      "distillation_focus": [
+        "transmission parameters and assumptions",
+        "dynamic model structure and calibration",
+        "surveillance and case definitions",
+        "intervention effect metrics",
+        "uncertainty and pandemic decision-making gaps"
+      ]
+    },
+    {
+      "folder": "05_Chronic_Disease_NCD_and_Clinical_Epidemiology",
+      "title": "Chronic Disease, NCD and Clinical Epidemiology",
+      "description": "Reviews on epidemiology of noncommunicable diseases, clinical prediction, multimorbidity, and patient-centered outcomes across care settings.",
+      "target_quota": 38,
+      "strong_keywords": [
+        "noncommunicable disease",
+        "cardiovascular disease",
+        "type 2 diabetes",
+        "cancer epidemiology",
+        "chronic kidney disease",
+        "respiratory disease",
+        "multimorbidity",
+        "clinical prediction model",
+        "prognostic factor",
+        "screening accuracy",
+        "diagnostic test evaluation",
+        "patient-reported outcome",
+        "real-world evidence",
+        "pharmacoepidemiology",
+        "risk stratification"
+      ],
+      "general_keywords": [
+        "disease burden",
+        "risk factor",
+        "lifestyle intervention",
+        "secondary prevention",
+        "clinical registry",
+        "biomarker",
+        "comorbidity",
+        "disability-adjusted life years",
+        "health-related quality of life",
+        "hospitalization",
+        "treatment adherence",
+        "clinical guideline"
+      ],
+      "distillation_focus": [
+        "disease definitions and case ascertainment",
+        "predictor-outcome associations and effect sizes",
+        "model performance and validation",
+        "bias in clinical measurement",
+        "translation to clinical practice"
+      ]
+    },
+    {
+      "folder": "06_Environmental_Social_and_Occupational_Health",
+      "title": "Environmental, Social and Occupational Health",
+      "description": "Reviews on environmental exposures, social determinants, occupational hazards, and health inequalities across populations.",
+      "target_quota": 35,
+      "strong_keywords": [
+        "air pollution",
+        "fine particulate matter",
+        "temperature exposure",
+        "environmental justice",
+        "social determinants of health",
+        "occupational exposure",
+        "chemical exposure",
+        "built environment",
+        "neighborhood deprivation",
+        "occupational cohort",
+        "epidemiologic transition",
+        "health inequality",
+        "life-course exposure",
+        "exposome",
+        "injury epidemiology"
+      ],
+      "general_keywords": [
+        "environmental epidemiology",
+        "social epidemiology",
+        "occupational health",
+        "workplace hazard",
+        "housing quality",
+        "green space",
+        "climate change",
+        "mortality displacement",
+        "cumulative exposure",
+        "socioeconomic status",
+        "disparities",
+        "vulnerable populations"
+      ],
+      "distillation_focus": [
+        "exposure assessment methods and validity",
+        "confounding and contextual bias",
+        "effect modification by social factors",
+        "attributable burden and counterfactual comparison",
+        "policy-relevant equity implications"
+      ]
+    },
+    {
+      "folder": "07_Global_Public_Health_Policy_Systems_and_Digital_Health",
+      "title": "Global Public Health, Policy, Systems and Digital Health",
+      "description": "Reviews on health systems, global health policy, implementation science, digital health interventions, and public health service delivery.",
+      "target_quota": 38,
+      "strong_keywords": [
+        "health system strengthening",
+        "universal health coverage",
+        "implementation science",
+        "digital health",
+        "electronic health records",
+        "telemedicine",
+        "mHealth intervention",
+        "health policy evaluation",
+        "global burden of disease",
+        "health financing",
+        "primary health care",
+        "community health worker",
+        "health information system",
+        "interrupted time series",
+        "difference-in-differences"
+      ],
+      "general_keywords": [
+        "public health surveillance",
+        "health services research",
+        "quality improvement",
+        "access to care",
+        "health equity",
+        "program evaluation",
+        "governance",
+        "workforce",
+        "vaccination program",
+        "behavioral intervention",
+        "scaling up",
+        "sustainability"
+      ],
+      "distillation_focus": [
+        "policy intervention and comparator definition",
+        "implementation outcomes and fidelity",
+        "digital health validity and usability",
+        "health system performance metrics",
+        "scalability and sustainability considerations"
+      ]
+    }
+  ]
+}

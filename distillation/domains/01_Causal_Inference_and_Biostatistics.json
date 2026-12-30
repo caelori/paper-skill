@@ -1,0 +1,1044 @@
+{
+  "domain": "01_Causal_Inference_and_Biostatistics",
+  "title": "Causal Inference and Biostatistics",
+  "paper_count": 35,
+  "primary_non_supplement_count": 35,
+  "provenance": "gpt-6.3-astra",
+  "audit_status": "VERIFIED",
+  "audited_by": "gpt-6.3-astra",
+  "corpus_ids_analyzed": [
+    "EPB-001",
+    "EPB-002",
+    "EPB-003",
+    "EPB-004",
+    "EPB-005",
+    "EPB-006",
+    "EPB-007",
+    "EPB-008",
+    "EPB-009",
+    "EPB-010",
+    "EPB-011",
+    "EPB-012",
+    "EPB-013",
+    "EPB-014",
+    "EPB-015",
+    "EPB-016",
+    "EPB-017",
+    "EPB-018",
+    "EPB-019",
+    "EPB-020",
+    "EPB-021",
+    "EPB-022",
+    "EPB-023",
+    "EPB-024",
+    "EPB-025",
+    "EPB-026",
+    "EPB-027",
+    "EPB-028",
+    "EPB-029",
+    "EPB-030",
+    "EPB-031",
+    "EPB-032",
+    "EPB-033",
+    "EPB-034",
+    "EPB-035"
+  ],
+  "quantitative_profile": {
+    "n": 35,
+    "year_distribution": {
+      "2024": 19,
+      "2025": 12,
+      "2026": 4
+    },
+    "quartiles": {
+      "Q1": 32,
+      "Q2": 3
+    },
+    "median_body_words": 8249,
+    "top_journals": {
+      "Statistics in Medicine": 9,
+      "Statistical Methods in Medical Research": 6,
+      "American Journal of Epidemiology": 6,
+      "Biometrical Journal": 3,
+      "Biostatistics": 2,
+      "Biometrics": 2,
+      "Epidemiology": 1,
+      "International Journal for Equity in Health": 1,
+      "npj Digital Medicine": 1,
+      "European Journal of Epidemiology": 1,
+      "BMC Medicine": 1,
+      "Biometrika": 1,
+      "International Journal of Epidemiology": 1
+    },
+    "review_subtypes": {
+      "methodological_tutorial_or_framework": 34,
+      "scoping_review": 1
+    },
+    "reporting_guidelines": {
+      "PRISMA": 3,
+      "CONSORT": 1,
+      "PRISMA-ScR": 1
+    },
+    "biostat_epi_methods": {
+      "DAG": 20,
+      "Bayesian": 15,
+      "g-computation / g-formula": 14,
+      "sensitivity analysis": 13,
+      "propensity score": 12,
+      "instrumental variable / Mendelian randomization": 11,
+      "random-effects": 11,
+      "survival / Cox / competing risks": 8,
+      "TMLE": 8,
+      "fixed-effects": 7,
+      "multiple imputation": 7,
+      "IPTW": 5,
+      "target trial": 4,
+      "negative control": 4,
+      "I-squared / I2": 3,
+      "tau-squared": 2,
+      "meta-regression": 1,
+      "Egger": 1,
+      "difference-in-differences": 1
+    },
+    "section_shares": {
+      "abstract": {
+        "detected": 35,
+        "median_body_percent": 2.42
+      },
+      "intro": {
+        "detected": 31,
+        "median_body_percent": 9.84
+      },
+      "methods": {
+        "detected": 8,
+        "median_body_percent": 30.27
+      },
+      "results": {
+        "detected": 8,
+        "median_body_percent": 7.09
+      },
+      "discussion": {
+        "detected": 22,
+        "median_body_percent": 10.17
+      },
+      "limitations": {
+        "detected": 2,
+        "median_body_percent": 4.45
+      },
+      "conclusions": {
+        "detected": 13,
+        "median_body_percent": 3.61
+      }
+    },
+    "excluding_probable_supplements": {
+      "n": 35,
+      "year_distribution": {
+        "2024": 19,
+        "2025": 12,
+        "2026": 4
+      },
+      "quartiles": {
+        "Q1": 32,
+        "Q2": 3
+      },
+      "median_body_words": 8249,
+      "top_journals": {
+        "Statistics in Medicine": 9,
+        "Statistical Methods in Medical Research": 6,
+        "American Journal of Epidemiology": 6,
+        "Biometrical Journal": 3,
+        "Biostatistics": 2,
+        "Biometrics": 2,
+        "Epidemiology": 1,
+        "International Journal for Equity in Health": 1,
+        "npj Digital Medicine": 1,
+        "European Journal of Epidemiology": 1,
+        "BMC Medicine": 1,
+        "Biometrika": 1,
+        "International Journal of Epidemiology": 1
+      },
+      "review_subtypes": {
+        "methodological_tutorial_or_framework": 34,
+        "scoping_review": 1
+      },
+      "reporting_guidelines": {
+        "PRISMA": 3,
+        "CONSORT": 1,
+        "PRISMA-ScR": 1
+      },
+      "biostat_epi_methods": {
+        "DAG": 20,
+        "Bayesian": 15,
+        "g-computation / g-formula": 14,
+        "sensitivity analysis": 13,
+        "propensity score": 12,
+        "instrumental variable / Mendelian randomization": 11,
+        "random-effects": 11,
+        "survival / Cox / competing risks": 8,
+        "TMLE": 8,
+        "fixed-effects": 7,
+        "multiple imputation": 7,
+        "IPTW": 5,
+        "target trial": 4,
+        "negative control": 4,
+        "I-squared / I2": 3,
+        "tau-squared": 2,
+        "meta-regression": 1,
+        "Egger": 1,
+        "difference-in-differences": 1
+      },
+      "section_shares": {
+        "abstract": {
+          "detected": 35,
+          "median_body_percent": 2.42
+        },
+        "intro": {
+          "detected": 31,
+          "median_body_percent": 9.84
+        },
+        "methods": {
+          "detected": 8,
+          "median_body_percent": 30.27
+        },
+        "results": {
+          "detected": 8,
+          "median_body_percent": 7.09
+        },
+        "discussion": {
+          "detected": 22,
+          "median_body_percent": 10.17
+        },
+        "limitations": {
+          "detected": 2,
+          "median_body_percent": 4.45
+        },
+        "conclusions": {
+          "detected": 13,
+          "median_body_percent": 3.61
+        }
+      }
+    },
+    "probable_supplement_ids": [],
+    "measurement_note": "Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation."
+  },
+  "interpretive_summary": "An intervention history, an identifying argument and an estimator answer different questions. The breastfeeding example in EPB-001 makes the first distinction concrete. The external controls in EPB-022 show what must be justified before additional observations can improve precision. Only eight of 35 records have a detected methods section, so the sequence of inferential decisions is a more useful drafting guide than a fixed section length.",
+  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Flagged records contribute to descriptive counts only. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
+  "dimensions": {
+    "topic_entry_and_gap_framing": {
+      "comparative_reading": "The gap can concern the definition of adherence (EPB-001), the combination of two procedures (EPB-012) or the strength of an identifying restriction (EPB-030). A useful final introductory sentence names which of these problems remains open.",
+      "core_patterns": [
+        "Begin with the intervention a decision maker would choose, including duration and adherence, before adapting it to recorded exposure.",
+        "Locate uncertainty at a specific step in the transition from counterfactual quantity to observed data.",
+        "Introduce a new estimator through a failure of an existing workflow under a named data structure.",
+        "Distinguish the ability to detect confounding from the stronger conditions needed to remove it."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Under sustained [strategy], what would [outcome] be by [time] in [population]?",
+        "The records distinguish [states], whereas the decision requires [contrast].",
+        "Although [control] can reveal [bias], recovery of [effect] additionally requires [condition]."
+      ],
+      "anti_patterns": [
+        "Starting with an algorithm and inferring its causal question retrospectively",
+        "Treating a convenient exposure code as a well-defined intervention",
+        "Presenting a negative control as automatic identification"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-001",
+          "journal": "Epidemiology",
+          "year": 2026,
+          "doi": "10.1097/ede.0000000000001933",
+          "excerpt_or_observation": "Daily indicators over six months turn adherence to a breastfeeding recommendation into an explicit intervention history.",
+          "source_anchor": "exclusive breastfeeding",
+          "markdown_line": 80
+        },
+        {
+          "corpus_id": "EPB-012",
+          "journal": "Statistical Methods in Medical Research",
+          "year": 2025,
+          "doi": "10.1177/09622802251316971",
+          "excerpt_or_observation": "The opening isolates an unresolved interface between longitudinal imputation and the G-formula.",
+          "source_anchor": "should be combined",
+          "markdown_line": 24
+        },
+        {
+          "corpus_id": "EPB-030",
+          "journal": "Biometrika",
+          "year": 2024,
+          "doi": "10.1093/biomet/asae064",
+          "excerpt_or_observation": "The authors distinguish assumptions for detecting bias from those required to identify an effect.",
+          "source_anchor": "detect potential bias",
+          "markdown_line": 56
+        }
+      ]
+    },
+    "section_and_paragraph_architecture": {
+      "comparative_reading": "EPB-022 moves from parameter to identification to estimation. EPB-005 inserts a representation step because the reader must first recognise the same child across rows. A tutorial needs this additional paragraph whenever reshaping changes how dependence is modelled.",
+      "core_patterns": [
+        "Anchor notation in one recurring data example and retain its time indices through estimation.",
+        "Give the target parameter, identification argument and estimator separate textual locations.",
+        "Place data layout before implementation when the same longitudinal record admits multiple representations.",
+        "Close a derivation by translating the resulting functional into operations on observed records."
+      ],
+      "rhetorical_moves_and_templates": [
+        "For participant [i] at visit [t], let [L] denote information available before [A].",
+        "Under [assumptions], the target equals the following functional of [observed law].",
+        "In the running example, this step amounts to fitting [model] within [stratum]."
+      ],
+      "anti_patterns": [
+        "Embedding identification conditions in software instructions",
+        "Changing the time order when moving from prose to notation",
+        "Introducing a second example before resolving the first one"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-022",
+          "journal": "Biometrics",
+          "year": 2024,
+          "doi": "10.1093/biomtc/ujae095",
+          "excerpt_or_observation": "The setting contains a target-parameter subsection before causal identification and estimation by model family.",
+          "source_anchor": "Target parameter",
+          "markdown_line": 48
+        },
+        {
+          "corpus_id": "EPB-005",
+          "journal": "Statistics in Medicine",
+          "year": 2025,
+          "doi": "10.1002/sim.10274",
+          "excerpt_or_observation": "The childhood cohort supplies the records for a comparison of long and wide layouts before implementation.",
+          "source_anchor": "long format",
+          "markdown_line": 69
+        },
+        {
+          "corpus_id": "EPB-001",
+          "journal": "Epidemiology",
+          "year": 2026,
+          "doi": "10.1097/ede.0000000000001933",
+          "excerpt_or_observation": "A motivating example precedes mathematical and trial-based formulations of the same question.",
+          "source_anchor": "MOTIVATING EXAMPLE",
+          "markdown_line": 70
+        }
+      ]
+    },
+    "surface_language_and_register": {
+      "comparative_reading": "The definition in EPB-005 can be stated categorically because it specifies a mathematical relation. The comparison in EPB-010 requires a qualifier because stability was observed across particular simulated settings.",
+      "core_patterns": [
+        "Reserve identification verbs for claims supported by assumptions and estimation verbs for sample operations.",
+        "Define a technical adjective by a mathematical condition before using it as advice.",
+        "Qualify comparative claims by the performance measure and scenario.",
+        "Signal a change in assumptions explicitly when moving between alternative causal graphs."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Here, [compatibility] means that [models] arise from [joint specification].",
+        "We observed comparable [metric] across [methods], although [method] was less variable under [scenario].",
+        "If [additional edge] is allowed, the preceding recovery argument no longer applies."
+      ],
+      "anti_patterns": [
+        "Describing simulation results as proofs",
+        "Using robustness without naming the perturbation",
+        "Calling a missingness mechanism ignorable without specifying the target"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-005",
+          "journal": "Statistics in Medicine",
+          "year": 2025,
+          "doi": "10.1002/sim.10274",
+          "excerpt_or_observation": "Compatibility is defined through a joint model with the required conditional distributions.",
+          "source_anchor": "joint model whose conditional",
+          "markdown_line": 48
+        },
+        {
+          "corpus_id": "EPB-010",
+          "journal": "Statistics in Medicine",
+          "year": 2025,
+          "doi": "10.1002/sim.70272",
+          "excerpt_or_observation": "The abstract qualifies similarity in average causal effect estimation with a separate stability judgment about TMLE.",
+          "source_anchor": "more stable",
+          "markdown_line": 32
+        },
+        {
+          "corpus_id": "EPB-033",
+          "journal": "Biostatistics",
+          "year": 2024,
+          "doi": "10.1093/biostatistics/kxae044",
+          "excerpt_or_observation": "The conditional statement about viral load and missed visits marks precisely when recovery fails.",
+          "source_anchor": "causal effect cannot be recovered",
+          "markdown_line": 340
+        }
+      ]
+    },
+    "argumentation_and_evidence_synthesis": {
+      "comparative_reading": "EPB-010 fixes simulation precision before comparing methods. EPB-012 explains why fitting a model at each visit costs precision. Together they distinguish uncertainty in a simulation summary from uncertainty in an estimated treatment effect.",
+      "core_patterns": [
+        "Build a comparison across data mechanisms, sample sizes and estimators while holding the estimand fixed.",
+        "Report point estimation and uncertainty calibration separately, including empirical coverage.",
+        "Justify simulation replication counts by precision for a specified diagnostic.",
+        "Explain differences in interval width through differences in model restrictions before ranking estimators."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We chose [replications] to bound Monte Carlo error for [coverage target] by [tolerance].",
+        "At [sample size], [method] reduced bias but yielded [coverage] for nominal [level] intervals.",
+        "The wider intervals are consistent with estimating [parameters] separately across [visits]."
+      ],
+      "anti_patterns": [
+        "Ranking methods by point bias alone",
+        "Interpreting simulation noise as a reliable advantage",
+        "Attributing narrower intervals to superior identification"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-010",
+          "journal": "Statistics in Medicine",
+          "year": 2025,
+          "doi": "10.1002/sim.70272",
+          "excerpt_or_observation": "A ceiling of 0.5 percentage points on Monte Carlo standard error at 95% coverage motivates 2,000 replicates per setting.",
+          "source_anchor": "2000 datasets",
+          "markdown_line": 185
+        },
+        {
+          "corpus_id": "EPB-012",
+          "journal": "Statistical Methods in Medical Research",
+          "year": 2025,
+          "doi": "10.1177/09622802251316971",
+          "excerpt_or_observation": "The comparison of interval widths distinguishes visit-specific models from a common model.",
+          "source_anchor": "separate models at each time point",
+          "markdown_line": 318
+        },
+        {
+          "corpus_id": "EPB-022",
+          "journal": "Biometrics",
+          "year": 2024,
+          "doi": "10.1093/biomtc/ujae095",
+          "excerpt_or_observation": "The hybrid trial discussion qualifies empirical assessment of its fourth assumption by the small sample available.",
+          "source_anchor": "little power",
+          "markdown_line": 233
+        }
+      ]
+    },
+    "interpretation_boundaries_and_limitations": {
+      "comparative_reading": "In EPB-022 a small sample weakens a diagnostic. In EPB-033 an additional causal arrow defeats recovery. The first limitation calls for better evidence about a restriction, the second for a revised identification argument.",
+      "core_patterns": [
+        "Name the weakest identifying restriction and the precise comparison it licenses.",
+        "Separate empirical support for a restriction from the power of the diagnostic to detect its failure.",
+        "Use a plausible alternative graph to show which conclusion would change.",
+        "Identify when alignment with available data changes the intervention itself and requires a further inferential step."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Comparison across [sources] requires [condition] within [covariate strata].",
+        "With [sample size], even a consequential departure from [assumption] could escape detection.",
+        "If [outcome] also determines [attendance], [effect] is no longer recoverable under this graph."
+      ],
+      "anti_patterns": [
+        "Treating a null diagnostic as proof of exchangeability",
+        "Conflating nonidentification with low precision",
+        "Recommending more observations for a structural identification problem"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-022",
+          "journal": "Biometrics",
+          "year": 2024,
+          "doi": "10.1093/biomtc/ujae095",
+          "excerpt_or_observation": "Small samples limit the ability to detect departures from the external-control restriction.",
+          "source_anchor": "dependency upon A4",
+          "markdown_line": 233
+        },
+        {
+          "corpus_id": "EPB-033",
+          "journal": "Biostatistics",
+          "year": 2024,
+          "doi": "10.1093/biostatistics/kxae044",
+          "excerpt_or_observation": "An alternative mechanism in which elevated viral load causes missed visits defeats recovery in the case study.",
+          "source_anchor": "reasons for missed visits are caused",
+          "markdown_line": 340
+        },
+        {
+          "corpus_id": "EPB-001",
+          "journal": "Epidemiology",
+          "year": 2026,
+          "doi": "10.1097/ede.0000000000001933",
+          "excerpt_or_observation": "Divergence between ideal and target trials divides the identification burden into two sets of assumptions.",
+          "source_anchor": "partitioned into two sets",
+          "markdown_line": 214
+        }
+      ]
+    },
+    "figure_table_and_visual_synergy": {
+      "comparative_reading": "EPB-024 makes the line style part of the inferential argument. EPB-010 gives its graph a second purpose as a description of simulated data. A caption should tell readers which of these tasks the diagram performs.",
+      "core_patterns": [
+        "Use a trial schematic to associate each transition with a distinct inferential task.",
+        "Encode deterministic relations with a legend that distinguishes node type from edge type.",
+        "Align the graph for a case study with the simulation mechanism and identify deliberate departures.",
+        "For data-layout panels, preserve participant and visit identifiers so readers can trace one record."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Figure [n] locates [assumption] at the transition from [trial] to [data].",
+        "Double outlines denote [node property], while [line style] denotes [relationship].",
+        "Panels [a] and [b] represent the same observations indexed by [keys]."
+      ],
+      "anti_patterns": [
+        "Drawing an unlabelled arrow between conceptual stages",
+        "Leaving deterministic edges indistinguishable from stochastic relations",
+        "Presenting a simulation graph without relating it to the application"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-001",
+          "journal": "Epidemiology",
+          "year": 2026,
+          "doi": "10.1097/ede.0000000000001933",
+          "excerpt_or_observation": "Figure 1 relates three trial concepts to three steps in causal inference.",
+          "source_anchor": "Diagram depicting",
+          "markdown_line": 52
+        },
+        {
+          "corpus_id": "EPB-024",
+          "journal": "American Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/aje/kwae153",
+          "excerpt_or_observation": "Double outlines mark determined children and double lines mark deterministic arcs.",
+          "source_anchor": "double-outlined nodes",
+          "markdown_line": 60
+        },
+        {
+          "corpus_id": "EPB-010",
+          "journal": "Statistics in Medicine",
+          "year": 2025,
+          "doi": "10.1002/sim.70272",
+          "excerpt_or_observation": "Figure 1 serves both the Barwon Infant Study example and the simulation design.",
+          "source_anchor": "BIS DAG",
+          "markdown_line": 82
+        },
+        {
+          "corpus_id": "EPB-005",
+          "journal": "Statistics in Medicine",
+          "year": 2025,
+          "doi": "10.1002/sim.10274",
+          "excerpt_or_observation": "Figure 1 juxtaposes long and wide versions of the cohort data.",
+          "source_anchor": "wide format",
+          "markdown_line": 69
+        }
+      ]
+    },
+    "domain_specific_methodological_rigor": {
+      "comparative_reading": "The reference group does different work in EPB-022 and EPB-030. External controls contribute outcome information in the former, whereas a population with degenerate exposure informs a bias restriction in the latter.",
+      "core_patterns": [
+        "Specify the source population for every conditional expectation used in external borrowing.",
+        "State what replaces a failed instrumental variable restriction and which reference group supplies information.",
+        "Distinguish unobserved factual measurements from counterfactual outcomes when both are simulated.",
+        "Evaluate nuisance fitting and interval estimation jointly, documenting whether training and evaluation records overlap."
+      ],
+      "rhetorical_moves_and_templates": [
+        "For controls at [covariate level], we compared [outcome mean] across [sources].",
+        "Identification uses [reference population] under [parallel trend restriction] on [association].",
+        "We imputed [missing measurements] and generated [counterfactual outcomes] under [strategy]."
+      ],
+      "anti_patterns": [
+        "Borrowing controls solely because eligibility criteria coincide",
+        "Assuming a negative control repairs every instrument violation",
+        "Reporting the learner library while omitting sample splitting"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-022",
+          "journal": "Biometrics",
+          "year": 2024,
+          "doi": "10.1093/biomtc/ujae095",
+          "excerpt_or_observation": "Figure 3 compares control outcome means by source within bins of estimated study propensity.",
+          "source_anchor": "binning by",
+          "markdown_line": 215
+        },
+        {
+          "corpus_id": "EPB-030",
+          "journal": "Biometrika",
+          "year": 2024,
+          "doi": "10.1093/biomet/asae064",
+          "excerpt_or_observation": "The reference population strategy restricts the instrument?outcome association where exposure is degenerate.",
+          "source_anchor": "parallel trend condition",
+          "markdown_line": 30
+        },
+        {
+          "corpus_id": "EPB-012",
+          "journal": "Statistical Methods in Medical Research",
+          "year": 2025,
+          "doi": "10.1177/09622802251316971",
+          "excerpt_or_observation": "The synthetic-data construction distinguishes missing factual observations from missing counterfactuals.",
+          "source_anchor": "missing actual data",
+          "markdown_line": 48
+        },
+        {
+          "corpus_id": "EPB-010",
+          "journal": "Statistics in Medicine",
+          "year": 2025,
+          "doi": "10.1002/sim.70272",
+          "excerpt_or_observation": "The authors connect absence of cross-fitting with underestimated standard errors and undercoverage, particularly for a more diverse library.",
+          "source_anchor": "underestimation of model-SE",
+          "markdown_line": 312
+        }
+      ]
+    }
+  },
+  "paper_reading_guide": [
+    {
+      "corpus_id": "EPB-001",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish ideal adherence from feasible emulation.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7186,
+      "method_signals": [
+        "target trial"
+      ]
+    },
+    {
+      "corpus_id": "EPB-002",
+      "role": "Primary corpus",
+      "reading_prompt": "Define the within-person contrast across treatment periods.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 16060,
+      "method_signals": [
+        "tau-squared",
+        "DAG",
+        "IPTW",
+        "g-computation / g-formula",
+        "instrumental variable / Mendelian randomization",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-003",
+      "role": "Primary corpus",
+      "reading_prompt": "Locate laboratory variation in the confirmatory analysis plan.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 8133,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-004",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate uncertainty about graph structure from individual treatment variation.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7836,
+      "method_signals": [
+        "DAG",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-005",
+      "role": "Primary corpus",
+      "reading_prompt": "Test imputation compatibility against the longitudinal analysis.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 14102,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "DAG",
+        "multiple imputation",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-006",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the survival horizon explained by each prediction display.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 22025,
+      "method_signals": [
+        "survival / Cox / competing risks",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-007",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate reported discrimination from the distribution of studies across settings.",
+      "detected_subtype": "scoping_review",
+      "body_words": 10054,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-008",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify which fairness criterion corresponds to the clinical decision.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7879,
+      "method_signals": [
+        "DAG",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-009",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify who verifies generated statistical code and interpretation.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 13865,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "meta-regression",
+        "DAG",
+        "Bayesian",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-010",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate coverage from point estimation under cross-fitting.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 9129,
+      "method_signals": [
+        "DAG",
+        "propensity score",
+        "TMLE",
+        "g-computation / g-formula",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-011",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the information supplied by the prior alone.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 8820,
+      "method_signals": [
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-012",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish factual missingness from counterfactual simulation.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 8995,
+      "method_signals": [
+        "DAG",
+        "IPTW",
+        "g-computation / g-formula",
+        "multiple imputation",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-013",
+      "role": "Primary corpus",
+      "reading_prompt": "Trace instrument assumptions through the mediated pathway.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 8249,
+      "method_signals": [
+        "random-effects",
+        "Egger",
+        "DAG",
+        "instrumental variable / Mendelian randomization",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-014",
+      "role": "Primary corpus",
+      "reading_prompt": "Link each hazard to its event history and risk set.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 10438,
+      "method_signals": [
+        "DAG",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-015",
+      "role": "Primary corpus",
+      "reading_prompt": "Relate control sampling to the causal contrast.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5056,
+      "method_signals": [
+        "target trial",
+        "propensity score",
+        "IPTW",
+        "TMLE",
+        "g-computation / g-formula",
+        "instrumental variable / Mendelian randomization",
+        "survival / Cox / competing risks",
+        "sensitivity analysis",
+        "negative control"
+      ]
+    },
+    {
+      "corpus_id": "EPB-016",
+      "role": "Primary corpus",
+      "reading_prompt": "State how neighbours enter the exposure definition.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 12341,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "DAG",
+        "propensity score",
+        "g-computation / g-formula",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-017",
+      "role": "Primary corpus",
+      "reading_prompt": "Align explanation times across input modalities.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5487,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-018",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish nuisance prediction from estimation of the target effect.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7460,
+      "method_signals": [
+        "DAG",
+        "propensity score",
+        "TMLE",
+        "g-computation / g-formula",
+        "instrumental variable / Mendelian randomization"
+      ]
+    },
+    {
+      "corpus_id": "EPB-019",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare the genetic proxy with the pharmacological intervention.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5782,
+      "method_signals": [
+        "instrumental variable / Mendelian randomization"
+      ]
+    },
+    {
+      "corpus_id": "EPB-020",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify the desired precision for the intraclass correlation.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 11236,
+      "method_signals": [
+        "random-effects"
+      ]
+    },
+    {
+      "corpus_id": "EPB-021",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate proxy relevance from the conditions for bias correction.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5479,
+      "method_signals": [
+        "DAG",
+        "g-computation / g-formula",
+        "instrumental variable / Mendelian randomization",
+        "negative control"
+      ]
+    },
+    {
+      "corpus_id": "EPB-022",
+      "role": "Primary corpus",
+      "reading_prompt": "Test the comparability of controls across data sources.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 6748,
+      "method_signals": [
+        "propensity score",
+        "TMLE",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-023",
+      "role": "Primary corpus",
+      "reading_prompt": "Locate missingness handling within targeted estimation.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7030,
+      "method_signals": [
+        "DAG",
+        "propensity score",
+        "TMLE",
+        "g-computation / g-formula",
+        "multiple imputation",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-024",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify associations induced by deterministic construction.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7050,
+      "method_signals": [
+        "DAG",
+        "instrumental variable / Mendelian randomization"
+      ]
+    },
+    {
+      "corpus_id": "EPB-025",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish biomarker history from event timing.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 9300,
+      "method_signals": [
+        "random-effects",
+        "g-computation / g-formula",
+        "instrumental variable / Mendelian randomization",
+        "Bayesian",
+        "survival / Cox / competing risks",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-026",
+      "role": "Primary corpus",
+      "reading_prompt": "Explain whether variance estimation incorporates fitted treatment weights.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 11576,
+      "method_signals": [
+        "tau-squared",
+        "propensity score",
+        "IPTW",
+        "g-computation / g-formula",
+        "multiple imputation",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-027",
+      "role": "Primary corpus",
+      "reading_prompt": "Define support for continuous exposure histories.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 13385,
+      "method_signals": [
+        "DAG",
+        "propensity score",
+        "IPTW",
+        "TMLE",
+        "g-computation / g-formula",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-028",
+      "role": "Primary corpus",
+      "reading_prompt": "Map a common trial protocol to cohort-specific measurements.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7570,
+      "method_signals": [
+        "random-effects",
+        "DAG",
+        "target trial",
+        "g-computation / g-formula",
+        "multiple imputation",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-029",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare algorithmic covariate choices with substantive causal knowledge.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7822,
+      "method_signals": [
+        "DAG",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-030",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate invalidity detection from point identification.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 16846,
+      "method_signals": [
+        "DAG",
+        "propensity score",
+        "instrumental variable / Mendelian randomization",
+        "sensitivity analysis",
+        "negative control",
+        "difference-in-differences"
+      ]
+    },
+    {
+      "corpus_id": "EPB-031",
+      "role": "Primary corpus",
+      "reading_prompt": "Check alignment among the population, intervention and analysis targets.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5093,
+      "method_signals": [
+        "target trial",
+        "propensity score",
+        "instrumental variable / Mendelian randomization",
+        "sensitivity analysis",
+        "negative control"
+      ]
+    },
+    {
+      "corpus_id": "EPB-032",
+      "role": "Primary corpus",
+      "reading_prompt": "Locate dependence among responses in the treatment model.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7877,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2",
+        "DAG",
+        "propensity score",
+        "TMLE",
+        "g-computation / g-formula",
+        "instrumental variable / Mendelian randomization",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-033",
+      "role": "Primary corpus",
+      "reading_prompt": "Vary the assumed causes of missed visits.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 9417,
+      "method_signals": [
+        "DAG",
+        "TMLE",
+        "g-computation / g-formula",
+        "multiple imputation",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-034",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish matching from repeated observation within individuals.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 6535,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2",
+        "propensity score",
+        "multiple imputation",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-035",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify which main effects accompany selected interactions.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 10351,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2"
+      ]
+    }
+  ]
+}

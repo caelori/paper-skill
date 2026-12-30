@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-30T16:05:04Z",
+  "active_engine": "codex",
+  "codex_quota": {
+    "five_hour_remaining_pct": null,
+    "seven_day_remaining_pct": null,
+    "resets_at_utc": null,
+    "last_checked_utc": null,
+    "threshold_pct": 10.0,
+    "recover_threshold_pct": 25.0,
+    "rate_limited": false,
+    "seconds_until_reset": 0,
+    "engine_decision": "codex",
+    "usage_utc": [],
+    "source": "unknown"
+  },
+  "deepseek_config": {
+    "model": "deepseek-v4-pro",
+    "max_tokens": 8192,
+    "base_url_env": "DEEPSEEK_BASE_URL",
+    "api_key_env": "DEEPSEEK_API_KEY"
+  },
+  "audit_queue": [],
+  "tasks": [],
+  "handoff_events": []
+}

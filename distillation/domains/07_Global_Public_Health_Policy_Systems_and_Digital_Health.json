@@ -1,0 +1,739 @@
+{
+  "domain": "07_Global_Public_Health_Policy_Systems_and_Digital_Health",
+  "title": "Global Public Health, Policy, Systems and Digital Health",
+  "paper_count": 38,
+  "primary_non_supplement_count": 37,
+  "provenance": "gpt-6.3-astra",
+  "audit_status": "VERIFIED",
+  "audited_by": "gpt-6.3-astra",
+  "corpus_ids_analyzed": [
+    "EPB-221",
+    "EPB-222",
+    "EPB-223",
+    "EPB-224",
+    "EPB-225",
+    "EPB-226",
+    "EPB-227",
+    "EPB-228",
+    "EPB-229",
+    "EPB-230",
+    "EPB-231",
+    "EPB-232",
+    "EPB-233",
+    "EPB-234",
+    "EPB-235",
+    "EPB-236",
+    "EPB-237",
+    "EPB-238",
+    "EPB-239",
+    "EPB-240",
+    "EPB-241",
+    "EPB-242",
+    "EPB-243",
+    "EPB-244",
+    "EPB-245",
+    "EPB-246",
+    "EPB-247",
+    "EPB-248",
+    "EPB-249",
+    "EPB-250",
+    "EPB-251",
+    "EPB-252",
+    "EPB-253",
+    "EPB-254",
+    "EPB-255",
+    "EPB-256",
+    "EPB-257",
+    "EPB-258"
+  ],
+  "probable_supplement_ids": [
+    "EPB-231"
+  ],
+  "quantitative_profile": {
+    "year_distribution": {
+      "2024": 21,
+      "2025": 17
+    },
+    "quartile_split": {
+      "Q1": 32,
+      "Q2": 6
+    },
+    "median_body_words": 7771.5,
+    "top_journals": {
+      "Frontiers in Public Health": 6,
+      "The Lancet Digital Health": 4,
+      "International Journal for Equity in Health": 4,
+      "Implementation Science": 4,
+      "The Lancet Public Health": 3,
+      "npj Digital Medicine": 3,
+      "BMJ Global Health": 3,
+      "Globalization and Health": 3,
+      "The Lancet Infectious Diseases": 2,
+      "The Lancet Global Health": 2,
+      "Annual Review of Public Health": 2,
+      "Bulletin of the World Health Organization": 1,
+      "Journal of Global Health": 1
+    },
+    "review_subtypes": {
+      "narrative_or_commission_review": 24,
+      "scoping_review": 7,
+      "systematic_review_meta_analysis": 5,
+      "methodological_tutorial_or_framework": 2
+    },
+    "reporting_guidelines": {
+      "PRISMA": 14,
+      "PRISMA-ScR": 4,
+      "ROBINS-I": 1,
+      "STROBE": 1
+    },
+    "biostat_epi_methods": {
+      "sensitivity analysis": 5,
+      "Bayesian": 4,
+      "meta-regression": 4,
+      "random-effects": 3,
+      "fixed-effects": 2,
+      "survival / Cox / competing risks": 1,
+      "propensity score": 1
+    },
+    "section_shares": {
+      "abstract": {
+        "detected": 36,
+        "median_body_percent": 3.63
+      },
+      "intro": {
+        "detected": 34,
+        "median_body_percent": 8.23
+      },
+      "methods": {
+        "detected": 24,
+        "median_body_percent": 11.07
+      },
+      "results": {
+        "detected": 19,
+        "median_body_percent": 39.63
+      },
+      "discussion": {
+        "detected": 20,
+        "median_body_percent": 16.71
+      },
+      "conclusions": {
+        "detected": 27,
+        "median_body_percent": 3.45
+      }
+    },
+    "primary_only": {
+      "year_distribution": {
+        "2024": 21,
+        "2025": 16
+      },
+      "quartile_split": {
+        "Q1": 31,
+        "Q2": 6
+      },
+      "median_body_words": 7765,
+      "top_journals": {
+        "Frontiers in Public Health": 6,
+        "International Journal for Equity in Health": 4,
+        "Implementation Science": 4,
+        "The Lancet Public Health": 3,
+        "The Lancet Digital Health": 3,
+        "npj Digital Medicine": 3,
+        "BMJ Global Health": 3,
+        "Globalization and Health": 3,
+        "The Lancet Infectious Diseases": 2,
+        "The Lancet Global Health": 2,
+        "Annual Review of Public Health": 2,
+        "Bulletin of the World Health Organization": 1,
+        "Journal of Global Health": 1
+      },
+      "review_subtypes": {
+        "narrative_or_commission_review": 23,
+        "scoping_review": 7,
+        "systematic_review_meta_analysis": 5,
+        "methodological_tutorial_or_framework": 2
+      },
+      "reporting_guidelines": {
+        "PRISMA": 13,
+        "PRISMA-ScR": 3,
+        "ROBINS-I": 1,
+        "STROBE": 1
+      },
+      "biostat_epi_methods": {
+        "sensitivity analysis": 5,
+        "Bayesian": 4,
+        "meta-regression": 4,
+        "random-effects": 3,
+        "fixed-effects": 2,
+        "survival / Cox / competing risks": 1,
+        "propensity score": 1
+      },
+      "section_shares": {
+        "abstract": {
+          "detected": 36,
+          "median_body_percent": 3.63
+        },
+        "intro": {
+          "detected": 34,
+          "median_body_percent": 8.23
+        },
+        "methods": {
+          "detected": 24,
+          "median_body_percent": 11.07
+        },
+        "results": {
+          "detected": 19,
+          "median_body_percent": 39.63
+        },
+        "discussion": {
+          "detected": 20,
+          "median_body_percent": 16.71
+        },
+        "conclusions": {
+          "detected": 27,
+          "median_body_percent": 3.45
+        }
+      }
+    },
+    "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."
+  },
+  "dimensions": {
+    "topic_entry_and_gap_framing": {
+      "core_patterns": [
+        "Start with the service or decision a technology is expected to change.",
+        "Locate exclusion at a specific point in access, use or follow-up.",
+        "Expose competing definitions of system resilience before recommending reforms.",
+        "Frame a priority exercise around the decisions that unresolved evidence constrains."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Even where [technology] is available, [group] may encounter [barrier] at [stage].",
+        "Definitions of [capacity] differ in the functions they seek to preserve.",
+        "Which research needs would inform [programme decision] in [setting]?"
+      ],
+      "anti_patterns": [
+        "Opening with technological novelty without a clinical task.",
+        "Calling every implementation obstacle a literacy deficit.",
+        "Assuming agreement on what resilience protects."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-244",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01177-7",
+          "excerpt_or_observation": "The review begins from concern that underserved populations may not share digital health benefits."
+        },
+        {
+          "corpus_id": "EPB-235",
+          "journal": "BMJ Global Health",
+          "year": 2025,
+          "doi": "10.1136/bmjgh-2024-017358",
+          "excerpt_or_observation": "The authors identify limited scrutiny of the foundations and implications of competing theoretical perspectives."
+        },
+        {
+          "corpus_id": "EPB-248",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00266-3",
+          "excerpt_or_observation": "The priority exercise links gaps in evidence and tools to constraints on infection programmes in resource-limited settings."
+        }
+      ]
+    },
+    "section_and_paragraph_architecture": {
+      "core_patterns": [
+        "Define the model or institution before cataloguing uses.",
+        "Organise qualitative results by strategy and pair each with barriers and facilitators.",
+        "Separate generation of research ideas from scoring and ranking.",
+        "Move from service delivery constraints to the financing or redesign decisions they imply."
+      ],
+      "rhetorical_moves_and_templates": [
+        "For each [entity], we describe [mechanism] and [intended endpoint].",
+        "Within [strategy], users described [facilitator] alongside [barrier].",
+        "Stakeholders first nominated [items] and subsequently scored them against [criteria]."
+      ],
+      "anti_patterns": [
+        "Combining idea generation and voting into an unexplained consensus.",
+        "Organising digital access solely by device type.",
+        "Ending a service review with unassigned recommendations."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-238",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01073-0",
+          "excerpt_or_observation": "The digital twin typology links entities to mechanisms and endpoints before summarising applications."
+        },
+        {
+          "corpus_id": "EPB-244",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01177-7",
+          "excerpt_or_observation": "The findings progress from interface design through infrastructure to educational support."
+        },
+        {
+          "corpus_id": "EPB-248",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00266-3",
+          "excerpt_or_observation": "Two stakeholder surveys underpin an adapted priority-setting method."
+        },
+        {
+          "corpus_id": "EPB-253",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00118-9",
+          "excerpt_or_observation": "The paper links sustainable primary care delivery to financing and service redesign by governments."
+        }
+      ]
+    },
+    "surface_language_and_register": {
+      "core_patterns": [
+        "Use proposed for model applications lacking deployment evidence.",
+        "Distinguish image quality from clinical utility through explicit outcome nouns.",
+        "Name the institution responsible for an access barrier or reform.",
+        "Attribute priorities to the participating stakeholders."
+      ],
+      "rhetorical_moves_and_templates": [
+        "The proposed [model] is intended to support [task].",
+        "Performance improved on [metric], while [clinical outcome] remains untested.",
+        "Respondents prioritised [topic] under [criteria]."
+      ],
+      "anti_patterns": [
+        "Describing synthetic image fidelity as patient benefit.",
+        "Using vulnerable as a substitute for the mechanism restricting access.",
+        "Presenting survey rankings as universal preferences."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-230",
+          "journal": "The Lancet Digital Health",
+          "year": 2025,
+          "doi": "10.1016/j.landig.2025.100890",
+          "excerpt_or_observation": "The review distinguishes image metrics from text–image metrics and separately addresses translation risks."
+        },
+        {
+          "corpus_id": "EPB-234",
+          "journal": "International Journal for Equity in Health",
+          "year": 2025,
+          "doi": "10.1186/s12939-025-02644-7",
+          "excerpt_or_observation": "The synthesis names redlining, segregation and discriminatory clinical treatment as mechanisms."
+        },
+        {
+          "corpus_id": "EPB-248",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00266-3",
+          "excerpt_or_observation": "The authors describe 40 research needs identified through stakeholder surveys."
+        }
+      ]
+    },
+    "argumentation_and_evidence_synthesis": {
+      "core_patterns": [
+        "Group qualitative evidence by how a strategy enables use.",
+        "Keep the prevalence of a definition separate from evidence that a policy works.",
+        "Compare technical gains against the task, data source and comparator.",
+        "Distinguish identification of structural mechanisms from evaluation of reforms."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Across [studies], [support] enabled [use] through [mechanism].",
+        "Definitions most often emphasised [capacity] for [purpose].",
+        "Evidence described [structural process], but few evaluations tested [response]."
+      ],
+      "anti_patterns": [
+        "Ranking strategies by frequency of mention alone.",
+        "Combining classifier performance and service uptake into one benefit.",
+        "Inferring reform effectiveness from a documented disparity."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-244",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01177-7",
+          "excerpt_or_observation": "Narrative synthesis identifies navigable interfaces, material support and education as distinct strategies."
+        },
+        {
+          "corpus_id": "EPB-235",
+          "journal": "BMJ Global Health",
+          "year": 2025,
+          "doi": "10.1136/bmjgh-2024-017358",
+          "excerpt_or_observation": "The analysis separates actions and capabilities in resilience definitions from their purposes."
+        },
+        {
+          "corpus_id": "EPB-234",
+          "journal": "International Journal for Equity in Health",
+          "year": 2025,
+          "doi": "10.1186/s12939-025-02644-7",
+          "excerpt_or_observation": "Across 83 studies, the authors identify structural mechanisms while stressing limited rigorous evaluation of interventions."
+        }
+      ]
+    },
+    "interpretation_boundaries_and_limitations": {
+      "core_patterns": [
+        "Bound stakeholder rankings by participation and possible respondent overlap.",
+        "Treat copying, privacy and representation as separate translation risks.",
+        "Specify which supports must remain available when scaling a digital service.",
+        "Distinguish a promising local intervention from evidence of scalable reform."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Because [participants] may have contributed twice, [ranking] could reflect [selection process].",
+        "Before deployment, assess [copying risk] and [subgroup performance] separately.",
+        "Maintaining access for [group] requires [support or alternative route]."
+      ],
+      "anti_patterns": [
+        "Assuming synthetic data guarantee privacy.",
+        "Calling a consultation representative without a sampling account.",
+        "Recommending digital substitution while omitting non-digital access."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-248",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00266-3",
+          "excerpt_or_observation": "The authors consider overlap between surveys in light of the 289 participants in the second survey."
+        },
+        {
+          "corpus_id": "EPB-230",
+          "journal": "The Lancet Digital Health",
+          "year": 2025,
+          "doi": "10.1016/j.landig.2025.100890",
+          "excerpt_or_observation": "The review discusses patient privacy, data copying and bias as barriers to clinical translation."
+        },
+        {
+          "corpus_id": "EPB-244",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01177-7",
+          "excerpt_or_observation": "The infrastructure theme includes free connectivity, devices and non-digital routes to care."
+        }
+      ]
+    },
+    "figure_table_and_visual_synergy": {
+      "core_patterns": [
+        "Use parallel panels to distinguish institutional capabilities from their purposes.",
+        "Place competing technical objectives in a single diagram.",
+        "Pair facilitators and barriers within each equity strategy.",
+        "Disclose when similar priority scores are grouped for display."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Panel A shows [actions] and panel B shows [purposes].",
+        "Figure [n] illustrates the trade-offs among [three objectives].",
+        "Related items with [similar scores] are grouped within [domain]."
+      ],
+      "anti_patterns": [
+        "Using a conceptual trade-off diagram as an empirical ranking.",
+        "Displaying grouped priorities as independent ranks.",
+        "Showing barriers without the strategy to which they apply."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-235",
+          "journal": "BMJ Global Health",
+          "year": 2025,
+          "doi": "10.1136/bmjgh-2024-017358",
+          "excerpt_or_observation": "Figure 2 divides the frequency of resilience definitions into actions and capabilities in A and purposes in B."
+        },
+        {
+          "corpus_id": "EPB-230",
+          "journal": "The Lancet Digital Health",
+          "year": 2025,
+          "doi": "10.1016/j.landig.2025.100890",
+          "excerpt_or_observation": "Figure 2 contrasts diversity, quality and speed in image generation."
+        },
+        {
+          "corpus_id": "EPB-244",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01177-7",
+          "excerpt_or_observation": "Figure 2 pairs facilitators and barriers across three strategies."
+        },
+        {
+          "corpus_id": "EPB-248",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00266-3",
+          "excerpt_or_observation": "Figure 2 groups related priority items with similar scores by domain."
+        }
+      ]
+    },
+    "domain_specific_methodological_rigor": {
+      "core_patterns": [
+        "State how grey policy materials enter a service review.",
+        "Name the scoring criteria and distinguish research feasibility from programme feasibility.",
+        "For model taxonomies specify the physical referent, mechanism and endpoint.",
+        "For equity synthesis identify the analytic method and the institutional sectors compared."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We included [policy materials] alongside [peer-reviewed evidence] under [framework].",
+        "Each item was scored for [relevance], [research feasibility], [programme feasibility] and [equity].",
+        "Using [thematic method], we compared [mechanisms] across [sectors]."
+      ],
+      "anti_patterns": [
+        "Applying an intervention effect hierarchy to policy definitions.",
+        "Leaving the meaning of feasibility unspecified.",
+        "Classifying every simulation as a clinically evaluated twin."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-253",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00118-9",
+          "excerpt_or_observation": "The authors adapt a five-step Arksey and O’Malley process and include government policies, strategies and plans."
+        },
+        {
+          "corpus_id": "EPB-248",
+          "journal": "The Lancet Global Health",
+          "year": 2024,
+          "doi": "10.1016/s2214-109x(24)00266-3",
+          "excerpt_or_observation": "Four scoring criteria distinguish public health relevance, research feasibility, programme feasibility and equity value."
+        },
+        {
+          "corpus_id": "EPB-238",
+          "journal": "npj Digital Medicine",
+          "year": 2024,
+          "doi": "10.1038/s41746-024-01073-0",
+          "excerpt_or_observation": "Table 1 structures the typology around the physical entity, entity, mechanism and endpoint."
+        },
+        {
+          "corpus_id": "EPB-234",
+          "journal": "International Journal for Equity in Health",
+          "year": 2025,
+          "doi": "10.1186/s12939-025-02644-7",
+          "excerpt_or_observation": "Thematic synthesis spans sectors including housing, health care and criminal justice."
+        }
+      ]
+    }
+  },
+  "paper_level_reading_notes": [
+    {
+      "corpus_id": "EPB-221",
+      "doi": "10.1016/s2468-2667(25)00036-2",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Name the institutional capability required for public health deployment."
+    },
+    {
+      "corpus_id": "EPB-222",
+      "doi": "10.1016/j.landig.2025.02.004",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify which updating process qualifies a model as a digital twin."
+    },
+    {
+      "corpus_id": "EPB-223",
+      "doi": "10.1038/s41746-025-01597-z",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the classical comparator before claiming a computational advantage."
+    },
+    {
+      "corpus_id": "EPB-224",
+      "doi": "10.3389/fpubh.2025.1619378",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate each application within a specific nursing workflow."
+    },
+    {
+      "corpus_id": "EPB-225",
+      "doi": "10.1016/s1473-3099(25)00562-6",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate modelled incidence and mortality across geographic levels."
+    },
+    {
+      "corpus_id": "EPB-226",
+      "doi": "10.3389/fpubh.2025.1514098",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Define the outcome and cost components of value-based care."
+    },
+    {
+      "corpus_id": "EPB-227",
+      "doi": "10.1186/s12939-025-02478-3",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish cultural safety from professional competency."
+    },
+    {
+      "corpus_id": "EPB-228",
+      "doi": "10.3389/fpubh.2025.1646802",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Classify digital applications by care function and implementation constraint."
+    },
+    {
+      "corpus_id": "EPB-229",
+      "doi": "10.1136/bmjgh-2024-017624",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify the palliative service absent from universal coverage."
+    },
+    {
+      "corpus_id": "EPB-230",
+      "doi": "10.1016/j.landig.2025.100890",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Assess synthetic image fidelity separately from downstream clinical utility."
+    },
+    {
+      "corpus_id": "EPB-231",
+      "doi": "10.1016/j.landig.2025.01.014",
+      "evidence_basis": "Supplementary record only",
+      "analytical_focus": "Retain the indexed topic of digital health and gender equality for coverage only."
+    },
+    {
+      "corpus_id": "EPB-232",
+      "doi": "10.1186/s13012-025-01436-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Justify the selection of an implementation framework for the intended task."
+    },
+    {
+      "corpus_id": "EPB-233",
+      "doi": "10.1186/s12939-025-02401-w",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate barriers to equity within specific United States institutions."
+    },
+    {
+      "corpus_id": "EPB-234",
+      "doi": "10.1186/s12939-025-02644-7",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Connect structural practices to outcomes before evaluating reforms."
+    },
+    {
+      "corpus_id": "EPB-235",
+      "doi": "10.1136/bmjgh-2024-017358",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Separate governance capacities from the functions they protect during shocks."
+    },
+    {
+      "corpus_id": "EPB-236",
+      "doi": "10.2471/blt.25.293465",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify how complementary services enter primary care."
+    },
+    {
+      "corpus_id": "EPB-237",
+      "doi": "10.1186/s12939-025-02393-7",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the surveillance function requiring coordination across borders."
+    },
+    {
+      "corpus_id": "EPB-238",
+      "doi": "10.1038/s41746-024-01073-0",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Pair each digital representation with a physical entity and endpoint."
+    },
+    {
+      "corpus_id": "EPB-239",
+      "doi": "10.1016/s1473-3099(24)00176-2",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish non-COVID respiratory infection incidence from mortality during the pandemic."
+    },
+    {
+      "corpus_id": "EPB-240",
+      "doi": "10.1186/s13012-024-01357-9",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the implementation step between generative output and care delivery."
+    },
+    {
+      "corpus_id": "EPB-241",
+      "doi": "10.1016/s2468-2667(24)00167-1",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate projected consumer losses from observed gambling harms."
+    },
+    {
+      "corpus_id": "EPB-242",
+      "doi": "10.3389/fpubh.2023.1326154",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Place vaccine milestones within their historical and conceptual context."
+    },
+    {
+      "corpus_id": "EPB-243",
+      "doi": "10.3389/fpubh.2024.1447747",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish digital literacy from access among older adults."
+    },
+    {
+      "corpus_id": "EPB-244",
+      "doi": "10.1038/s41746-024-01177-7",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Pair design changes with infrastructure and educational support."
+    },
+    {
+      "corpus_id": "EPB-245",
+      "doi": "10.3389/fpubh.2023.1294849",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate barriers to educational participation for children with disabilities."
+    },
+    {
+      "corpus_id": "EPB-246",
+      "doi": "10.1016/s2589-7500(23)00250-9",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate algorithm benchmarking from optimisation of lifespan norms."
+    },
+    {
+      "corpus_id": "EPB-247",
+      "doi": "10.1186/s12992-024-01049-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify the biomedical research task before judging readiness for use."
+    },
+    {
+      "corpus_id": "EPB-248",
+      "doi": "10.1016/s2214-109x(24)00266-3",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Keep research feasibility distinct from programme feasibility."
+    },
+    {
+      "corpus_id": "EPB-249",
+      "doi": "10.1016/s2468-2667(24)00031-8",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate information interventions within a prevention framework."
+    },
+    {
+      "corpus_id": "EPB-250",
+      "doi": "10.1146/annurev-publhealth-071823-105338",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify counterfactual exposures behind environmental burden estimates."
+    },
+    {
+      "corpus_id": "EPB-251",
+      "doi": "10.1136/bmjgh-2023-014131",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Name the institutions controlling digital infrastructure and knowledge."
+    },
+    {
+      "corpus_id": "EPB-252",
+      "doi": "10.1186/s12992-023-00987-w",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Examine vaccine access alongside willingness to accept vaccination."
+    },
+    {
+      "corpus_id": "EPB-253",
+      "doi": "10.1016/s2214-109x(24)00118-9",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Link primary care redesign to sustained financing for chronic services."
+    },
+    {
+      "corpus_id": "EPB-254",
+      "doi": "10.1186/s13012-024-01339-x",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify how decision support affects perceived professional roles."
+    },
+    {
+      "corpus_id": "EPB-255",
+      "doi": "10.1186/s12992-023-01009-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the institutional processes through which governance persists."
+    },
+    {
+      "corpus_id": "EPB-256",
+      "doi": "10.1186/s13012-024-01400-9",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish initial mobile health adoption from sustained integration."
+    },
+    {
+      "corpus_id": "EPB-257",
+      "doi": "10.1146/annurev-publhealth-071823-111332",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Trace social needs assessment through referral and service delivery."
+    },
+    {
+      "corpus_id": "EPB-258",
+      "doi": "10.7189/jogh-14-04132",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Bound oral health system recommendations by the available evidence in fragile settings."
+    }
+  ]
+}

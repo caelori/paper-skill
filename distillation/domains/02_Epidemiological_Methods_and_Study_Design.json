@@ -1,0 +1,1006 @@
+{
+  "domain": "02_Epidemiological_Methods_and_Study_Design",
+  "title": "Epidemiological Methods and Study Design",
+  "paper_count": 38,
+  "primary_non_supplement_count": 38,
+  "provenance": "gpt-6.3-astra",
+  "audit_status": "VERIFIED",
+  "audited_by": "gpt-6.3-astra",
+  "corpus_ids_analyzed": [
+    "EPB-036",
+    "EPB-037",
+    "EPB-038",
+    "EPB-039",
+    "EPB-040",
+    "EPB-041",
+    "EPB-042",
+    "EPB-043",
+    "EPB-044",
+    "EPB-045",
+    "EPB-046",
+    "EPB-047",
+    "EPB-048",
+    "EPB-049",
+    "EPB-050",
+    "EPB-051",
+    "EPB-052",
+    "EPB-053",
+    "EPB-054",
+    "EPB-055",
+    "EPB-056",
+    "EPB-057",
+    "EPB-058",
+    "EPB-059",
+    "EPB-060",
+    "EPB-061",
+    "EPB-062",
+    "EPB-063",
+    "EPB-064",
+    "EPB-065",
+    "EPB-066",
+    "EPB-067",
+    "EPB-068",
+    "EPB-069",
+    "EPB-070",
+    "EPB-071",
+    "EPB-072",
+    "EPB-073"
+  ],
+  "quantitative_profile": {
+    "n": 38,
+    "year_distribution": {
+      "2024": 20,
+      "2025": 13,
+      "2026": 5
+    },
+    "quartiles": {
+      "Q1": 36,
+      "Q2": 2
+    },
+    "median_body_words": 6723.0,
+    "top_journals": {
+      "Statistical Methods in Medical Research": 6,
+      "BMC Medical Research Methodology": 5,
+      "American Journal of Epidemiology": 3,
+      "Emerging Infectious Diseases": 2,
+      "The Lancet Digital Health": 2,
+      "European Journal of Epidemiology": 2,
+      "The Lancet Public Health": 2,
+      "Clinical Infectious Diseases": 1,
+      "International Journal of Epidemiology": 1,
+      "Environmental Health": 1,
+      "International Journal of Infectious Diseases": 1,
+      "Epidemiologic Reviews": 1,
+      "Environmental Health Perspectives": 1,
+      "Biometrical Journal": 1,
+      "Journal of Medical Internet Research": 1,
+      "BMJ Global Health": 1,
+      "npj Digital Medicine": 1,
+      "International Journal of Behavioral Nutrition and Physical Activity": 1,
+      "Trials": 1,
+      "Cancer Epidemiology, Biomarkers & Prevention": 1,
+      "Eurosurveillance": 1,
+      "Epidemiology": 1,
+      "Biometrics": 1
+    },
+    "review_subtypes": {
+      "narrative_or_commission_review": 17,
+      "systematic_review_meta_analysis": 10,
+      "methodological_tutorial_or_framework": 8,
+      "scoping_review": 2,
+      "network_meta_analysis": 1
+    },
+    "reporting_guidelines": {
+      "PRISMA": 10,
+      "NOS": 2,
+      "TRIPOD": 1,
+      "STARD": 1,
+      "CONSORT": 1,
+      "ROBINS-I": 1
+    },
+    "biostat_epi_methods": {
+      "random-effects": 8,
+      "Bayesian": 8,
+      "sensitivity analysis": 7,
+      "survival / Cox / competing risks": 6,
+      "g-computation / g-formula": 5,
+      "DAG": 3,
+      "I-squared / I2": 3,
+      "multiple imputation": 3,
+      "fixed-effects": 2,
+      "tau-squared": 2,
+      "meta-regression": 2,
+      "difference-in-differences": 1,
+      "target trial": 1,
+      "propensity score": 1,
+      "TMLE": 1,
+      "Egger": 1
+    },
+    "section_shares": {
+      "abstract": {
+        "detected": 37,
+        "median_body_percent": 3.42
+      },
+      "intro": {
+        "detected": 31,
+        "median_body_percent": 8.1
+      },
+      "methods": {
+        "detected": 16,
+        "median_body_percent": 12.49
+      },
+      "results": {
+        "detected": 15,
+        "median_body_percent": 29.41
+      },
+      "discussion": {
+        "detected": 24,
+        "median_body_percent": 13.56
+      },
+      "limitations": {
+        "detected": 8,
+        "median_body_percent": 5.07
+      },
+      "conclusions": {
+        "detected": 25,
+        "median_body_percent": 3.68
+      }
+    },
+    "excluding_probable_supplements": {
+      "n": 38,
+      "year_distribution": {
+        "2024": 20,
+        "2025": 13,
+        "2026": 5
+      },
+      "quartiles": {
+        "Q1": 36,
+        "Q2": 2
+      },
+      "median_body_words": 6723.0,
+      "top_journals": {
+        "Statistical Methods in Medical Research": 6,
+        "BMC Medical Research Methodology": 5,
+        "American Journal of Epidemiology": 3,
+        "Emerging Infectious Diseases": 2,
+        "The Lancet Digital Health": 2,
+        "European Journal of Epidemiology": 2,
+        "The Lancet Public Health": 2,
+        "Clinical Infectious Diseases": 1,
+        "International Journal of Epidemiology": 1,
+        "Environmental Health": 1,
+        "International Journal of Infectious Diseases": 1,
+        "Epidemiologic Reviews": 1,
+        "Environmental Health Perspectives": 1,
+        "Biometrical Journal": 1,
+        "Journal of Medical Internet Research": 1,
+        "BMJ Global Health": 1,
+        "npj Digital Medicine": 1,
+        "International Journal of Behavioral Nutrition and Physical Activity": 1,
+        "Trials": 1,
+        "Cancer Epidemiology, Biomarkers & Prevention": 1,
+        "Eurosurveillance": 1,
+        "Epidemiology": 1,
+        "Biometrics": 1
+      },
+      "review_subtypes": {
+        "narrative_or_commission_review": 17,
+        "systematic_review_meta_analysis": 10,
+        "methodological_tutorial_or_framework": 8,
+        "scoping_review": 2,
+        "network_meta_analysis": 1
+      },
+      "reporting_guidelines": {
+        "PRISMA": 10,
+        "NOS": 2,
+        "TRIPOD": 1,
+        "STARD": 1,
+        "CONSORT": 1,
+        "ROBINS-I": 1
+      },
+      "biostat_epi_methods": {
+        "random-effects": 8,
+        "Bayesian": 8,
+        "sensitivity analysis": 7,
+        "survival / Cox / competing risks": 6,
+        "g-computation / g-formula": 5,
+        "DAG": 3,
+        "I-squared / I2": 3,
+        "multiple imputation": 3,
+        "fixed-effects": 2,
+        "tau-squared": 2,
+        "meta-regression": 2,
+        "difference-in-differences": 1,
+        "target trial": 1,
+        "propensity score": 1,
+        "TMLE": 1,
+        "Egger": 1
+      },
+      "section_shares": {
+        "abstract": {
+          "detected": 37,
+          "median_body_percent": 3.42
+        },
+        "intro": {
+          "detected": 31,
+          "median_body_percent": 8.1
+        },
+        "methods": {
+          "detected": 16,
+          "median_body_percent": 12.49
+        },
+        "results": {
+          "detected": 15,
+          "median_body_percent": 29.41
+        },
+        "discussion": {
+          "detected": 24,
+          "median_body_percent": 13.56
+        },
+        "limitations": {
+          "detected": 8,
+          "median_body_percent": 5.07
+        },
+        "conclusions": {
+          "detected": 25,
+          "median_body_percent": 3.68
+        }
+      }
+    },
+    "probable_supplement_ids": [],
+    "measurement_note": "Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation."
+  },
+  "interpretive_summary": "Ask who enters the denominator and when that denominator changes. In EPB-037, survival changes the composition of the groups being compared. In EPB-042, register expansion changes which cases become visible. In EPB-050, weighting changes whose effect receives emphasis. These are distinct mechanisms with a common implication for writing. Define the comparison before interpreting its magnitude.",
+  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Flagged records contribute to descriptive counts only. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
+  "dimensions": {
+    "topic_entry_and_gap_framing": {
+      "comparative_reading": "EPB-042 enlarges the clinical setting under review. EPB-054 instead asks whether two previously described trends can be linked. The distinction determines whether eligibility must change by care setting or by measurements available over time.",
+      "core_patterns": [
+        "Open with the decision that depends on a measurement, such as case ascertainment for surveillance.",
+        "Show how a familiar comparison changes when its denominator evolves during follow-up.",
+        "Specify the missing link between two existing evidence streams before claiming novelty.",
+        "Explain why a variable treated as ancillary can still introduce consequential misclassification."
+      ],
+      "rhetorical_moves_and_templates": [
+        "For [purpose], the register must capture [case definition] during [period].",
+        "By [time], the groups still at risk may differ in [prognostic factor].",
+        "Previous cohorts described [trend], but few examined it alongside [concurrent change]."
+      ],
+      "anti_patterns": [
+        "Equating registry size with complete coverage",
+        "Claiming a general absence of evidence when linkage is the gap",
+        "Treating demographic fields as self-defining"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-042",
+          "journal": "European Journal of Epidemiology",
+          "year": 2025,
+          "doi": "10.1007/s10654-025-01221-0",
+          "excerpt_or_observation": "The review extends an inpatient validation question to diagnoses recorded in outpatient care.",
+          "source_anchor": "did not include specialised outpatient care",
+          "markdown_line": 22
+        },
+        {
+          "corpus_id": "EPB-054",
+          "journal": "The Lancet Public Health",
+          "year": 2024,
+          "doi": "10.1016/s2468-2667(24)00120-8",
+          "excerpt_or_observation": "The stated gap concerns connecting changes in risk factor prevalence to dementia rates.",
+          "source_anchor": "evidence linking change",
+          "markdown_line": 66
+        },
+        {
+          "corpus_id": "EPB-066",
+          "journal": "American Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/aje/kwae144",
+          "excerpt_or_observation": "The primer identifies measurement problems even in studies where gender and sex are peripheral.",
+          "source_anchor": "ancillary",
+          "markdown_line": 54
+        },
+        {
+          "corpus_id": "EPB-037",
+          "journal": "International Journal of Epidemiology",
+          "year": 2026,
+          "doi": "10.1093/ije/dyag228",
+          "excerpt_or_observation": "Dependence between treatment and frailty among survivors makes the risk set central to interpretation.",
+          "source_anchor": "independent among the survivors",
+          "markdown_line": 131
+        }
+      ]
+    },
+    "section_and_paragraph_architecture": {
+      "comparative_reading": "The natural paragraph unit in EPB-049 is an interval between encounters. In EPB-050 it is a choice of weighting unit. Each paragraph can begin with that choice, describe its implementation and end with the inference it permits.",
+      "core_patterns": [
+        "Structure a design paper around the order of decisions from population definition to measurement to analysis.",
+        "For clustered data, define the unit receiving weight before comparing estimators.",
+        "In longitudinal qualitative work, describe how earlier interviews inform subsequent data collection.",
+        "Organise validation results by reference source so readers can reconstruct each denominator."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We distinguished [unit]-average and [unit]-average effects before specifying weights.",
+        "Between [waves], we reviewed [material] and revised [prompts] to investigate [change].",
+        "We grouped validation studies according to whether [source] or [source] established case status."
+      ],
+      "anti_patterns": [
+        "Burying sampling units in variance formulas",
+        "Describing repeated interviews without a plan to analyse change",
+        "Combining chart validation and register linkage in a single undifferentiated count"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-050",
+          "journal": "Biometrical Journal",
+          "year": 2025,
+          "doi": "10.1002/bimj.70052",
+          "excerpt_or_observation": "The potential-outcomes section establishes the targets before the analysis of competing estimators.",
+          "source_anchor": "Potential Outcomes Framework and Estimands",
+          "markdown_line": 70
+        },
+        {
+          "corpus_id": "EPB-049",
+          "journal": "BMC Medical Research Methodology",
+          "year": 2025,
+          "doi": "10.1186/s12874-025-02736-6",
+          "excerpt_or_observation": "The interval between interviews becomes an opportunity to revise the guide in light of emerging material.",
+          "source_anchor": "refine the topic guide",
+          "markdown_line": 141
+        },
+        {
+          "corpus_id": "EPB-042",
+          "journal": "European Journal of Epidemiology",
+          "year": 2025,
+          "doi": "10.1007/s10654-025-01221-0",
+          "excerpt_or_observation": "Of 89 studies, 65 used charts, 17 used registers or other cohorts and seven examined non-diagnostic variables.",
+          "source_anchor": "65 described",
+          "markdown_line": 116
+        }
+      ]
+    },
+    "surface_language_and_register": {
+      "comparative_reading": "The phrase defining a hazard in EPB-037 identifies who remains under observation. The measurement examples in EPB-066 identify what respondents were actually asked. Both supply information that a variable label alone loses.",
+      "core_patterns": [
+        "Define a rate with its time origin and eligible risk set in the same sentence.",
+        "Use ascertainment verbs for register entries and reserve disease onset for justified clinical dates.",
+        "Name the exact attribute elicited by an item and explain why the response options matter.",
+        "Qualify comparisons by the population represented and the diagnostic rule applied."
+      ],
+      "rhetorical_moves_and_templates": [
+        "At [time], the hazard describes events among those still [at risk].",
+        "We classified [condition] from [codes] recorded during [window].",
+        "The item elicited [attribute], which may differ from [related construct]."
+      ],
+      "anti_patterns": [
+        "Switching between incidence and prevalence as synonyms",
+        "Using recorded diagnosis as an unqualified onset date",
+        "Collapsing distinct dimensions of gender and sex into a binary proxy"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-037",
+          "journal": "International Journal of Epidemiology",
+          "year": 2026,
+          "doi": "10.1093/ije/dyag228",
+          "excerpt_or_observation": "The definition of hazard specifies survivors at a given time as the population contributing to the rate.",
+          "source_anchor": "instantaneous failure rate",
+          "markdown_line": 46
+        },
+        {
+          "corpus_id": "EPB-066",
+          "journal": "American Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/aje/kwae144",
+          "excerpt_or_observation": "The table links a single binary item to misclassification across multiple dimensions.",
+          "source_anchor": "one-step approach",
+          "markdown_line": 84
+        },
+        {
+          "corpus_id": "EPB-054",
+          "journal": "The Lancet Public Health",
+          "year": 2024,
+          "doi": "10.1016/s2468-2667(24)00120-8",
+          "excerpt_or_observation": "The inclusion statement specifies population representation, cognitive assessment and validated diagnostic criteria.",
+          "source_anchor": "validated clinical criteria",
+          "markdown_line": 94
+        }
+      ]
+    },
+    "argumentation_and_evidence_synthesis": {
+      "comparative_reading": "The partition in EPB-054 reconciles exactly because papers reporting both outcomes form their own category. EPB-042 uses the same accounting principle for sources of validation evidence.",
+      "core_patterns": [
+        "Partition trend evidence into prevalence, incidence and studies measuring both.",
+        "Interpret validation metrics according to the intended use of the coding algorithm.",
+        "Compare estimator efficiency only after establishing the population each weighting scheme represents.",
+        "Use simulations with a known target to test whether standard errors support nominal coverage."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Of [n] cohorts, [a] measured prevalence alone, [b] incidence alone and [c] both.",
+        "Requiring [additional code] may increase predictive value at the expense of [sensitivity].",
+        "For [target], we evaluated [estimators] by [bias] and [coverage] across [scenarios]."
+      ],
+      "anti_patterns": [
+        "Counting dual-outcome cohorts twice in the study total",
+        "Selecting the strictest coding rule irrespective of purpose",
+        "Equating precision gains with improved population relevance"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-054",
+          "journal": "The Lancet Public Health",
+          "year": 2024,
+          "doi": "10.1016/s2468-2667(24)00120-8",
+          "excerpt_or_observation": "The synthesis partitions 27 papers into 13 reporting prevalence change, ten incidence change and four both.",
+          "source_anchor": "27 primary papers",
+          "markdown_line": 24
+        },
+        {
+          "corpus_id": "EPB-042",
+          "journal": "European Journal of Epidemiology",
+          "year": 2025,
+          "doi": "10.1007/s10654-025-01221-0",
+          "excerpt_or_observation": "The authors weigh gains in positive predictive value against losses in sensitivity.",
+          "source_anchor": "stricter criteria",
+          "markdown_line": 238
+        },
+        {
+          "corpus_id": "EPB-050",
+          "journal": "Biometrical Journal",
+          "year": 2025,
+          "doi": "10.1002/bimj.70052",
+          "excerpt_or_observation": "Figure 5 accompanies a qualified comparison of efficiency with and without inverse size weights.",
+          "source_anchor": "inverse clusterperiod size weights",
+          "markdown_line": 360
+        },
+        {
+          "corpus_id": "EPB-067",
+          "journal": "Epidemiology",
+          "year": 2024,
+          "doi": "10.1097/ede.0000000000001773",
+          "excerpt_or_observation": "Known simulation truth permits direct assessment of bias and interval coverage.",
+          "source_anchor": "true value of the target",
+          "markdown_line": 56
+        }
+      ]
+    },
+    "interpretation_boundaries_and_limitations": {
+      "comparative_reading": "A register can capture more cases as it expands (EPB-042), while a platform can lose visible content as users link elsewhere (EPB-055). Either process can change a measured trend without a corresponding population change.",
+      "core_patterns": [
+        "Trace a temporal artefact from a change in data capture to a specific apparent trend.",
+        "Distinguish balance at allocation from comparability conditional on subsequent survival.",
+        "Bound platform observations by the channels and periods actually sampled.",
+        "When an assumption cannot be assessed internally, identify the validation sample required."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Expansion of [source] during [period] could increase recorded [events] without a corresponding change in [underlying rate].",
+        "Conditioning on survival to [time] may associate [assignment] with [frailty].",
+        "Estimating missed cases would require [independent ascertainment] in [population]."
+      ],
+      "anti_patterns": [
+        "Assuming baseline randomisation guarantees later risk-set balance",
+        "Equating platform content with population beliefs",
+        "Estimating sensitivity only among recorded positives"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-042",
+          "journal": "European Journal of Epidemiology",
+          "year": 2025,
+          "doi": "10.1007/s10654-025-01221-0",
+          "excerpt_or_observation": "Changes in register coverage limit longitudinal comparisons, and sensitivity assessment requires a sufficiently complete reference population.",
+          "source_anchor": "expansion over time",
+          "markdown_line": 258
+        },
+        {
+          "corpus_id": "EPB-037",
+          "journal": "International Journal of Epidemiology",
+          "year": 2026,
+          "doi": "10.1093/ije/dyag228",
+          "excerpt_or_observation": "The trial example explains how survival can induce dependence between assignment and frailty.",
+          "source_anchor": "no longer independent",
+          "markdown_line": 131
+        },
+        {
+          "corpus_id": "EPB-055",
+          "journal": "Journal of Medical Internet Research",
+          "year": 2024,
+          "doi": "10.2196/38786",
+          "excerpt_or_observation": "Links to external channels illustrate how moderation can shift the location of observable misinformation.",
+          "source_anchor": "external sources",
+          "markdown_line": 234
+        }
+      ]
+    },
+    "figure_table_and_visual_synergy": {
+      "comparative_reading": "The four-cluster display in EPB-050 establishes the units before estimation. The stratified table in EPB-037 lets readers reconstruct how marginal comparisons change as the risk set evolves.",
+      "core_patterns": [
+        "Diagram clusters by period with separate labels for allocation and measurement.",
+        "Use a small numerical table to expose the strata underlying a marginal hazard comparison.",
+        "Pair each measurement recommendation with its rationale in adjacent cells.",
+        "For trend summaries, identify the outcome and the eligible cohort design in the caption."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Each cell gives [number observed] in cluster [j] during period [t].",
+        "Read across [stratum] to compare arms before averaging over [risk set].",
+        "Table [n] pairs each proposed item with the measurement error it addresses."
+      ],
+      "anti_patterns": [
+        "Using a participant timeline that conceals group assignment",
+        "Showing only a marginal ratio when subgroup composition drives the example",
+        "Combining incidence and prevalence under a generic burden heading"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-050",
+          "journal": "Biometrical Journal",
+          "year": 2025,
+          "doi": "10.1002/bimj.70052",
+          "excerpt_or_observation": "Figure 1 specifies four clusters, two periods, outcomes and cluster-period sizes.",
+          "source_anchor": "four-cluster",
+          "markdown_line": 80
+        },
+        {
+          "corpus_id": "EPB-037",
+          "journal": "International Journal of Epidemiology",
+          "year": 2026,
+          "doi": "10.1093/ije/dyag228",
+          "excerpt_or_observation": "Table 1 cross-classifies hazards by genetic factor and treatment in an idealised trial.",
+          "source_anchor": "by genetic factor",
+          "markdown_line": 96
+        },
+        {
+          "corpus_id": "EPB-066",
+          "journal": "American Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/aje/kwae144",
+          "excerpt_or_observation": "Table 1 contrasts seven problematic practices with seven alternatives and supplies rationales.",
+          "source_anchor": "items 1-7",
+          "markdown_line": 80
+        },
+        {
+          "corpus_id": "EPB-054",
+          "journal": "The Lancet Public Health",
+          "year": 2024,
+          "doi": "10.1016/s2468-2667(24)00120-8",
+          "excerpt_or_observation": "Table 1 restricts its scope to population-based cohorts measuring changes in prevalence.",
+          "source_anchor": "measured changes in prevalence",
+          "markdown_line": 184
+        }
+      ]
+    },
+    "domain_specific_methodological_rigor": {
+      "comparative_reading": "EPB-067 preserves observed relationships during a blinded simulation. EPB-049 permits revision of interview prompts between encounters. Reproducibility requires stating exactly what remained fixed and what the investigator was allowed to change.",
+      "core_patterns": [
+        "State whether people or clusters contribute equally and how varying cluster size affects that choice.",
+        "Specify which observed features a simulation preserves, which are regenerated and which remain concealed.",
+        "Align the reference standard with the error rate the study can estimate.",
+        "For repeated qualitative observations, define the unit of change and how accounts are ordered across waves."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We assigned equal weight to [units], so [population] defines the average effect.",
+        "We retained [observed data] and permuted [indicator] before comparing [analysis plans].",
+        "We traced [experience] within [participant] across [waves] using [matrix]."
+      ],
+      "anti_patterns": [
+        "Choosing weights solely by their standard errors",
+        "Using observed treatment results to select the most favourable specification",
+        "Labelling a series longitudinal without analysing within-person change"
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-050",
+          "journal": "Biometrical Journal",
+          "year": 2025,
+          "doi": "10.1002/bimj.70052",
+          "excerpt_or_observation": "Separate cluster-average and individual-average effects clarify the population implicit in weighting.",
+          "source_anchor": "individual-average treatment effect",
+          "markdown_line": 32
+        },
+        {
+          "corpus_id": "EPB-067",
+          "journal": "Epidemiology",
+          "year": 2024,
+          "doi": "10.1097/ede.0000000000001773",
+          "excerpt_or_observation": "The treatment-blind simulation preserves covariate?outcome data while permuting treatment.",
+          "source_anchor": "randomly permuted",
+          "markdown_line": 107
+        },
+        {
+          "corpus_id": "EPB-049",
+          "journal": "BMC Medical Research Methodology",
+          "year": 2025,
+          "doi": "10.1186/s12874-025-02736-6",
+          "excerpt_or_observation": "Time-ordered matrices and longitudinal coding are proposed to manage analytic complexity.",
+          "source_anchor": "time-ordered matrices",
+          "markdown_line": 161
+        },
+        {
+          "corpus_id": "EPB-042",
+          "journal": "European Journal of Epidemiology",
+          "year": 2025,
+          "doi": "10.1007/s10654-025-01221-0",
+          "excerpt_or_observation": "A screened population or a complete quality register is identified as a basis for estimating sensitivity.",
+          "source_anchor": "screened population",
+          "markdown_line": 256
+        }
+      ]
+    }
+  },
+  "paper_reading_guide": [
+    {
+      "corpus_id": "EPB-036",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate assay accuracy from time to treatment.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 4771,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-037",
+      "role": "Primary corpus",
+      "reading_prompt": "Track risk-set composition after randomisation.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 3682,
+      "method_signals": [
+        "DAG",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-038",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare exposure windows with cancer latency.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 13083,
+      "method_signals": [
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-039",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the case definition and catchment behind regional counts.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 6744,
+      "method_signals": [
+        "DAG"
+      ]
+    },
+    {
+      "corpus_id": "EPB-040",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish a common effect from the mean of varying effects.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 8601,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2",
+        "tau-squared",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-041",
+      "role": "Primary corpus",
+      "reading_prompt": "Match prediction metrics to the intended decision.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 8733,
+      "method_signals": [
+        "meta-regression",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-042",
+      "role": "Primary corpus",
+      "reading_prompt": "Choose the validation denominator for the intended use.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 4886,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-043",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify how care organisation shapes access to records.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 9536,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-044",
+      "role": "Primary corpus",
+      "reading_prompt": "Trace losses across linked care pathways.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 5200,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-045",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish screening performance from programme effectiveness.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 7932,
+      "method_signals": [
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-046",
+      "role": "Primary corpus",
+      "reading_prompt": "Locate patient involvement in publication decisions.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 4409,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-047",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare transfer eligibility and duration across settings.",
+      "detected_subtype": "scoping_review",
+      "body_words": 6901,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-048",
+      "role": "Primary corpus",
+      "reading_prompt": "State whether the exposure contrast concerns a mixture or a component.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 10557,
+      "method_signals": [
+        "random-effects",
+        "DAG",
+        "g-computation / g-formula",
+        "multiple imputation",
+        "Bayesian",
+        "survival / Cox / competing risks",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-049",
+      "role": "Primary corpus",
+      "reading_prompt": "Trace change within participants across interviews.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 6066,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-050",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the unit receiving equal weight.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 12973,
+      "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "difference-in-differences"
+      ]
+    },
+    {
+      "corpus_id": "EPB-051",
+      "role": "Primary corpus",
+      "reading_prompt": "Locate obstacles to synthesis at the point of data production.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 7020,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-052",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify which patient features alter the treatment rule.",
+      "detected_subtype": "network_meta_analysis",
+      "body_words": 10953,
+      "method_signals": [
+        "I-squared / I2",
+        "g-computation / g-formula",
+        "Bayesian"
+      ]
+    },
+    {
+      "corpus_id": "EPB-053",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate modifiers absent by study from sporadic missing values.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 9076,
+      "method_signals": [
+        "random-effects",
+        "meta-regression",
+        "multiple imputation",
+        "survival / Cox / competing risks",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-054",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish dementia incidence trends from prevalence trends.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 14323,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-055",
+      "role": "Primary corpus",
+      "reading_prompt": "Bound content prevalence by platform and sampling window.",
+      "detected_subtype": "scoping_review",
+      "body_words": 10746,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-056",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify which frailty measures transfer across contexts.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 6398,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-057",
+      "role": "Primary corpus",
+      "reading_prompt": "Trace the transformation from sensor signal to biomarker.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5594,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-058",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify the societal exposure and population reached.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 5603,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-059",
+      "role": "Primary corpus",
+      "reading_prompt": "Respect the fixed daily time budget when comparing behaviours.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 10256,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-060",
+      "role": "Primary corpus",
+      "reading_prompt": "Name the treatment contrast under changing hazards.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 12225,
+      "method_signals": [
+        "random-effects",
+        "g-computation / g-formula",
+        "Bayesian",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-061",
+      "role": "Primary corpus",
+      "reading_prompt": "Describe how prior information enters confirmatory decisions.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 21259,
+      "method_signals": [
+        "Bayesian",
+        "survival / Cox / competing risks"
+      ]
+    },
+    {
+      "corpus_id": "EPB-062",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify how usual care varies by site.",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 7851,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-063",
+      "role": "Primary corpus",
+      "reading_prompt": "Disentangle interventions on the numerator and denominator.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 3231,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-064",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate demographic change from standardised morbidity trends.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 5788,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-065",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the economic perspective and screened population.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 5679,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-066",
+      "role": "Primary corpus",
+      "reading_prompt": "Connect each measurement item to its intended construct.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 4528,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-067",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify which outcomes remain concealed during analysis selection.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 6001,
+      "method_signals": [
+        "target trial",
+        "propensity score",
+        "TMLE",
+        "g-computation / g-formula",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-068",
+      "role": "Primary corpus",
+      "reading_prompt": "Trace the pathway from screening offer to treatment.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 3327,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-069",
+      "role": "Primary corpus",
+      "reading_prompt": "Compare screening workload saved with missed eligible studies.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 4525,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-070",
+      "role": "Primary corpus",
+      "reading_prompt": "Distinguish dependence within studies from variation between studies.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 12495,
+      "method_signals": [
+        "random-effects",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-071",
+      "role": "Primary corpus",
+      "reading_prompt": "Align registry exposure windows with glioma classification.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 4920,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "tau-squared",
+        "Egger"
+      ]
+    },
+    {
+      "corpus_id": "EPB-072",
+      "role": "Primary corpus",
+      "reading_prompt": "Specify how interruptions alter follow-up and assessment.",
+      "detected_subtype": "narrative_or_commission_review",
+      "body_words": 6702,
+      "method_signals": [
+        "multiple imputation",
+        "Bayesian",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-073",
+      "role": "Primary corpus",
+      "reading_prompt": "Separate commentary on penetrance models from primary estimates.",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 1529,
+      "method_signals": [
+        "random-effects",
+        "g-computation / g-formula",
+        "Bayesian"
+      ]
+    }
+  ]
+}

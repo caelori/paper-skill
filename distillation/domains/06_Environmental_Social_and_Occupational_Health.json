@@ -1,0 +1,731 @@
+{
+  "domain": "06_Environmental_Social_and_Occupational_Health",
+  "title": "Environmental, Social and Occupational Health",
+  "paper_count": 35,
+  "primary_non_supplement_count": 35,
+  "provenance": "gpt-6.3-astra",
+  "audit_status": "VERIFIED",
+  "audited_by": "gpt-6.3-astra",
+  "corpus_ids_analyzed": [
+    "EPB-186",
+    "EPB-187",
+    "EPB-188",
+    "EPB-189",
+    "EPB-190",
+    "EPB-191",
+    "EPB-192",
+    "EPB-193",
+    "EPB-194",
+    "EPB-195",
+    "EPB-196",
+    "EPB-197",
+    "EPB-198",
+    "EPB-199",
+    "EPB-200",
+    "EPB-201",
+    "EPB-202",
+    "EPB-203",
+    "EPB-204",
+    "EPB-205",
+    "EPB-206",
+    "EPB-207",
+    "EPB-208",
+    "EPB-209",
+    "EPB-210",
+    "EPB-211",
+    "EPB-212",
+    "EPB-213",
+    "EPB-214",
+    "EPB-215",
+    "EPB-216",
+    "EPB-217",
+    "EPB-218",
+    "EPB-219",
+    "EPB-220"
+  ],
+  "probable_supplement_ids": [],
+  "quantitative_profile": {
+    "year_distribution": {
+      "2024": 22,
+      "2025": 10,
+      "2026": 3
+    },
+    "quartile_split": {
+      "Q1": 33,
+      "Q2": 2
+    },
+    "median_body_words": 10115,
+    "top_journals": {
+      "Environmental Health Perspectives": 8,
+      "Environmental Health": 7,
+      "Journal of Exposure Science & Environmental Epidemiology": 5,
+      "The Lancet Public Health": 3,
+      "The Lancet Global Health": 3,
+      "BMJ Global Health": 1,
+      "Social Science & Medicine": 1,
+      "Environment International": 1,
+      "Population Health Metrics": 1,
+      "International Journal of Epidemiology": 1,
+      "Journal of Global Health": 1,
+      "Frontiers in Public Health": 1,
+      "International Journal for Equity in Health": 1,
+      "Journal of Epidemiology and Community Health": 1
+    },
+    "review_subtypes": {
+      "narrative_or_commission_review": 22,
+      "scoping_review": 6,
+      "systematic_review_meta_analysis": 3,
+      "methodological_tutorial_or_framework": 3,
+      "umbrella_review": 1
+    },
+    "reporting_guidelines": {
+      "PRISMA": 11,
+      "PRISMA-ScR": 6,
+      "NOS": 2,
+      "RoB 2": 1,
+      "GRADE": 1,
+      "ROBINS-I": 1,
+      "SWiM": 1
+    },
+    "biostat_epi_methods": {
+      "Bayesian": 6,
+      "random-effects": 6,
+      "sensitivity analysis": 6,
+      "meta-regression": 2,
+      "fixed-effects": 2,
+      "difference-in-differences": 2,
+      "DAG": 1,
+      "tau-squared": 1,
+      "g-computation / g-formula": 1,
+      "instrumental variable / Mendelian randomization": 1,
+      "I-squared / I2": 1,
+      "prediction interval": 1
+    },
+    "section_shares": {
+      "abstract": {
+        "detected": 35,
+        "median_body_percent": 3.64
+      },
+      "intro": {
+        "detected": 33,
+        "median_body_percent": 7.94
+      },
+      "methods": {
+        "detected": 18,
+        "median_body_percent": 10.72
+      },
+      "results": {
+        "detected": 17,
+        "median_body_percent": 47.86
+      },
+      "discussion": {
+        "detected": 19,
+        "median_body_percent": 20.21
+      },
+      "conclusions": {
+        "detected": 24,
+        "median_body_percent": 1.61
+      }
+    },
+    "primary_only": {
+      "year_distribution": {
+        "2024": 22,
+        "2025": 10,
+        "2026": 3
+      },
+      "quartile_split": {
+        "Q1": 33,
+        "Q2": 2
+      },
+      "median_body_words": 10115,
+      "top_journals": {
+        "Environmental Health Perspectives": 8,
+        "Environmental Health": 7,
+        "Journal of Exposure Science & Environmental Epidemiology": 5,
+        "The Lancet Public Health": 3,
+        "The Lancet Global Health": 3,
+        "BMJ Global Health": 1,
+        "Social Science & Medicine": 1,
+        "Environment International": 1,
+        "Population Health Metrics": 1,
+        "International Journal of Epidemiology": 1,
+        "Journal of Global Health": 1,
+        "Frontiers in Public Health": 1,
+        "International Journal for Equity in Health": 1,
+        "Journal of Epidemiology and Community Health": 1
+      },
+      "review_subtypes": {
+        "narrative_or_commission_review": 22,
+        "scoping_review": 6,
+        "systematic_review_meta_analysis": 3,
+        "methodological_tutorial_or_framework": 3,
+        "umbrella_review": 1
+      },
+      "reporting_guidelines": {
+        "PRISMA": 11,
+        "PRISMA-ScR": 6,
+        "NOS": 2,
+        "RoB 2": 1,
+        "GRADE": 1,
+        "ROBINS-I": 1,
+        "SWiM": 1
+      },
+      "biostat_epi_methods": {
+        "Bayesian": 6,
+        "random-effects": 6,
+        "sensitivity analysis": 6,
+        "meta-regression": 2,
+        "fixed-effects": 2,
+        "difference-in-differences": 2,
+        "DAG": 1,
+        "tau-squared": 1,
+        "g-computation / g-formula": 1,
+        "instrumental variable / Mendelian randomization": 1,
+        "I-squared / I2": 1,
+        "prediction interval": 1
+      },
+      "section_shares": {
+        "abstract": {
+          "detected": 35,
+          "median_body_percent": 3.64
+        },
+        "intro": {
+          "detected": 33,
+          "median_body_percent": 7.94
+        },
+        "methods": {
+          "detected": 18,
+          "median_body_percent": 10.72
+        },
+        "results": {
+          "detected": 17,
+          "median_body_percent": 47.86
+        },
+        "discussion": {
+          "detected": 19,
+          "median_body_percent": 20.21
+        },
+        "conclusions": {
+          "detected": 24,
+          "median_body_percent": 1.61
+        }
+      }
+    },
+    "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."
+  },
+  "dimensions": {
+    "topic_entry_and_gap_framing": {
+      "core_patterns": [
+        "Identify the source contribution that a total concentration obscures.",
+        "Frame proxy validity as two questions about exposure agreement and health-effect bias.",
+        "For social exposures, locate who is excluded by the prevailing definition.",
+        "Match a chemical inventory to the next hazard assessment decision."
+      ],
+      "rhetorical_moves_and_templates": [
+        "How accurately does [model] isolate [source] within [total pollutant]?",
+        "We assessed both agreement between [assignments] and the resulting change in [health estimate].",
+        "Under [criterion], which experiences of [population] remain unrecognised?"
+      ],
+      "anti_patterns": [
+        "Using total particulate matter as a wildfire-specific measure.",
+        "Treating correlation as sufficient validation of an epidemiological coefficient.",
+        "Introducing disparities without specifying the classification rule."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-197",
+          "journal": "Environmental Health Perspectives",
+          "year": 2025,
+          "doi": "10.1289/ehp15672",
+          "excerpt_or_observation": "The review asks how wildfire-generated fine particles can be estimated for health research."
+        },
+        {
+          "corpus_id": "EPB-202",
+          "journal": "Environmental Health",
+          "year": 2024,
+          "doi": "10.1186/s12940-024-01111-0",
+          "excerpt_or_observation": "The stated aims distinguish exposure agreement from potential bias in epidemiological studies."
+        },
+        {
+          "corpus_id": "EPB-191",
+          "journal": "Social Science & Medicine",
+          "year": 2025,
+          "doi": "10.1016/j.socscimed.2025.118090",
+          "excerpt_or_observation": "The authors question the scope of trauma criterion A for invisible, identity-based and systemic experiences."
+        }
+      ]
+    },
+    "section_and_paragraph_architecture": {
+      "core_patterns": [
+        "Move from emission source to personal exposure before estimating burden.",
+        "Separate exposure reconstruction from the evaluation of interventions.",
+        "Give climate indicators a stable sequence of definition, reference period, change and qualification.",
+        "In tutorials establish the comparison days before presenting the regression model."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We first review [burden method], then examine [epidemiological evidence] and [intervention findings].",
+        "Relative to [baseline], [indicator] changed by [amount] in [region].",
+        "Within each [stratum], [event day] was compared with [referent days]."
+      ],
+      "anti_patterns": [
+        "Opening with model coefficients before specifying the referents.",
+        "Switching indicator baselines without warning.",
+        "Interleaving intervention uptake with attributed mortality."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-187",
+          "journal": "The Lancet Global Health",
+          "year": 2026,
+          "doi": "10.1016/s2214-109x(26)00002-1",
+          "excerpt_or_observation": "The Series paper moves from household pollution burden estimation to epidemiological evidence and cleaner energy interventions."
+        },
+        {
+          "corpus_id": "EPB-186",
+          "journal": "The Lancet Public Health",
+          "year": 2026,
+          "doi": "10.1016/s2468-2667(26)00025-3",
+          "excerpt_or_observation": "The labour indicator compares 2000–23 with 1965–94 and expresses the difference as annual hours per worker."
+        },
+        {
+          "corpus_id": "EPB-201",
+          "journal": "International Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/ije/dyae020",
+          "excerpt_or_observation": "The example describes coding case and control days within strata before interpretation of count models."
+        }
+      ]
+    },
+    "surface_language_and_register": {
+      "core_patterns": [
+        "Use estimated for modelled losses and specify the counterfactual period.",
+        "Distinguish address-assigned exposure from time-weighted exposure in every contrast.",
+        "Describe conceptual extensions as proposals and identify their scope.",
+        "State what an inventory records without implying evidence of toxicity."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Compared with [period], [temperature change] was estimated to reduce [quantity] by [units].",
+        "Agreement was assessed between [residential proxy] and [mobility-adjusted estimate].",
+        "We propose extending [construct] to encompass [experience]."
+      ],
+      "anti_patterns": [
+        "Reporting modelled hours lost as observed absences.",
+        "Calling a residential estimate a personal measurement.",
+        "Presenting an expanded diagnostic concept as an adopted standard."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-186",
+          "journal": "The Lancet Public Health",
+          "year": 2026,
+          "doi": "10.1016/s2468-2667(26)00025-3",
+          "excerpt_or_observation": "The report qualifies the annual labour supply reduction as an estimate of approximately 24 hours per worker."
+        },
+        {
+          "corpus_id": "EPB-202",
+          "journal": "Environmental Health",
+          "year": 2024,
+          "doi": "10.1186/s12940-024-01111-0",
+          "excerpt_or_observation": "The review explicitly contrasts residential estimates with exposure integrated over time and activity."
+        },
+        {
+          "corpus_id": "EPB-191",
+          "journal": "Social Science & Medicine",
+          "year": 2025,
+          "doi": "10.1016/j.socscimed.2025.118090",
+          "excerpt_or_observation": "The paper presents its extension through a conceptual model in Figure 1."
+        }
+      ]
+    },
+    "argumentation_and_evidence_synthesis": {
+      "core_patterns": [
+        "Compare exposure surfaces for the same place in contrasting event years.",
+        "Separate correlations, differences in level and changes in health coefficients.",
+        "Organise evidence maps by species, design and endpoint before selecting hazards for synthesis.",
+        "Explain source overlap before combining burden estimates."
+      ],
+      "rhetorical_moves_and_templates": [
+        "For [region], products differed most in [period or location].",
+        "Although [assignments] correlated, their difference in [level] requires separate assessment.",
+        "Some [ambient burden] originates from [household source], so [totals] overlap."
+      ],
+      "anti_patterns": [
+        "Selecting a surface by visual smoothness.",
+        "Summing attributable deaths across overlapping sources.",
+        "Treating a dense evidence map as a high-certainty harm estimate."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-197",
+          "journal": "Environmental Health Perspectives",
+          "year": 2025,
+          "doi": "10.1289/ehp15672",
+          "excerpt_or_observation": "Three modelled products are compared for California in 2010 and 2018."
+        },
+        {
+          "corpus_id": "EPB-202",
+          "journal": "Environmental Health",
+          "year": 2024,
+          "doi": "10.1186/s12940-024-01111-0",
+          "excerpt_or_observation": "Eleven studies reported correlations, and the review separately considers effects on epidemiological estimates."
+        },
+        {
+          "corpus_id": "EPB-213",
+          "journal": "Environmental Health Perspectives",
+          "year": 2024,
+          "doi": "10.1289/ehp13423",
+          "excerpt_or_observation": "Interactive inventories summarise designs and endpoints across epidemiological and mammalian evidence."
+        },
+        {
+          "corpus_id": "EPB-187",
+          "journal": "The Lancet Global Health",
+          "year": 2026,
+          "doi": "10.1016/s2214-109x(26)00002-1",
+          "excerpt_or_observation": "The mortality comparison flags the household contribution to ambient particulate matter."
+        }
+      ]
+    },
+    "interpretation_boundaries_and_limitations": {
+      "core_patterns": [
+        "Trace proxy error to omitted microenvironments and infiltration.",
+        "Tie geographic generalisation to the coverage of the underlying observations.",
+        "Qualify temporal comparisons when the epidemiological framework changes.",
+        "Treat an unstudied chemical endpoint as a research need."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Few studies measured [indoor process], limiting inference about [personal exposure].",
+        "Coverage of [data source] varied by [region], which may distort [contrast].",
+        "Before comparing editions, account for [method revision]."
+      ],
+      "anti_patterns": [
+        "Presuming that all exposure error attenuates estimates.",
+        "Interpreting an indicator revision as environmental change.",
+        "Reading an empty evidence cell as evidence of safety."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-202",
+          "journal": "Environmental Health",
+          "year": 2024,
+          "doi": "10.1186/s12940-024-01111-0",
+          "excerpt_or_observation": "Few studies considered indoor–outdoor relationships, which constrains interpretation of address-based exposure."
+        },
+        {
+          "corpus_id": "EPB-186",
+          "journal": "The Lancet Public Health",
+          "year": 2026,
+          "doi": "10.1016/s2468-2667(26)00025-3",
+          "excerpt_or_observation": "The authors flag language coverage and geolocation bias in engagement comparisons and identify an updated framework for a health indicator."
+        },
+        {
+          "corpus_id": "EPB-213",
+          "journal": "Environmental Health Perspectives",
+          "year": 2024,
+          "doi": "10.1289/ehp13423",
+          "excerpt_or_observation": "The dashboard is positioned as a basis for future hazard assessment and research planning."
+        }
+      ]
+    },
+    "figure_table_and_visual_synergy": {
+      "core_patterns": [
+        "Align maps by product and year so that both comparisons are visible.",
+        "Use the caption to disclose overlapping attribution across pollutant sources.",
+        "Distinguish conceptual pathways from measured associations in diagrams.",
+        "Link workflow figures to searchable study inventories."
+      ],
+      "rhetorical_moves_and_templates": [
+        "Columns show [low-event year] and [high-event year] for [region].",
+        "The estimate for [source] includes a contribution from [other source].",
+        "Figure [n] traces selection from [chemical list] to [evidence inventory]."
+      ],
+      "anti_patterns": [
+        "Changing spatial extent between model panels without explanation.",
+        "Moving the overlap warning away from the burden figure.",
+        "Using arrow direction to imply an estimated causal effect."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-197",
+          "journal": "Environmental Health Perspectives",
+          "year": 2025,
+          "doi": "10.1289/ehp15672",
+          "excerpt_or_observation": "Figure 3 places low-fire 2010 and high-fire 2018 in opposing columns for California."
+        },
+        {
+          "corpus_id": "EPB-187",
+          "journal": "The Lancet Global Health",
+          "year": 2026,
+          "doi": "10.1016/s2214-109x(26)00002-1",
+          "excerpt_or_observation": "Figure 2 qualifies comparisons of smoking, ambient particles, household pollution and second-hand smoke."
+        },
+        {
+          "corpus_id": "EPB-213",
+          "journal": "Environmental Health Perspectives",
+          "year": 2024,
+          "doi": "10.1289/ehp13423",
+          "excerpt_or_observation": "Figure 1 outlines the evidence mapping workflow, while interactive inventories retain endpoint detail."
+        },
+        {
+          "corpus_id": "EPB-191",
+          "journal": "Social Science & Medicine",
+          "year": 2025,
+          "doi": "10.1016/j.socscimed.2025.118090",
+          "excerpt_or_observation": "Figure 1 organises the experiences addressed by the proposed trauma model."
+        }
+      ]
+    },
+    "domain_specific_methodological_rigor": {
+      "core_patterns": [
+        "Specify the calendar matching rule and exposure lag for acute events.",
+        "Distinguish aggregated counts from individual case records when describing conditional regression.",
+        "Evaluate source-specific products against a common spatial and temporal target.",
+        "Document the evidence stream and endpoint before interpreting a chemical map."
+      ],
+      "rhetorical_moves_and_templates": [
+        "We compared [daily counts] within [calendar strata] using conditional Poisson regression.",
+        "We adjusted for [time-varying factor] over [lag window].",
+        "For each [chemical], we catalogued [design] and [endpoint] separately by [evidence stream]."
+      ],
+      "anti_patterns": [
+        "Assuming calendar matching removes every time-varying confounder.",
+        "Confusing model agreement with independent validation.",
+        "Combining animal and human study counts into a risk estimate."
+      ],
+      "verified_exemplars": [
+        {
+          "corpus_id": "EPB-201",
+          "journal": "International Journal of Epidemiology",
+          "year": 2024,
+          "doi": "10.1093/ije/dyae020",
+          "excerpt_or_observation": "The tutorial addresses lagged time-varying confounders and effect modification in conditional Poisson regression."
+        },
+        {
+          "corpus_id": "EPB-197",
+          "journal": "Environmental Health Perspectives",
+          "year": 2025,
+          "doi": "10.1289/ehp15672",
+          "excerpt_or_observation": "A search covering January 2018 through March 2024 yielded 33 eligible articles following screening of 418 full texts."
+        },
+        {
+          "corpus_id": "EPB-213",
+          "journal": "Environmental Health Perspectives",
+          "year": 2024,
+          "doi": "10.1289/ehp13423",
+          "excerpt_or_observation": "The evidence map distinguishes human epidemiology from mammalian bioassays and records the endpoints examined."
+        }
+      ]
+    }
+  },
+  "paper_level_reading_notes": [
+    {
+      "corpus_id": "EPB-186",
+      "doi": "10.1016/s2468-2667(26)00025-3",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Specify the comparison period and indicator revision for each reported trend."
+    },
+    {
+      "corpus_id": "EPB-187",
+      "doi": "10.1016/s2214-109x(26)00002-1",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Account for household contributions to ambient particulate exposure."
+    },
+    {
+      "corpus_id": "EPB-188",
+      "doi": "10.1186/s12940-026-01299-3",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Classify exposome designs by the exposure dimensions they capture."
+    },
+    {
+      "corpus_id": "EPB-189",
+      "doi": "10.1016/s2214-109x(25)00124-x",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify who bears errors in climate-related health predictions."
+    },
+    {
+      "corpus_id": "EPB-190",
+      "doi": "10.1136/bmjgh-2024-017389",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Map which social determinants remain absent from resistance research."
+    },
+    {
+      "corpus_id": "EPB-191",
+      "doi": "10.1016/j.socscimed.2025.118090",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Examine whose experiences are excluded by the trauma definition."
+    },
+    {
+      "corpus_id": "EPB-192",
+      "doi": "10.1289/ehp14463",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate future climate scenarios from assumptions about dengue transmission."
+    },
+    {
+      "corpus_id": "EPB-193",
+      "doi": "10.1038/s41370-025-00778-y",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify printer technology and emissions before inferring inhaled exposure."
+    },
+    {
+      "corpus_id": "EPB-194",
+      "doi": "10.1016/j.envint.2025.109741",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish chemical exposure markers from downstream metabolic responses."
+    },
+    {
+      "corpus_id": "EPB-195",
+      "doi": "10.1186/s12940-025-01186-3",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Define the occupational radiation monitoring task assigned to artificial intelligence."
+    },
+    {
+      "corpus_id": "EPB-196",
+      "doi": "10.1186/s12963-025-00424-7",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate socioeconomic measures within childhood and adult trajectories."
+    },
+    {
+      "corpus_id": "EPB-197",
+      "doi": "10.1289/ehp15672",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Compare wildfire products over common geographic and temporal windows."
+    },
+    {
+      "corpus_id": "EPB-198",
+      "doi": "10.1289/ehp14456",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the population exposed to sugarcane smoke and the exposure period."
+    },
+    {
+      "corpus_id": "EPB-199",
+      "doi": "10.1016/s2468-2667(24)00055-0",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Retain the European reporting year when comparing climate indicators."
+    },
+    {
+      "corpus_id": "EPB-200",
+      "doi": "10.1038/s41370-024-00642-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish acoustic exposure from pathways through sleep or distress."
+    },
+    {
+      "corpus_id": "EPB-201",
+      "doi": "10.1093/ije/dyae020",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Define calendar strata before modelling daily event counts."
+    },
+    {
+      "corpus_id": "EPB-202",
+      "doi": "10.1186/s12940-024-01111-0",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Test agreement and coefficient bias as separate questions."
+    },
+    {
+      "corpus_id": "EPB-203",
+      "doi": "10.1038/s41370-024-00718-2",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish chemical detection in people from attribution to food contact."
+    },
+    {
+      "corpus_id": "EPB-204",
+      "doi": "10.7189/jogh.14.04128",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Track overlapping reviews by maternal or newborn endpoint."
+    },
+    {
+      "corpus_id": "EPB-205",
+      "doi": "10.3389/fpubh.2024.1376075",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Locate neurodevelopmental hypotheses within the environmental context examined."
+    },
+    {
+      "corpus_id": "EPB-206",
+      "doi": "10.1038/s41370-024-00712-8",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Match the spatial resolution of predictions to health record geography."
+    },
+    {
+      "corpus_id": "EPB-207",
+      "doi": "10.1289/ehp14754",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Define the service unit and system boundary for carbon accounting."
+    },
+    {
+      "corpus_id": "EPB-208",
+      "doi": "10.1016/s2468-2667(24)00241-x",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Keep national heat and drought observations tied to their reporting year."
+    },
+    {
+      "corpus_id": "EPB-209",
+      "doi": "10.1186/s12939-024-02279-0",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate dietary exposure from preventive oral health practices."
+    },
+    {
+      "corpus_id": "EPB-210",
+      "doi": "10.1136/jech-2022-220162",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Track intergenerational pathways across distinct developmental periods."
+    },
+    {
+      "corpus_id": "EPB-211",
+      "doi": "10.1016/s2214-109x(24)00421-2",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Specify island settings before generalising regional heat indicators."
+    },
+    {
+      "corpus_id": "EPB-212",
+      "doi": "10.1038/s41370-024-00717-3",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Match the mixture method to the joint or component effect sought."
+    },
+    {
+      "corpus_id": "EPB-213",
+      "doi": "10.1289/ehp13423",
+      "evidence_basis": "Digest and manuscript excerpts",
+      "analytical_focus": "Use study inventories to identify endpoints ready for hazard assessment."
+    },
+    {
+      "corpus_id": "EPB-214",
+      "doi": "10.1186/s12940-023-01039-x",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate risk estimation from the policy judgement about acceptable risk."
+    },
+    {
+      "corpus_id": "EPB-215",
+      "doi": "10.1289/ehp13948",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Identify the biodiversity measure and distinguish asthma from sensitisation."
+    },
+    {
+      "corpus_id": "EPB-216",
+      "doi": "10.1186/s12940-024-01136-5",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Justify transport of concentration–response functions to the target population."
+    },
+    {
+      "corpus_id": "EPB-217",
+      "doi": "10.1289/ehp13120",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Connect exposure measurement to functional evidence of toxicity."
+    },
+    {
+      "corpus_id": "EPB-218",
+      "doi": "10.1186/s12940-024-01116-9",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Separate maternal and fetal thyroid measures by gestational window."
+    },
+    {
+      "corpus_id": "EPB-219",
+      "doi": "10.1289/ehp13393",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Distinguish variable importance across forests from directional exposure effects."
+    },
+    {
+      "corpus_id": "EPB-220",
+      "doi": "10.1186/s12940-024-01069-z",
+      "evidence_basis": "Digest",
+      "analytical_focus": "Compare how rating systems translate bias judgements into certainty."
+    }
+  ]
+}

@@ -4,17 +4,17 @@ An exposure estimate embodies a series of choices about source, location and tim
 
 ## Corpus and evidence base
 
-35 indexed records · 35 primary records · seven manuscripts examined in depth
+37 indexed records, 37 primary records, zero probable supplements and seven manuscripts examined in depth
 
 | Measure | Distribution |
 |---|---|
-| Publication years | 2024 (22), 2025 (10), 2026 (3) |
-| Journal quartiles | Q1 (33), Q2 (2) |
-| Median extracted body length | 10,115 words overall and 10,115 in primary records |
-| Leading journals | Environmental Health Perspectives (8), Environmental Health (7), Journal of Exposure Science & Environmental Epidemiology (5), The Lancet Public Health (3), The Lancet Global Health (3) |
-| Inferred review types | narrative or commission review (22), scoping review (6), systematic review meta analysis (3), methodological tutorial or framework (3), umbrella review (1) |
-| Reporting and appraisal terms | PRISMA (11), PRISMA-ScR (6), NOS (2), RoB 2 (1), GRADE (1), ROBINS-I (1) |
-| Statistical and epidemiological terms | Bayesian (6), random-effects (6), sensitivity analysis (6), meta-regression (2), fixed-effects (2), difference-in-differences (2) |
+| Publication years | 2024 (24), 2025 (10), 2026 (3) |
+| Journal quartiles | Q1 (35), Q2 (2) |
+| Median extracted body length | 10,115 words |
+| Leading journals | Environmental Health Perspectives (9), Environmental Health (8), Journal of Exposure Science & Environmental Epidemiology (5), The Lancet Public Health (3), The Lancet Global Health (3) |
+| Inferred review types | narrative or commission review (24), scoping review (6), systematic review meta analysis (3), methodological tutorial or framework (3), umbrella review (1) |
+| Reporting and appraisal terms | PRISMA (11), PRISMA-ScR (6), NOS (2), GRADE (1), RoB 2 (1), ROBINS-I (1) |
+| Statistical and epidemiological terms | random-effects (6), Bayesian (6), sensitivity analysis (6), fixed-effects (2), meta-regression (2), difference-in-differences (2) |
 
 Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use.
 
@@ -24,12 +24,13 @@ For a monitoring report, repeat the definition, baseline, estimate and qualifica
 
 | Detected section in primary records | Records | Median share of body words |
 |---|---:|---:|
-| Abstract | 35 | 3.64% |
-| Introduction | 33 | 7.94% |
+| Abstract | 37 | 3.36% |
+| Introduction | 35 | 7.95% |
 | Methods | 18 | 10.72% |
 | Results | 17 | 47.86% |
 | Discussion | 19 | 20.21% |
-| Conclusions | 24 | 1.61% |
+| Limitations | 6 | 2.34% |
+| Conclusions | 26 | 1.61% |
 
 The proportions describe extracted text, including tables and front matter. Sparse heading detection makes them unsuitable as fixed writing targets. The sentence frames below are adaptations. All manuscript observations are paraphrases.
 

@@ -2,6 +2,12 @@
 name: 07-biostat-and-epi-methodological-rigor
 description: >-
   Audit epidemiologic and biostatistical methods, target trial emulations, prediction models and evidence syntheses. Match estimands to assumptions, diagnostics, validation and reporting guidance.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Biostatistical and epidemiological rigor
@@ -41,7 +47,7 @@ Verify the applicable checklist edition and journal requirements before assertin
 
 ## Empirical quantitative benchmarks
 
-Among 258 files, 27 mentioned DAGs, 6 target trials, 6 IPTW, 21 g-computation or the g-formula, 10 TMLE, 5 negative controls and 13 multiple imputation. These overlapping counts measure terminology alone.
+Among 272 articles, 28 mentioned DAGs, 6 target trials, 7 IPTW, 21 g-computation or the g-formula, 10 TMLE, 6 negative controls and 14 multiple imputation. These overlapping counts measure terminology alone.
 
 ## Anti-patterns and failure modes
 

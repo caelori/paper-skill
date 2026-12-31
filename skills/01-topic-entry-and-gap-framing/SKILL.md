@@ -2,6 +2,12 @@
 name: 01-topic-entry-and-gap-framing
 description: >-
   Frame a review question, select a review subtype, or revise an introduction that lacks a defensible gap, comparator, or target estimand.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Topic entry and gap framing
@@ -37,7 +43,7 @@ Do not relabel an unsuccessful meta-analysis as a scoping review or imply a comm
 
 ## Empirical quantitative benchmarks
 
-In 258 files, 117 were classified as narrative or commission, 54 as systematic or meta-analytic and only 4 as NMA. Introduction length had a median of 8.1% of body words in 207 detected introductions. Scarcity cues occurred in 13 introductory excerpts. These frequencies cannot establish novelty.
+Among 272 articles, 124 were classified as narrative or commission reviews, 57 as systematic reviews or meta-analyses and 5 as network meta-analyses. The 227 detected introductions occupied a median of 8.0% of body words. Scarcity cues appeared in 14 introductory excerpts. These frequencies cannot establish novelty.
 
 ## Anti-patterns and failure modes
 

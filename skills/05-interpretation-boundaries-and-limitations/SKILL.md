@@ -2,6 +2,12 @@
 name: 05-interpretation-boundaries-and-limitations
 description: >-
   Draft or audit Discussion sections, mechanism claims, limitations, research priorities and policy implications when investigators need to delimit inference from reported findings.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Interpretation boundaries and limitations
@@ -28,7 +34,7 @@ Use only supplied materials or verified sources for data, quotations, citations 
 
 ## Empirical quantitative benchmarks
 
-Of 258 files, 148 contained limitation contexts. Within these, overlapping cues concerned heterogeneity (31.1%), LMIC representation or generalizability (23.0%), small samples or low certainty (21.6%), selection or publication bias (18.9%), English-only or database restrictions (17.6%), measurement error (12.2%), residual confounding (7.4%) and reverse causality (5.4%). Use these as prompts for investigation.
+Of 272 articles, 167 contained limitation contexts. Within these, overlapping cues concerned heterogeneity (34.7%), LMIC representation or generalizability (23.4%), small samples or low certainty (22.2%), selection or publication bias (18.6%), English-only or database restrictions (17.4%), measurement error or self-report (12.0%), residual confounding (9.0%) and reverse causality or cross-sectional design (6.6%). Use these as prompts for investigation.
 
 ## Anti-patterns and failure modes
 

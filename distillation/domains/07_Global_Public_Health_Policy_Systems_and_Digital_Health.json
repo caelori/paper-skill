@@ -1,8 +1,8 @@
 {
   "domain": "07_Global_Public_Health_Policy_Systems_and_Digital_Health",
   "title": "Global Public Health, Policy, Systems and Digital Health",
-  "paper_count": 38,
-  "primary_non_supplement_count": 37,
+  "paper_count": 40,
+  "primary_non_supplement_count": 40,
   "provenance": "gpt-6.3-astra",
   "audit_status": "VERIFIED",
   "audited_by": "gpt-6.3-astra",
@@ -44,154 +44,170 @@
     "EPB-255",
     "EPB-256",
     "EPB-257",
-    "EPB-258"
+    "EPB-258",
+    "EPB-271",
+    "EPB-272"
   ],
-  "probable_supplement_ids": [
-    "EPB-231"
-  ],
+  "probable_supplement_ids": [],
   "quantitative_profile": {
     "year_distribution": {
-      "2024": 21,
+      "2024": 23,
       "2025": 17
     },
     "quartile_split": {
-      "Q1": 32,
+      "Q1": 34,
       "Q2": 6
     },
     "median_body_words": 7771.5,
     "top_journals": {
       "Frontiers in Public Health": 6,
-      "The Lancet Digital Health": 4,
       "International Journal for Equity in Health": 4,
+      "BMJ Global Health": 4,
       "Implementation Science": 4,
       "The Lancet Public Health": 3,
+      "The Lancet Digital Health": 3,
       "npj Digital Medicine": 3,
-      "BMJ Global Health": 3,
       "Globalization and Health": 3,
+      "The Lancet Global Health": 3,
       "The Lancet Infectious Diseases": 2,
-      "The Lancet Global Health": 2,
       "Annual Review of Public Health": 2,
+      "BMC Medical Research Methodology": 1,
       "Bulletin of the World Health Organization": 1,
       "Journal of Global Health": 1
     },
     "review_subtypes": {
-      "narrative_or_commission_review": 24,
-      "scoping_review": 7,
+      "narrative_or_commission_review": 25,
+      "scoping_review": 8,
       "systematic_review_meta_analysis": 5,
       "methodological_tutorial_or_framework": 2
     },
     "reporting_guidelines": {
       "PRISMA": 14,
       "PRISMA-ScR": 4,
+      "STROBE": 1,
       "ROBINS-I": 1,
-      "STROBE": 1
+      "PROBAST": 1,
+      "TRIPOD": 1,
+      "AMSTAR": 1
     },
     "biostat_epi_methods": {
-      "sensitivity analysis": 5,
-      "Bayesian": 4,
+      "sensitivity analysis": 6,
       "meta-regression": 4,
+      "Bayesian": 4,
       "random-effects": 3,
       "fixed-effects": 2,
-      "survival / Cox / competing risks": 1,
-      "propensity score": 1
+      "propensity score": 1,
+      "survival / Cox / competing risks": 1
     },
     "section_shares": {
       "abstract": {
-        "detected": 36,
-        "median_body_percent": 3.63
+        "detected": 39,
+        "median_body_percent": 3.73
       },
       "intro": {
-        "detected": 34,
+        "detected": 36,
         "median_body_percent": 8.23
       },
       "methods": {
-        "detected": 24,
-        "median_body_percent": 11.07
+        "detected": 26,
+        "median_body_percent": 9.76
       },
       "results": {
-        "detected": 19,
-        "median_body_percent": 39.63
+        "detected": 20,
+        "median_body_percent": 37.84
       },
       "discussion": {
-        "detected": 20,
-        "median_body_percent": 16.71
+        "detected": 22,
+        "median_body_percent": 19.19
+      },
+      "limitations": {
+        "detected": 9,
+        "median_body_percent": 2.43
       },
       "conclusions": {
-        "detected": 27,
-        "median_body_percent": 3.45
+        "detected": 28,
+        "median_body_percent": 3.43
       }
     },
     "primary_only": {
       "year_distribution": {
-        "2024": 21,
-        "2025": 16
+        "2024": 23,
+        "2025": 17
       },
-      "quartile_split": {
-        "Q1": 31,
-        "Q2": 6
-      },
-      "median_body_words": 7765,
+      "median_body_words": 7771.5,
       "top_journals": {
         "Frontiers in Public Health": 6,
         "International Journal for Equity in Health": 4,
+        "BMJ Global Health": 4,
         "Implementation Science": 4,
         "The Lancet Public Health": 3,
         "The Lancet Digital Health": 3,
         "npj Digital Medicine": 3,
-        "BMJ Global Health": 3,
         "Globalization and Health": 3,
+        "The Lancet Global Health": 3,
         "The Lancet Infectious Diseases": 2,
-        "The Lancet Global Health": 2,
         "Annual Review of Public Health": 2,
+        "BMC Medical Research Methodology": 1,
         "Bulletin of the World Health Organization": 1,
         "Journal of Global Health": 1
       },
       "review_subtypes": {
-        "narrative_or_commission_review": 23,
-        "scoping_review": 7,
+        "narrative_or_commission_review": 25,
+        "scoping_review": 8,
         "systematic_review_meta_analysis": 5,
         "methodological_tutorial_or_framework": 2
       },
-      "reporting_guidelines": {
-        "PRISMA": 13,
-        "PRISMA-ScR": 3,
-        "ROBINS-I": 1,
-        "STROBE": 1
-      },
-      "biostat_epi_methods": {
-        "sensitivity analysis": 5,
-        "Bayesian": 4,
-        "meta-regression": 4,
-        "random-effects": 3,
-        "fixed-effects": 2,
-        "survival / Cox / competing risks": 1,
-        "propensity score": 1
-      },
       "section_shares": {
         "abstract": {
-          "detected": 36,
-          "median_body_percent": 3.63
+          "detected": 39,
+          "median_body_percent": 3.73
         },
         "intro": {
-          "detected": 34,
+          "detected": 36,
           "median_body_percent": 8.23
         },
         "methods": {
-          "detected": 24,
-          "median_body_percent": 11.07
+          "detected": 26,
+          "median_body_percent": 9.76
         },
         "results": {
-          "detected": 19,
-          "median_body_percent": 39.63
+          "detected": 20,
+          "median_body_percent": 37.84
         },
         "discussion": {
-          "detected": 20,
-          "median_body_percent": 16.71
+          "detected": 22,
+          "median_body_percent": 19.19
+        },
+        "limitations": {
+          "detected": 9,
+          "median_body_percent": 2.43
         },
         "conclusions": {
-          "detected": 27,
-          "median_body_percent": 3.45
+          "detected": 28,
+          "median_body_percent": 3.43
         }
+      },
+      "quartile_split": {
+        "Q1": 34,
+        "Q2": 6
+      },
+      "reporting_guidelines": {
+        "PRISMA": 14,
+        "PRISMA-ScR": 4,
+        "STROBE": 1,
+        "ROBINS-I": 1,
+        "PROBAST": 1,
+        "TRIPOD": 1,
+        "AMSTAR": 1
+      },
+      "biostat_epi_methods": {
+        "sensitivity analysis": 6,
+        "meta-regression": 4,
+        "Bayesian": 4,
+        "random-effects": 3,
+        "fixed-effects": 2,
+        "propensity score": 1,
+        "survival / Cox / competing risks": 1
       }
     },
     "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."
@@ -569,9 +585,9 @@
     },
     {
       "corpus_id": "EPB-231",
-      "doi": "10.1016/j.landig.2025.01.014",
-      "evidence_basis": "Supplementary record only",
-      "analytical_focus": "Retain the indexed topic of digital health and gender equality for coverage only."
+      "doi": "10.1186/s12874-025-02473-w",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Artificial intelligence methods applied to longitudinal data from electronic health records for prediction of cancer: a scoping review\"."
     },
     {
       "corpus_id": "EPB-232",
@@ -734,6 +750,18 @@
       "doi": "10.7189/jogh-14-04132",
       "evidence_basis": "Digest",
       "analytical_focus": "Bound oral health system recommendations by the available evidence in fragile settings."
+    },
+    {
+      "corpus_id": "EPB-271",
+      "doi": "10.1016/s2214-109x(23)00454-0",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Neglected medium-term and long-term consequences of labour and childbirth: a systematic analysis of the burden, recommended practices, and a way forward\"."
+    },
+    {
+      "corpus_id": "EPB-272",
+      "doi": "10.1136/bmjgh-2024-015179",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Utilisation, out-of-pocket payments and access before and after COVID-19: Thailand's Universal Health Coverage Scheme\"."
     }
   ]
 }

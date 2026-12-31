@@ -4,21 +4,19 @@ The clinical question changes with the starting point of follow-up. EPB-161 meas
 
 ## Corpus and evidence base
 
-36 indexed records · 35 primary records · seven manuscripts examined in depth
+40 indexed records, 40 primary records, zero probable supplements and seven manuscripts examined in depth
 
 | Measure | Distribution |
 |---|---|
-| Publication years | 2025 (18), 2024 (15), 2026 (3) |
-| Journal quartiles | Q1 (31), Q2 (5) |
-| Median extracted body length | 7,278 words overall and 7,302 in primary records |
-| Leading journals | BMC Medicine (9), Obesity Reviews (8), International Journal of Behavioral Nutrition and Physical Activity (3), The Lancet Digital Health (2), Frontiers in Public Health (2) |
-| Inferred review types | narrative or commission review (22), scoping review (6), systematic review meta analysis (6), methodological tutorial or framework (2) |
-| Reporting and appraisal terms | PRISMA (12), PRISMA-ScR (5), TRIPOD (3), NOS (2), STROBE (2), MOOSE (2) |
-| Statistical and epidemiological terms | Bayesian (6), sensitivity analysis (5), propensity score (4), random-effects (4), survival / Cox / competing risks (4), multiple imputation (3) |
+| Publication years | 2024 (18), 2025 (19), 2026 (3) |
+| Journal quartiles | Q1 (34), Q2 (6) |
+| Median extracted body length | 7,572.5 words |
+| Leading journals | Obesity Reviews (9), BMC Medicine (9), International Journal of Behavioral Nutrition and Physical Activity (3), The Lancet Digital Health (2), Frontiers in Public Health (2) |
+| Inferred review types | narrative or commission review (26), scoping review (6), systematic review meta analysis (6), methodological tutorial or framework (2) |
+| Reporting and appraisal terms | PRISMA (14), PRISMA-ScR (5), TRIPOD (3), MOOSE (2), STROBE (2), GRADE (2) |
+| Statistical and epidemiological terms | Bayesian (8), sensitivity analysis (7), random-effects (6), meta-regression (5), propensity score (5), survival / Cox / competing risks (5) |
 
 Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use.
-
-The probable supplement EPB-178 contributes to overall counts only and was excluded from exemplar selection.
 
 EPB-161 illustrates a classification limit. Its automated label places it among narrative or commission reviews, although the manuscript explicitly describes random-effects pooling.
 
@@ -28,12 +26,13 @@ For a longitudinal synthesis, order findings by time since the index event. For 
 
 | Detected section in primary records | Records | Median share of body words |
 |---|---:|---:|
-| Abstract | 35 | 3.61% |
-| Introduction | 35 | 6.86% |
-| Methods | 17 | 9.15% |
-| Results | 18 | 38.86% |
-| Discussion | 16 | 20.51% |
-| Conclusions | 30 | 3.21% |
+| Abstract | 39 | 3.48% |
+| Introduction | 39 | 6.86% |
+| Methods | 20 | 9.12% |
+| Results | 22 | 38.86% |
+| Discussion | 19 | 19.66% |
+| Limitations | 5 | 4.24% |
+| Conclusions | 33 | 2.66% |
 
 The proportions describe extracted text, including tables and front matter. Sparse heading detection makes them unsuitable as fixed writing targets. The sentence frames below are adaptations. All manuscript observations are paraphrases.
 

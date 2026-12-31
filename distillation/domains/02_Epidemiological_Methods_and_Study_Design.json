@@ -93,10 +93,10 @@
     "reporting_guidelines": {
       "PRISMA": 10,
       "NOS": 2,
+      "ROBINS-I": 1,
       "TRIPOD": 1,
-      "STARD": 1,
       "CONSORT": 1,
-      "ROBINS-I": 1
+      "STARD": 1
     },
     "biostat_epi_methods": {
       "random-effects": 8,
@@ -104,17 +104,17 @@
       "sensitivity analysis": 7,
       "survival / Cox / competing risks": 6,
       "g-computation / g-formula": 5,
-      "DAG": 3,
       "I-squared / I2": 3,
+      "DAG": 3,
       "multiple imputation": 3,
       "fixed-effects": 2,
       "tau-squared": 2,
       "meta-regression": 2,
-      "difference-in-differences": 1,
+      "Egger": 1,
       "target trial": 1,
       "propensity score": 1,
       "TMLE": 1,
-      "Egger": 1
+      "difference-in-differences": 1
     },
     "section_shares": {
       "abstract": {
@@ -147,15 +147,10 @@
       }
     },
     "excluding_probable_supplements": {
-      "n": 38,
       "year_distribution": {
         "2024": 20,
         "2025": 13,
         "2026": 5
-      },
-      "quartiles": {
-        "Q1": 36,
-        "Q2": 2
       },
       "median_body_words": 6723.0,
       "top_journals": {
@@ -190,32 +185,6 @@
         "scoping_review": 2,
         "network_meta_analysis": 1
       },
-      "reporting_guidelines": {
-        "PRISMA": 10,
-        "NOS": 2,
-        "TRIPOD": 1,
-        "STARD": 1,
-        "CONSORT": 1,
-        "ROBINS-I": 1
-      },
-      "biostat_epi_methods": {
-        "random-effects": 8,
-        "Bayesian": 8,
-        "sensitivity analysis": 7,
-        "survival / Cox / competing risks": 6,
-        "g-computation / g-formula": 5,
-        "DAG": 3,
-        "I-squared / I2": 3,
-        "multiple imputation": 3,
-        "fixed-effects": 2,
-        "tau-squared": 2,
-        "meta-regression": 2,
-        "difference-in-differences": 1,
-        "target trial": 1,
-        "propensity score": 1,
-        "TMLE": 1,
-        "Egger": 1
-      },
       "section_shares": {
         "abstract": {
           "detected": 37,
@@ -245,13 +214,44 @@
           "detected": 25,
           "median_body_percent": 3.68
         }
-      }
+      },
+      "quartiles": {
+        "Q1": 36,
+        "Q2": 2
+      },
+      "reporting_guidelines": {
+        "PRISMA": 10,
+        "NOS": 2,
+        "ROBINS-I": 1,
+        "TRIPOD": 1,
+        "CONSORT": 1,
+        "STARD": 1
+      },
+      "biostat_epi_methods": {
+        "random-effects": 8,
+        "Bayesian": 8,
+        "sensitivity analysis": 7,
+        "survival / Cox / competing risks": 6,
+        "g-computation / g-formula": 5,
+        "I-squared / I2": 3,
+        "DAG": 3,
+        "multiple imputation": 3,
+        "fixed-effects": 2,
+        "tau-squared": 2,
+        "meta-regression": 2,
+        "Egger": 1,
+        "target trial": 1,
+        "propensity score": 1,
+        "TMLE": 1,
+        "difference-in-differences": 1
+      },
+      "n": 38
     },
     "probable_supplement_ids": [],
     "measurement_note": "Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation."
   },
   "interpretive_summary": "Ask who enters the denominator and when that denominator changes. In EPB-037, survival changes the composition of the groups being compared. In EPB-042, register expansion changes which cases become visible. In EPB-050, weighting changes whose effect receives emphasis. These are distinct mechanisms with a common implication for writing. Define the comparison before interpreting its magnitude.",
-  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Flagged records contribute to descriptive counts only. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
+  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
   "dimensions": {
     "topic_entry_and_gap_framing": {
       "comparative_reading": "EPB-042 enlarges the clinical setting under review. EPB-054 instead asks whether two previously described trends can be linked. The distinction determines whether eligibility must change by care setting or by measurements available over time.",

@@ -4,17 +4,17 @@ A transmission estimate is interpretable only when the reader can reconstruct wh
 
 ## Corpus and evidence base
 
-38 indexed records · 38 primary records · seven manuscripts examined in depth
+38 indexed records, 38 primary records, zero probable supplements and seven manuscripts examined in depth
 
 | Measure | Distribution |
 |---|---|
 | Publication years | 2024 (21), 2025 (14), 2026 (3) |
 | Journal quartiles | Q1 (34), Q2 (4) |
-| Median extracted body length | 5,555 words overall and 5,555 in primary records |
+| Median extracted body length | 5,555.0 words |
 | Leading journals | Emerging Infectious Diseases (10), Infectious Diseases of Poverty (6), BMJ Global Health (4), PLOS Neglected Tropical Diseases (3), The Lancet Infectious Diseases (3) |
 | Inferred review types | narrative or commission review (32), scoping review (4), systematic review meta analysis (2) |
 | Reporting and appraisal terms | PRISMA (4), PRISMA-ScR (2), GRADE (1), AMSTAR (1) |
-| Statistical and epidemiological terms | I-squared / I2 (1), Egger (1), Bayesian (1), funnel plot (1), sensitivity analysis (1), meta-regression (1) |
+| Statistical and epidemiological terms | I-squared / I2 (1), meta-regression (1), funnel plot (1), Egger (1), Bayesian (1), sensitivity analysis (1) |
 
 Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use.
 
@@ -29,6 +29,7 @@ For a clinical review, move from exposure history to recognition and test interp
 | Methods | 19 | 9.01% |
 | Results | 11 | 45.44% |
 | Discussion | 9 | 22.39% |
+| Limitations | 3 | 3.79% |
 | Conclusions | 29 | 4.16% |
 
 The proportions describe extracted text, including tables and front matter. Sparse heading detection makes them unsuitable as fixed writing targets. The sentence frames below are adaptations. All manuscript observations are paraphrases.

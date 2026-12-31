@@ -1,8 +1,8 @@
 {
   "domain": "05_Chronic_Disease_NCD_and_Clinical_Epidemiology",
   "title": "Chronic Disease, NCD and Clinical Epidemiology",
-  "paper_count": 36,
-  "primary_non_supplement_count": 35,
+  "paper_count": 40,
+  "primary_non_supplement_count": 40,
   "provenance": "gpt-6.3-astra",
   "audit_status": "VERIFIED",
   "audited_by": "gpt-6.3-astra",
@@ -42,29 +42,32 @@
     "EPB-182",
     "EPB-183",
     "EPB-184",
-    "EPB-185"
+    "EPB-185",
+    "EPB-265",
+    "EPB-266",
+    "EPB-267",
+    "EPB-268"
   ],
-  "probable_supplement_ids": [
-    "EPB-178"
-  ],
+  "probable_supplement_ids": [],
   "quantitative_profile": {
     "year_distribution": {
-      "2025": 18,
-      "2024": 15,
+      "2024": 18,
+      "2025": 19,
       "2026": 3
     },
     "quartile_split": {
-      "Q1": 31,
-      "Q2": 5
+      "Q1": 34,
+      "Q2": 6
     },
-    "median_body_words": 7278.0,
+    "median_body_words": 7572.5,
     "top_journals": {
+      "Obesity Reviews": 9,
       "BMC Medicine": 9,
-      "Obesity Reviews": 8,
       "International Journal of Behavioral Nutrition and Physical Activity": 3,
       "The Lancet Digital Health": 2,
       "Frontiers in Public Health": 2,
       "International Journal for Equity in Health": 2,
+      "BMC Medical Research Methodology": 2,
       "Biometrical Journal": 1,
       "Journal of Clinical Epidemiology": 1,
       "Journal of Exposure Science & Environmental Epidemiology": 1,
@@ -73,92 +76,96 @@
       "Statistics in Medicine": 1,
       "Health Research Policy and Systems": 1,
       "Globalization and Health": 1,
-      "JAMA Network Open": 1,
-      "Trials": 1
+      "Trials": 1,
+      "BMC Public Health": 1,
+      "Cochrane Database of Systematic Reviews": 1
     },
     "review_subtypes": {
-      "narrative_or_commission_review": 22,
+      "narrative_or_commission_review": 26,
       "scoping_review": 6,
       "systematic_review_meta_analysis": 6,
       "methodological_tutorial_or_framework": 2
     },
     "reporting_guidelines": {
-      "PRISMA": 12,
+      "PRISMA": 14,
       "PRISMA-ScR": 5,
       "TRIPOD": 3,
-      "NOS": 2,
-      "STROBE": 2,
       "MOOSE": 2,
+      "STROBE": 2,
+      "GRADE": 2,
+      "NOS": 2,
       "RoB 2": 1,
+      "ROBINS-I": 1,
       "CONSORT": 1,
-      "STARD": 1,
-      "GRADE": 1,
-      "ROBINS-I": 1
+      "STARD": 1
     },
     "biostat_epi_methods": {
-      "Bayesian": 6,
-      "sensitivity analysis": 5,
-      "propensity score": 4,
-      "random-effects": 4,
-      "survival / Cox / competing risks": 4,
-      "multiple imputation": 3,
-      "meta-regression": 3,
+      "Bayesian": 8,
+      "sensitivity analysis": 7,
+      "random-effects": 6,
+      "meta-regression": 5,
+      "propensity score": 5,
+      "survival / Cox / competing risks": 5,
+      "multiple imputation": 4,
+      "fixed-effects": 3,
+      "I-squared / I2": 3,
+      "Egger": 3,
       "instrumental variable / Mendelian randomization": 3,
-      "fixed-effects": 2,
-      "I-squared / I2": 2,
+      "funnel plot": 2,
       "DAG": 2,
-      "Egger": 2,
-      "IPTW": 1,
+      "IPTW": 2,
+      "tau-squared": 1,
+      "target trial": 1,
       "TMLE": 1,
       "g-computation / g-formula": 1,
       "negative control": 1,
-      "funnel plot": 1,
       "interrupted time series": 1
     },
     "section_shares": {
       "abstract": {
-        "detected": 35,
-        "median_body_percent": 3.61
+        "detected": 39,
+        "median_body_percent": 3.48
       },
       "intro": {
-        "detected": 35,
+        "detected": 39,
         "median_body_percent": 6.86
       },
       "methods": {
-        "detected": 17,
-        "median_body_percent": 9.15
+        "detected": 20,
+        "median_body_percent": 9.12
       },
       "results": {
-        "detected": 18,
+        "detected": 22,
         "median_body_percent": 38.86
       },
       "discussion": {
-        "detected": 16,
-        "median_body_percent": 20.51
+        "detected": 19,
+        "median_body_percent": 19.66
+      },
+      "limitations": {
+        "detected": 5,
+        "median_body_percent": 4.24
       },
       "conclusions": {
-        "detected": 30,
-        "median_body_percent": 3.21
+        "detected": 33,
+        "median_body_percent": 2.66
       }
     },
     "primary_only": {
       "year_distribution": {
-        "2025": 18,
-        "2024": 14,
+        "2024": 18,
+        "2025": 19,
         "2026": 3
       },
-      "quartile_split": {
-        "Q1": 30,
-        "Q2": 5
-      },
-      "median_body_words": 7302,
+      "median_body_words": 7572.5,
       "top_journals": {
+        "Obesity Reviews": 9,
         "BMC Medicine": 9,
-        "Obesity Reviews": 8,
         "International Journal of Behavioral Nutrition and Physical Activity": 3,
         "The Lancet Digital Health": 2,
         "Frontiers in Public Health": 2,
         "International Journal for Equity in Health": 2,
+        "BMC Medical Research Methodology": 2,
         "Biometrical Journal": 1,
         "Journal of Clinical Epidemiology": 1,
         "Journal of Exposure Science & Environmental Epidemiology": 1,
@@ -167,72 +174,84 @@
         "Statistics in Medicine": 1,
         "Health Research Policy and Systems": 1,
         "Globalization and Health": 1,
-        "Trials": 1
+        "Trials": 1,
+        "BMC Public Health": 1,
+        "Cochrane Database of Systematic Reviews": 1
       },
       "review_subtypes": {
-        "narrative_or_commission_review": 22,
+        "narrative_or_commission_review": 26,
         "scoping_review": 6,
-        "systematic_review_meta_analysis": 5,
+        "systematic_review_meta_analysis": 6,
         "methodological_tutorial_or_framework": 2
-      },
-      "reporting_guidelines": {
-        "PRISMA": 12,
-        "PRISMA-ScR": 5,
-        "TRIPOD": 3,
-        "NOS": 2,
-        "STROBE": 2,
-        "MOOSE": 2,
-        "RoB 2": 1,
-        "CONSORT": 1,
-        "STARD": 1,
-        "GRADE": 1,
-        "ROBINS-I": 1
-      },
-      "biostat_epi_methods": {
-        "Bayesian": 6,
-        "sensitivity analysis": 5,
-        "propensity score": 4,
-        "random-effects": 4,
-        "survival / Cox / competing risks": 4,
-        "multiple imputation": 3,
-        "meta-regression": 3,
-        "instrumental variable / Mendelian randomization": 3,
-        "fixed-effects": 2,
-        "I-squared / I2": 2,
-        "DAG": 2,
-        "Egger": 2,
-        "IPTW": 1,
-        "TMLE": 1,
-        "g-computation / g-formula": 1,
-        "negative control": 1,
-        "funnel plot": 1,
-        "interrupted time series": 1
       },
       "section_shares": {
         "abstract": {
-          "detected": 35,
-          "median_body_percent": 3.61
+          "detected": 39,
+          "median_body_percent": 3.48
         },
         "intro": {
-          "detected": 35,
+          "detected": 39,
           "median_body_percent": 6.86
         },
         "methods": {
-          "detected": 17,
-          "median_body_percent": 9.15
+          "detected": 20,
+          "median_body_percent": 9.12
         },
         "results": {
-          "detected": 18,
+          "detected": 22,
           "median_body_percent": 38.86
         },
         "discussion": {
-          "detected": 16,
-          "median_body_percent": 20.51
+          "detected": 19,
+          "median_body_percent": 19.66
+        },
+        "limitations": {
+          "detected": 5,
+          "median_body_percent": 4.24
         },
         "conclusions": {
-          "detected": 30,
-          "median_body_percent": 3.21
+          "detected": 33,
+          "median_body_percent": 2.66
         }
+      },
+      "quartile_split": {
+        "Q1": 34,
+        "Q2": 6
+      },
+      "reporting_guidelines": {
+        "PRISMA": 14,
+        "PRISMA-ScR": 5,
+        "TRIPOD": 3,
+        "MOOSE": 2,
+        "STROBE": 2,
+        "GRADE": 2,
+        "NOS": 2,
+        "RoB 2": 1,
+        "ROBINS-I": 1,
+        "CONSORT": 1,
+        "STARD": 1
+      },
+      "biostat_epi_methods": {
+        "Bayesian": 8,
+        "sensitivity analysis": 7,
+        "random-effects": 6,
+        "meta-regression": 5,
+        "propensity score": 5,
+        "survival / Cox / competing risks": 5,
+        "multiple imputation": 4,
+        "fixed-effects": 3,
+        "I-squared / I2": 3,
+        "Egger": 3,
+        "instrumental variable / Mendelian randomization": 3,
+        "funnel plot": 2,
+        "DAG": 2,
+        "IPTW": 2,
+        "tau-squared": 1,
+        "target trial": 1,
+        "TMLE": 1,
+        "g-computation / g-formula": 1,
+        "negative control": 1,
+        "interrupted time series": 1
       }
     },
     "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."
@@ -704,9 +723,9 @@
     },
     {
       "corpus_id": "EPB-178",
-      "doi": "10.1001/jamanetworkopen.2024.0427",
-      "evidence_basis": "Supplementary record only",
-      "analytical_focus": "Retain the indexed topic of kidney disease representation for coverage only."
+      "doi": "10.1186/s12874-024-02440-x",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Methodological challenges using routine clinical care data for real-world evidence: a rapid review utilizing a systematic literature search and focus group discussion\"."
     },
     {
       "corpus_id": "EPB-179",
@@ -749,6 +768,30 @@
       "doi": "10.1186/s12966-024-01622-6",
       "evidence_basis": "Digest",
       "analytical_focus": "Identify the behaviour that glucose feedback is intended to change."
+    },
+    {
+      "corpus_id": "EPB-265",
+      "doi": "10.1186/s12874-024-02198-2",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Methods of determining optimal cut-point of diagnostic biomarkers with application of clinical data in ROC analysis: an update review\"."
+    },
+    {
+      "corpus_id": "EPB-266",
+      "doi": "10.1111/obr.13642",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Changing the global obesity narrative to recognize and reduce weight stigma: A position statement from the World Obesity Federation\"."
+    },
+    {
+      "corpus_id": "EPB-267",
+      "doi": "10.1186/s12889-023-16540-8",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Burden of type 2 diabetes mellitus and its risk factors in North Africa and the Middle East, 1990-2019: findings from the Global Burden of Disease study 2019\"."
+    },
+    {
+      "corpus_id": "EPB-268",
+      "doi": "10.1002/14651858.cd011851.pub3",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Mobile phone text messaging for medication adherence in secondary prevention of cardiovascular disease\"."
     }
   ]
 }

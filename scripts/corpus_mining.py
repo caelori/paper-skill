@@ -367,7 +367,8 @@ def markdown(data):
           ([label,r["corpus_id"],f"{r['journal_name']} ({r['publication_year']})",f"{r['score']} {next(iter(r['quantitative_justification'])).replace('_',' ')}",f"[{r['doi']}](https://doi.org/{r['doi']})"]
            for label,items in zip(LABELS,data["exemplars"].values()) for r in items[:1]))
     paragraph("## Scope and reproducibility")
-    paragraph("**Probable supplementary files**  \n"+", ".join(c["probable_supplements"])+".")
+    supps = ", ".join(c["probable_supplements"]) + "." if c["probable_supplements"] else "None (0/272 flagged)."
+    paragraph("**Probable supplementary files**  \n" + supps)
     paragraph("Word counts include PDF front matter, tables, captions and appendices. They exclude YAML, markup and detected references. Multi-column layout, mathematical notation and missing text layers can affect reading order and counts. Quantiles use inclusive linear interpolation. The companion JSON contains per-file evidence, identifiers, rates, definitions and sensitivity results.")
     return "\n".join(lines)
 
@@ -384,7 +385,8 @@ def main():
         evidence = list(pool.map(mine, zip(index,digests)))
     rows = [a | b for a,b in zip(digests,evidence)]
     result = summarize(rows)
-    if result["corpus"]["pages"] != 4887 or sum(v["count"] for v in result["review_subtypes"].values()) != len(index):
+    expected_pages = sum(int(r.get("page_count") or 0) for r in index)
+    if result["corpus"]["pages"] != expected_pages or sum(v["count"] for v in result["review_subtypes"].values()) != len(index):
         raise ValueError("Corpus total mismatch")
     summary = markdown(result)
     pdf.write_json(OUTPUT,result)

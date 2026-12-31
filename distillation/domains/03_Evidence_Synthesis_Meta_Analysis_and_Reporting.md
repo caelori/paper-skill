@@ -6,20 +6,19 @@ Follow the evidence from records to studies, comparisons and judgements about ce
 
 | Records | Papers | Median body words | Quartiles | Publication years |
 |---|---:|---:|---|---|
-| Full corpus | 38 | 7,355.5 | Q1 (38) | 2024 (23), 2025 (14), 2026 (1) |
-| Primary corpus | 25 | 6,788 | Q1 (25) | 2024 (16), 2025 (9) |
+| Full and primary corpus | 42 | 7,708.0 | Q1 (40), Q2 (2) | 2024 (30), 2025 (11), 2026 (1) |
 
-Eight primary papers were selected for close reading across journals and article types. The primary corpus excludes 13 probable supplements.
+Eight primary papers were selected for close reading across journals and article types. No records were flagged as probable supplements.
 
-**Primary journals.** Journal of Medical Internet Research (9), npj Digital Medicine (5), BMC Medicine (2), International Journal of Behavioral Nutrition and Physical Activity (1), BMJ Global Health (1).
+**Primary journals.** BMJ (9), Journal of Medical Internet Research (9), npj Digital Medicine (5), Clinical Infectious Diseases (2), International Journal of Behavioral Nutrition and Physical Activity (2).
 
-**Detected article types.** systematic review or meta-analysis (17), umbrella review (4), methodological tutorial or framework (2), network meta-analysis (2).
+**Detected article types.** systematic review meta analysis (31), umbrella review (5), network meta analysis (4), methodological tutorial or framework (2).
 
-**Reporting and appraisal terms.** PRISMA (23), GRADE (5), RoB 2 (5), AMSTAR (4), ROBINS-I (3), QUADAS-2 (3).
+**Reporting and appraisal terms.** PRISMA (36), GRADE (11), RoB 2 (10), AMSTAR (5), ROBINS-I (4), NOS (3).
 
-**Method terms.** random-effects (16), funnel plot (15), I-squared / I2 (11), meta-regression (10), Egger (9), sensitivity analysis (8).
+**Method terms.** random-effects (27), funnel plot (27), I-squared / I2 (21), sensitivity analysis (21), meta-regression (18), Egger (18).
 
-**Section shares in primary papers.** intro 7.42% (n = 19), methods 15.94% (n = 23), results 34.57% (n = 23), discussion 16.18% (n = 23).
+**Section shares in primary papers.** intro 7.06% (n = 29), methods 15.87% (n = 37), results 35.73% (n = 35), discussion 15.83% (n = 36).
 
 Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation.
 

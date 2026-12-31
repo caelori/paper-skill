@@ -1,26 +1,28 @@
 {
-  "schema_version": "1.0.0",
-  "generated_at_utc": "2026-12-30T16:28:00Z",
+  "schema_version": "2.0.0",
+  "generated_at_utc": "2026-12-31T18:56:00Z",
   "chief_architect": "Antigravity (Gemini Neon)",
   "primary_execution_engine": "OpenAI Codex (gpt-6.3-astra)",
   "fallback_engine": "DeepSeek (deepseek-v4-pro)",
   "fallback_triggered_during_build": false,
   "corpus_summary": {
-    "total_pdfs": 258,
-    "total_pages": 4887,
-    "total_body_words": 2271561,
-    "unique_journals": 52,
-    "q1_papers": 236,
-    "q2_papers": 22,
+    "total_pdfs": 272,
+    "total_pages": 5190,
+    "total_body_words": 2557991,
+    "total_references_words": 870621,
+    "unique_journals": 53,
+    "q1_papers": 247,
+    "q2_papers": 25,
     "publication_years": {
-      "2024": 141,
-      "2025": 98,
-      "2026": 19
+      "2024": 156,
+      "2025": 96,
+      "2026": 20
     },
-    "pdf_to_md_converted": 258,
+    "pdf_to_md_converted": 272,
     "pdf_to_md_failures": 0,
-    "probable_supplements_flagged": 15,
-    "primary_non_supplement_papers": 243
+    "probable_supplements_flagged": 0,
+    "primary_non_supplement_papers": 272,
+    "v2_corpus_upgrade_notes": "Removed 15 probable supplementary-only PDFs from v1, tightened S3 key and page-1 supplement filters, backfilled 29 pure main-article SCI Q1-Q2 reviews via Europe PMC + NIH PMC S3 while preserving 100% stable corpus_id mappings for all surviving papers."
   },
   "phases": [
     {
@@ -32,11 +34,11 @@
         "scripts/watch_codex_quota.ps1",
         "state/pipeline_state.json"
       ],
-      "verification": "py_compile PASS, init-state PASS, offline 4-transition selftest PASS, PowerShell 5.1 -Status PASS"
+      "verification": "py_compile PASS, init-state PASS, offline 5-transition selftest PASS, PowerShell 5.1 -Status PASS"
     },
     {
-      "phase": "02_pdf_to_md_and_quantitative_mining",
-      "engine": "gpt-6.3-astra",
+      "phase": "02_pdf_to_md_and_quantitative_mining_v2",
+      "engine": "gpt-6.3-astra + Antigravity Chief Architect",
       "audit_status": "AUDIT_PASSED",
       "outputs": [
         "scripts/pdf_to_md_batch.py",
@@ -46,44 +48,33 @@
         "distillation/corpus_quantitative_metrics.json",
         "distillation/corpus_quantitative_metrics.md"
       ],
-      "verification": "258/258 PDFs converted to Markdown (0 failures, 22.03 MB, byte-identical reproducibility); 2,271,561 body words mined"
+      "verification": "272/272 pure main-article PDFs converted (0 failures, 0 probable supplements, 5,190 pages, 24.64 MB MD); 2,557,991 body words mined in 1.78s"
     },
     {
-      "phase": "03_domain_qualitative_distillation",
+      "phase": "03_empirical_visual_design_telemetry",
       "engine": "gpt-6.3-astra",
       "audit_status": "AUDIT_PASSED",
       "outputs": [
-        "distillation/domains/01_Causal_Inference_and_Biostatistics.json",
-        "distillation/domains/01_Causal_Inference_and_Biostatistics.md",
-        "distillation/domains/02_Epidemiological_Methods_and_Study_Design.json",
-        "distillation/domains/02_Epidemiological_Methods_and_Study_Design.md",
-        "distillation/domains/03_Evidence_Synthesis_Meta_Analysis_and_Reporting.json",
-        "distillation/domains/03_Evidence_Synthesis_Meta_Analysis_and_Reporting.md",
-        "distillation/domains/04_Infectious_Disease_and_Pandemic_Epidemiology.json",
-        "distillation/domains/04_Infectious_Disease_and_Pandemic_Epidemiology.md",
-        "distillation/domains/05_Chronic_Disease_NCD_and_Clinical_Epidemiology.json",
-        "distillation/domains/05_Chronic_Disease_NCD_and_Clinical_Epidemiology.md",
-        "distillation/domains/06_Environmental_Social_and_Occupational_Health.json",
-        "distillation/domains/06_Environmental_Social_and_Occupational_Health.md",
-        "distillation/domains/07_Global_Public_Health_Policy_Systems_and_Digital_Health.json",
-        "distillation/domains/07_Global_Public_Health_Policy_Systems_and_Digital_Health.md"
+        "scripts/visual_design_mining.py",
+        "distillation/visual_design_metrics.json",
+        "distillation/visual_design_metrics.md"
       ],
-      "verification": "258/258 corpus IDs accounted for across 7 domains; 167 verified exemplars across 52 close-read manuscripts; 0 DOI mismatches; 15 flagged supplements excluded from primary exemplars"
+      "verification": "272/272 PDFs mined across 8 publisher families and 722 qualifying raster placements; vector stroke, typography, DPI and CVD dichromacy/grayscale audits verified"
     },
     {
-      "phase": "04_diagnostic_and_verification_scripts",
+      "phase": "04_scientific_plotting_themes_and_qa_tools",
       "engine": "gpt-6.3-astra",
       "audit_status": "AUDIT_PASSED",
       "outputs": [
-        "scripts/style_metrics.py",
-        "scripts/check_evidence_alignment.py",
-        "scripts/check_figures_tables.py",
-        "scripts/verify_skills_repo.py"
+        "scripts/epb_pub_theme.py",
+        "scripts/epb_pub_theme.R",
+        "scripts/check_figure_spec.py",
+        "scripts/verify_citations_live.py"
       ],
-      "verification": "py_compile PASS; clean & flawed manuscript smoke tests PASS; all 258 ID-DOI pairs validated"
+      "verification": "py_compile PASS; rendered Lancet demo PDF/PNG/SVG scored 100/100; Python/R parity PASS; offline & simulated live citation checks PASS"
     },
     {
-      "phase": "05_modular_english_skills_suite",
+      "phase": "05_domain_dossiers_and_9_modular_skills_v2",
       "engine": "gpt-6.3-astra + Antigravity Chief Architect",
       "audit_status": "AUDIT_PASSED",
       "outputs": [
@@ -91,16 +82,31 @@
         "README.md",
         "QUICKSTART.md",
         "ARCHITECTURE.md",
+        "distillation/domains/01..07 (.json + .md)",
         "skills/01-topic-entry-and-gap-framing/",
-        "skills/02-section-and-paragraph-architecture/",
+        "skills/02-section-and-paragraph-architecture/ (including journal_target_profiles.md)",
         "skills/03-surface-language-and-academic-register/",
         "skills/04-argumentation-and-evidence-synthesis/",
         "skills/05-interpretation-boundaries-and-limitations/",
         "skills/06-figure-table-and-visual-synergy/",
         "skills/07-biostat-and-epi-methodological-rigor/",
-        "skills/08-peer-review-audit-and-revision-defense/"
+        "skills/08-peer-review-audit-and-revision-defense/",
+        "skills/09-scientific-plotting-and-visual-design/"
       ],
-      "verification": "8/8 skills + root SKILL.md validated; 72/72 skill exemplars verified with 0 DOI mismatches; 0 CJK characters across all repository files"
+      "verification": "9/9 skills + root SKILL.md validated; 272/272 corpus IDs synced; 0 DOI mismatches; 0 CJK characters"
+    },
+    {
+      "phase": "06_plugin_manifest_and_eval_suite",
+      "engine": "gpt-6.3-astra",
+      "audit_status": "AUDIT_PASSED",
+      "outputs": [
+        ".claude-plugin/plugin.json",
+        "evals/eval_suite.py",
+        "evals/README.md",
+        "evals/fixtures/good_epb_review_excerpt.md",
+        "evals/fixtures/flawed_ai_slop_excerpt.md"
+      ],
+      "verification": "8/8 end-to-end eval benchmarks PASS (exit 0); plugin manifest validated"
     }
   ]
 }

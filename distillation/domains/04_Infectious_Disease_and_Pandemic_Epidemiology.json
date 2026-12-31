@@ -88,11 +88,11 @@
     },
     "biostat_epi_methods": {
       "I-squared / I2": 1,
+      "meta-regression": 1,
+      "funnel plot": 1,
       "Egger": 1,
       "Bayesian": 1,
-      "funnel plot": 1,
-      "sensitivity analysis": 1,
-      "meta-regression": 1
+      "sensitivity analysis": 1
     },
     "section_shares": {
       "abstract": {
@@ -115,6 +115,10 @@
         "detected": 9,
         "median_body_percent": 22.39
       },
+      "limitations": {
+        "detected": 3,
+        "median_body_percent": 3.79
+      },
       "conclusions": {
         "detected": 29,
         "median_body_percent": 4.16
@@ -125,10 +129,6 @@
         "2024": 21,
         "2025": 14,
         "2026": 3
-      },
-      "quartile_split": {
-        "Q1": 34,
-        "Q2": 4
       },
       "median_body_words": 5555.0,
       "top_journals": {
@@ -153,20 +153,6 @@
         "scoping_review": 4,
         "systematic_review_meta_analysis": 2
       },
-      "reporting_guidelines": {
-        "PRISMA": 4,
-        "PRISMA-ScR": 2,
-        "GRADE": 1,
-        "AMSTAR": 1
-      },
-      "biostat_epi_methods": {
-        "I-squared / I2": 1,
-        "Egger": 1,
-        "Bayesian": 1,
-        "funnel plot": 1,
-        "sensitivity analysis": 1,
-        "meta-regression": 1
-      },
       "section_shares": {
         "abstract": {
           "detected": 37,
@@ -188,10 +174,32 @@
           "detected": 9,
           "median_body_percent": 22.39
         },
+        "limitations": {
+          "detected": 3,
+          "median_body_percent": 3.79
+        },
         "conclusions": {
           "detected": 29,
           "median_body_percent": 4.16
         }
+      },
+      "quartile_split": {
+        "Q1": 34,
+        "Q2": 4
+      },
+      "reporting_guidelines": {
+        "PRISMA": 4,
+        "PRISMA-ScR": 2,
+        "GRADE": 1,
+        "AMSTAR": 1
+      },
+      "biostat_epi_methods": {
+        "I-squared / I2": 1,
+        "meta-regression": 1,
+        "funnel plot": 1,
+        "Egger": 1,
+        "Bayesian": 1,
+        "sensitivity analysis": 1
       }
     },
     "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."

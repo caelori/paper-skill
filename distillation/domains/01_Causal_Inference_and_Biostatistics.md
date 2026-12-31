@@ -1,24 +1,24 @@
 # Causal Inference and Biostatistics
 
-An intervention history, an identifying argument and an estimator answer different questions. The breastfeeding example in EPB-001 makes the first distinction concrete. The external controls in EPB-022 show what must be justified before additional observations can improve precision. Only eight of 35 records have a detected methods section, so the sequence of inferential decisions is a more useful drafting guide than a fixed section length.
+An intervention history, an identifying argument and an estimator answer different questions. The breastfeeding example in EPB-001 makes the first distinction concrete. The external controls in EPB-022 show what must be justified before additional observations can improve precision. Only 8 of 37 records have a detected methods section, so the sequence of inferential decisions is a more useful drafting guide than a fixed section length.
 
 ## Corpus and evidence base
 
 | Records | Papers | Median body words | Quartiles | Publication years |
 |---|---:|---:|---|---|
-| Full and primary corpus | 35 | 8,249 | Q1 (32), Q2 (3) | 2024 (19), 2025 (12), 2026 (4) |
+| Full and primary corpus | 37 | 8,133 | Q1 (34), Q2 (3) | 2024 (20), 2025 (12), 2026 (5) |
 
 Eight primary papers were selected for close reading across journals and article types. No records were flagged as probable supplements.
 
 **Primary journals.** Statistics in Medicine (9), Statistical Methods in Medical Research (6), American Journal of Epidemiology (6), Biometrical Journal (3), Biostatistics (2).
 
-**Detected article types.** methodological tutorial or framework (34), scoping review (1).
+**Detected article types.** methodological tutorial or framework (36), scoping review (1).
 
-**Reporting and appraisal terms.** PRISMA (3), CONSORT (1), PRISMA-ScR (1).
+**Reporting and appraisal terms.** PRISMA (3), PRISMA-ScR (1), CONSORT (1).
 
-**Method terms.** DAG (20), Bayesian (15), g-computation / g-formula (14), sensitivity analysis (13), propensity score (12), instrumental variable / Mendelian randomization (11).
+**Method terms.** DAG (20), Bayesian (15), g-computation / g-formula (14), sensitivity analysis (13), propensity score (12), random-effects (11).
 
-**Section shares in primary papers.** intro 9.84% (n = 31), methods 30.27% (n = 8), results 7.09% (n = 8), discussion 10.17% (n = 22).
+**Section shares in primary papers.** intro 9.84% (n = 33), methods 30.27% (n = 8), results 7.09% (n = 8), discussion 11.60% (n = 24).
 
 Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation.
 

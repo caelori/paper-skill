@@ -2,6 +2,12 @@
 name: 03-surface-language-and-academic-register
 description: >-
   Edit scientific prose for precision, causal restraint, voice, sentence length, hedging and transitions, or interpret a style_metrics.py report.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Surface language and academic register
@@ -25,7 +31,7 @@ Use only investigator-supplied materials or verified sources for data, citations
 
 ## Empirical quantitative benchmarks
 
-Across 2,271,561 body words in 258 files, median sentence length was 22 words (IQR 16-30). Per 1,000 words, hedges occurred 3.28 times and transitions 2.17 times. The approximate associational-to-causal ratio of 2.25:1 corresponds to 1,577 versus 699 hits (2.26:1 rounded from counts). "We" occurred 6.18 times per 1,000 in methods papers and 1.82 in narrative papers. Use these as descriptive comparisons, never quotas.
+The 272 main articles span 5,190 pages and 2,557,991 body words across 53 journals, with zero probable supplements. Median sentence length was 22 words (IQR 15-30). Hedges and transitions occurred 3.39 and 2.13 times per 1,000 words, respectively. Associational expressions occurred 1,730 times and causal expressions 751 times. Use these frequencies as descriptive comparisons.
 
 ## Anti-patterns and failure modes
 

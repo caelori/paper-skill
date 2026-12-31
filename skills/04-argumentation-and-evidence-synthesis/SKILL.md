@@ -2,6 +2,12 @@
 name: 04-argumentation-and-evidence-synthesis
 description: >-
   Audit claim support, choose pooling or synthesis without meta-analysis, interrogate heterogeneity, and calibrate conclusions to risk of bias and certainty.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Argumentation and evidence synthesis
@@ -30,7 +36,7 @@ Inspect estimate direction, magnitude and interval overlap first. Interpret $I^2
 
 ## Empirical quantitative benchmarks
 
-Among 258 files, 52 mentioned random effects, 29 mentioned I-squared, 9 mentioned tau-squared, 8 mentioned prediction intervals and 53 mentioned sensitivity analysis. These counts describe lexical coverage. They provide no threshold for pooling.
+Among 272 articles, 61 mentioned random effects, 32 mentioned I-squared, 12 mentioned tau-squared, 10 mentioned prediction intervals and 61 mentioned sensitivity analysis. These lexical counts provide no threshold for pooling.
 
 ## Anti-patterns and failure modes
 

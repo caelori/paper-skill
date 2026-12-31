@@ -4,7 +4,7 @@
       "folder": "01_Causal_Inference_and_Biostatistics",
       "title": "Causal Inference and Biostatistics",
       "description": "Reviews on causal identification, statistical modeling, measurement error, missing data, and advanced biostatistical methods for epidemiologic data.",
-      "target_quota": 35,
+      "target_quota": 37,
       "strong_keywords": [
         "causal inference",
         "target trial emulation",
@@ -92,7 +92,7 @@
       "folder": "03_Evidence_Synthesis_Meta_Analysis_and_Reporting",
       "title": "Evidence Synthesis, Meta-Analysis and Reporting",
       "description": "Reviews on systematic reviews, meta-analysis, network meta-analysis, risk-of-bias assessment, and reporting standards such as PRISMA and GRADE.",
-      "target_quota": 38,
+      "target_quota": 42,
       "strong_keywords": [
         "systematic review",
         "meta-analysis",
@@ -180,7 +180,7 @@
       "folder": "05_Chronic_Disease_NCD_and_Clinical_Epidemiology",
       "title": "Chronic Disease, NCD and Clinical Epidemiology",
       "description": "Reviews on epidemiology of noncommunicable diseases, clinical prediction, multimorbidity, and patient-centered outcomes across care settings.",
-      "target_quota": 38,
+      "target_quota": 40,
       "strong_keywords": [
         "noncommunicable disease",
         "cardiovascular disease",
@@ -224,7 +224,7 @@
       "folder": "06_Environmental_Social_and_Occupational_Health",
       "title": "Environmental, Social and Occupational Health",
       "description": "Reviews on environmental exposures, social determinants, occupational hazards, and health inequalities across populations.",
-      "target_quota": 35,
+      "target_quota": 37,
       "strong_keywords": [
         "air pollution",
         "fine particulate matter",
@@ -268,7 +268,7 @@
       "folder": "07_Global_Public_Health_Policy_Systems_and_Digital_Health",
       "title": "Global Public Health, Policy, Systems and Digital Health",
       "description": "Reviews on health systems, global health policy, implementation science, digital health interventions, and public health service delivery.",
-      "target_quota": 38,
+      "target_quota": 40,
       "strong_keywords": [
         "health system strengthening",
         "universal health coverage",

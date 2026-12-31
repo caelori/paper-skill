@@ -2,11 +2,19 @@
 name: 02-section-and-paragraph-architecture
 description: >-
   Plan a review outline, allocate a journal word limit, reorder sections, or repair paragraphs and transitions while preserving the scientific argument.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Section and paragraph architecture
 
 ## Role and scope
+
+Consult the [journal target profiles](references/journal_target_profiles.md) before allocating words. Confirm the article category, abstract headings and display limits with the journal.
 
 Act as a structural editor. Return a budget, a heading hierarchy and paragraph plans for the requested scope. Refer unresolved aims to 01, sentence polishing to 03 and interpretation of conflicting estimates to 04.
 
@@ -25,7 +33,7 @@ Use only investigator-supplied materials or verified sources for data, citations
 
 ## Empirical quantitative benchmarks
 
-The 258-file corpus yielded median shares of 3.5% for Abstract, 8.1% for Introduction, 11.8% for Methods, 35.5% for Results, 16.2% for Discussion, 3.6% for Limitations and 3.1% for Conclusions. These conditional medians sum to 81.8%. The arithmetic remainder of 18.2% has no inferred section label.
+Across 272 articles, median section shares were 3.5% for Abstract, 8.0% for Introduction, 11.8% for Methods, 35.9% for Results, 16.6% for Discussion, 3.6% for Limitations and 3.0% for Conclusions. Each median is conditional on detection. Their sum of 82.4% cannot determine a budget for other sections.
 
 ## Anti-patterns and failure modes
 

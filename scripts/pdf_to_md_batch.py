@@ -27,8 +27,8 @@ MARK = "<!-- EPB:references -->"
 def read_rows():
     rows = [json.loads(line) for line in (DIST / "distillation_index.jsonl").read_text("utf-8-sig").splitlines()]
     manifest = json.loads((DIST / "corpus_manifest.json").read_text("utf-8-sig"))["papers"]
-    if len(rows) != 258 or len(manifest) != len(rows):
-        raise ValueError("Expected exactly 258 entries")
+    if not rows or len(manifest) != len(rows):
+        raise ValueError(f"Manifest/index mismatch: manifest={len(manifest)}, index={len(rows)}")
     for n, (row, paper) in enumerate(zip(rows, manifest), 1):
         src = ROOT / row["relative_path"]
         if (row["corpus_id"] != f"EPB-{n:03d}" or src.parent != ROOT / row["folder"]

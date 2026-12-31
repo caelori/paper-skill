@@ -12,11 +12,11 @@ Eight primary papers were selected for close reading across journals and article
 
 **Primary journals.** Statistical Methods in Medical Research (6), BMC Medical Research Methodology (5), American Journal of Epidemiology (3), Emerging Infectious Diseases (2), The Lancet Digital Health (2).
 
-**Detected article types.** narrative or commission review (17), systematic review or meta-analysis (10), methodological tutorial or framework (8), scoping review (2), network meta-analysis (1).
+**Detected article types.** narrative or commission review (17), systematic review meta analysis (10), methodological tutorial or framework (8), scoping review (2), network meta analysis (1).
 
-**Reporting and appraisal terms.** PRISMA (10), NOS (2), TRIPOD (1), STARD (1), CONSORT (1), ROBINS-I (1).
+**Reporting and appraisal terms.** PRISMA (10), NOS (2), ROBINS-I (1), TRIPOD (1), CONSORT (1), STARD (1).
 
-**Method terms.** random-effects (8), Bayesian (8), sensitivity analysis (7), survival / Cox / competing risks (6), g-computation / g-formula (5), DAG (3).
+**Method terms.** random-effects (8), Bayesian (8), sensitivity analysis (7), survival / Cox / competing risks (6), g-computation / g-formula (5), I-squared / I2 (3).
 
 **Section shares in primary papers.** intro 8.10% (n = 31), methods 12.49% (n = 16), results 29.41% (n = 15), discussion 13.56% (n = 24).
 

@@ -2,6 +2,12 @@
 name: 08-peer-review-audit-and-revision-defense
 description: >-
   Conduct adversarial pre-submission review, grade manuscript defects, audit revisions and prepare point-by-point rebuttal letters from editor and reviewer comments.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Peer review, audit and revision defense
@@ -37,7 +43,7 @@ Use only supplied materials or verified sources for data, quotations, citations 
 
 ## Empirical quantitative benchmarks
 
-Across 258 files, 63,157 eligible sentences had a median length of 22 words (IQR 16-30). Hedge expressions occurred 3.28 times per 1,000 body words. Use these signals to prioritize reading. Severity depends on inferential consequences.
+Across 272 articles, 71,960 eligible sentences had a median length of 22 words (IQR 15-30). Hedge expressions occurred 3.39 times per 1,000 body words. Use these signals to prioritize reading. Severity depends on inferential consequences.
 
 ## Anti-patterns and failure modes
 
@@ -49,7 +55,7 @@ These Q1-Q2 examples show how to make responses verifiable.
 | The sensitivity analysis confirmed robustness. | Excluding [TODO] changed the estimate from [TODO] to [TODO], with intervals of [TODO]. We therefore qualified [TODO]. |
 | The reviewer is mistaken. | The proposed adjustment would condition on [TODO], a downstream variable in our causal diagram. We retained [TODO] and clarified the estimand at [TODO]. |
 
-## Companion CLI checkers
+## Pre-Submission CLI Preflight Suite
 
 From the paper-skill repository root, substitute the actual UTF-8 manuscript path. If the scripts or input are unavailable, record [TODO] and perform the corresponding manual review.
 
@@ -57,8 +63,10 @@ From the paper-skill repository root, substitute the actual UTF-8 manuscript pat
 python scripts/style_metrics.py manuscript.md
 python scripts/check_evidence_alignment.py manuscript.md
 python scripts/check_figures_tables.py manuscript.md
+python scripts/verify_citations_live.py manuscript.md --strict
+python scripts/check_figure_spec.py figure.pdf --journal lancet --column single --strict
 ```
 
-Inspect register, claim support and display references, respectively. Reconcile findings against the source, correct confirmed errors and rerun affected checks. Report unresolved findings. A clean scan cannot establish scientific validity.
+The first three checks assess register, claim support and display references. Live verification queries external DOI services for up to 30 distinct DOIs by default. Set `--max-live` to cover the bibliography or use `--offline-corpus-only` for local checks and disclose the restricted coverage. Substitute the intended journal preset and column for each figure. Reconcile findings against the source, correct confirmed errors and rerun affected checks. Report unresolved findings. A clean scan cannot establish scientific validity.
 
 Consult [empirical patterns](references/empirical_patterns.md) for domain examples. Complete the [working template](templates/peer_review_rebuttal_template.md) for the requested output.

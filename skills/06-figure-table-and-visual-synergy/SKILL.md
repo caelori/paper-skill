@@ -2,6 +2,12 @@
 name: 06-figure-table-and-visual-synergy
 description: >-
   Plan or revise manuscript figures, tables, captions and in-text references when evidence needs a clear visual comparison, a traceable denominator or an accessible display.
+license: MIT
+compatibility: Markdown workflows with repository references. Optional command-line checks require Python 3 and the dependencies of the selected scripts.
+metadata:
+  version: "2.0.0"
+  domain: epidemiology-biostatistics-public-health
+  corpus_basis: "272 verified 2024-2026 SCI Q1-Q2 reviews (5,190 pages)"
 ---
 
 # Figure, table and visual synergy
@@ -25,7 +31,7 @@ Use only supplied materials or verified sources for data, quotations, citations 
 
 ## Empirical quantitative benchmarks
 
-Across 258 files, the median was 2.5 figures (IQR 1-4) and 1 table (IQR 0-2). Median captions contained 27 words for figures and 13 for tables, including labels. Retain essential definitions even when captions exceed the median.
+Across 272 articles, the median was 3 figures (IQR 1-4) and 1 table (IQR 0-2). Median captions contained 28 words for figures and 12 for tables, including labels. Retain essential definitions even when captions exceed the median.
 
 ## Anti-patterns and failure modes
 
@@ -50,3 +56,9 @@ python scripts/check_figures_tables.py manuscript.md
 Inspect register, claim support and display references, respectively. Reconcile findings against the source, correct confirmed errors and rerun affected checks. Report unresolved findings. A clean scan cannot establish scientific validity.
 
 Consult [empirical patterns](references/empirical_patterns.md) for domain examples. Complete the [working template](templates/visual_planning_sheet.md) for the requested output.
+
+## Handoff to Skill 09
+
+Skill 06 governs visual information architecture, caption writing and non-redundant prose-figure synthesis. Specify the comparison, denominators, uncertainty, panel order and the inference reserved for the text.
+
+Send the approved display plan, source estimates and target venue to [Skill 09](../09-scientific-plotting-and-visual-design/SKILL.md) for physical journal dimensions, color vision deficiency (CVD)-safe palettes, typography, Python or R plotting code and quality assurance with `scripts/check_figure_spec.py`. Reconcile the exported labels and intervals with the caption and prose after resizing.

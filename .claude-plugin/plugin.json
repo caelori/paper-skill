@@ -1,0 +1,20 @@
+{
+  "name": "epb-paper-skill",
+  "version": "2.0.0",
+  "description": "Support systematic reviews in epidemiology and biostatistics through evidence synthesis, manuscript diagnostics, scientific plotting, and peer review.",
+  "author": {"name": "caelori"},
+  "repository": "https://github.com/caelori/paper-skill",
+  "license": "MIT",
+  "skills": [
+    "./SKILL.md",
+    "./skills/01-topic-entry-and-gap-framing",
+    "./skills/02-section-and-paragraph-architecture",
+    "./skills/03-surface-language-and-academic-register",
+    "./skills/04-argumentation-and-evidence-synthesis",
+    "./skills/05-interpretation-boundaries-and-limitations",
+    "./skills/06-figure-table-and-visual-synergy",
+    "./skills/07-biostat-and-epi-methodological-rigor",
+    "./skills/08-peer-review-audit-and-revision-defense",
+    "./skills/09-scientific-plotting-and-visual-design"
+  ]
+}

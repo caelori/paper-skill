@@ -1,8 +1,8 @@
 {
   "domain": "01_Causal_Inference_and_Biostatistics",
   "title": "Causal Inference and Biostatistics",
-  "paper_count": 35,
-  "primary_non_supplement_count": 35,
+  "paper_count": 37,
+  "primary_non_supplement_count": 37,
   "provenance": "gpt-6.3-astra",
   "audit_status": "VERIFIED",
   "audited_by": "gpt-6.3-astra",
@@ -41,20 +41,22 @@
     "EPB-032",
     "EPB-033",
     "EPB-034",
-    "EPB-035"
+    "EPB-035",
+    "EPB-259",
+    "EPB-260"
   ],
   "quantitative_profile": {
-    "n": 35,
+    "n": 37,
     "year_distribution": {
-      "2024": 19,
+      "2024": 20,
       "2025": 12,
-      "2026": 4
+      "2026": 5
     },
     "quartiles": {
-      "Q1": 32,
+      "Q1": 34,
       "Q2": 3
     },
-    "median_body_words": 8249,
+    "median_body_words": 8133,
     "top_journals": {
       "Statistics in Medicine": 9,
       "Statistical Methods in Medical Research": 6,
@@ -68,16 +70,18 @@
       "European Journal of Epidemiology": 1,
       "BMC Medicine": 1,
       "Biometrika": 1,
-      "International Journal of Epidemiology": 1
+      "International Journal of Epidemiology": 1,
+      "Annual Review of Public Health": 1,
+      "Social Science & Medicine": 1
     },
     "review_subtypes": {
-      "methodological_tutorial_or_framework": 34,
+      "methodological_tutorial_or_framework": 36,
       "scoping_review": 1
     },
     "reporting_guidelines": {
       "PRISMA": 3,
-      "CONSORT": 1,
-      "PRISMA-ScR": 1
+      "PRISMA-ScR": 1,
+      "CONSORT": 1
     },
     "biostat_epi_methods": {
       "DAG": 20,
@@ -85,10 +89,10 @@
       "g-computation / g-formula": 14,
       "sensitivity analysis": 13,
       "propensity score": 12,
-      "instrumental variable / Mendelian randomization": 11,
       "random-effects": 11,
-      "survival / Cox / competing risks": 8,
+      "instrumental variable / Mendelian randomization": 11,
       "TMLE": 8,
+      "survival / Cox / competing risks": 8,
       "fixed-effects": 7,
       "multiple imputation": 7,
       "IPTW": 5,
@@ -102,11 +106,11 @@
     },
     "section_shares": {
       "abstract": {
-        "detected": 35,
+        "detected": 37,
         "median_body_percent": 2.42
       },
       "intro": {
-        "detected": 31,
+        "detected": 33,
         "median_body_percent": 9.84
       },
       "methods": {
@@ -118,30 +122,25 @@
         "median_body_percent": 7.09
       },
       "discussion": {
-        "detected": 22,
-        "median_body_percent": 10.17
+        "detected": 24,
+        "median_body_percent": 11.6
       },
       "limitations": {
         "detected": 2,
         "median_body_percent": 4.45
       },
       "conclusions": {
-        "detected": 13,
-        "median_body_percent": 3.61
+        "detected": 14,
+        "median_body_percent": 3.23
       }
     },
     "excluding_probable_supplements": {
-      "n": 35,
       "year_distribution": {
-        "2024": 19,
+        "2024": 20,
         "2025": 12,
-        "2026": 4
+        "2026": 5
       },
-      "quartiles": {
-        "Q1": 32,
-        "Q2": 3
-      },
-      "median_body_words": 8249,
+      "median_body_words": 8133,
       "top_journals": {
         "Statistics in Medicine": 9,
         "Statistical Methods in Medical Research": 6,
@@ -155,45 +154,21 @@
         "European Journal of Epidemiology": 1,
         "BMC Medicine": 1,
         "Biometrika": 1,
-        "International Journal of Epidemiology": 1
+        "International Journal of Epidemiology": 1,
+        "Annual Review of Public Health": 1,
+        "Social Science & Medicine": 1
       },
       "review_subtypes": {
-        "methodological_tutorial_or_framework": 34,
+        "methodological_tutorial_or_framework": 36,
         "scoping_review": 1
-      },
-      "reporting_guidelines": {
-        "PRISMA": 3,
-        "CONSORT": 1,
-        "PRISMA-ScR": 1
-      },
-      "biostat_epi_methods": {
-        "DAG": 20,
-        "Bayesian": 15,
-        "g-computation / g-formula": 14,
-        "sensitivity analysis": 13,
-        "propensity score": 12,
-        "instrumental variable / Mendelian randomization": 11,
-        "random-effects": 11,
-        "survival / Cox / competing risks": 8,
-        "TMLE": 8,
-        "fixed-effects": 7,
-        "multiple imputation": 7,
-        "IPTW": 5,
-        "target trial": 4,
-        "negative control": 4,
-        "I-squared / I2": 3,
-        "tau-squared": 2,
-        "meta-regression": 1,
-        "Egger": 1,
-        "difference-in-differences": 1
       },
       "section_shares": {
         "abstract": {
-          "detected": 35,
+          "detected": 37,
           "median_body_percent": 2.42
         },
         "intro": {
-          "detected": 31,
+          "detected": 33,
           "median_body_percent": 9.84
         },
         "methods": {
@@ -205,24 +180,55 @@
           "median_body_percent": 7.09
         },
         "discussion": {
-          "detected": 22,
-          "median_body_percent": 10.17
+          "detected": 24,
+          "median_body_percent": 11.6
         },
         "limitations": {
           "detected": 2,
           "median_body_percent": 4.45
         },
         "conclusions": {
-          "detected": 13,
-          "median_body_percent": 3.61
+          "detected": 14,
+          "median_body_percent": 3.23
         }
-      }
+      },
+      "quartiles": {
+        "Q1": 34,
+        "Q2": 3
+      },
+      "reporting_guidelines": {
+        "PRISMA": 3,
+        "PRISMA-ScR": 1,
+        "CONSORT": 1
+      },
+      "biostat_epi_methods": {
+        "DAG": 20,
+        "Bayesian": 15,
+        "g-computation / g-formula": 14,
+        "sensitivity analysis": 13,
+        "propensity score": 12,
+        "random-effects": 11,
+        "instrumental variable / Mendelian randomization": 11,
+        "TMLE": 8,
+        "survival / Cox / competing risks": 8,
+        "fixed-effects": 7,
+        "multiple imputation": 7,
+        "IPTW": 5,
+        "target trial": 4,
+        "negative control": 4,
+        "I-squared / I2": 3,
+        "tau-squared": 2,
+        "meta-regression": 1,
+        "Egger": 1,
+        "difference-in-differences": 1
+      },
+      "n": 37
     },
     "probable_supplement_ids": [],
     "measurement_note": "Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation."
   },
-  "interpretive_summary": "An intervention history, an identifying argument and an estimator answer different questions. The breastfeeding example in EPB-001 makes the first distinction concrete. The external controls in EPB-022 show what must be justified before additional observations can improve precision. Only eight of 35 records have a detected methods section, so the sequence of inferential decisions is a more useful drafting guide than a fixed section length.",
-  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Flagged records contribute to descriptive counts only. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
+  "interpretive_summary": "An intervention history, an identifying argument and an estimator answer different questions. The breastfeeding example in EPB-001 makes the first distinction concrete. The external controls in EPB-022 show what must be justified before additional observations can improve precision. Only 8 of 37 records have a detected methods section, so the sequence of inferential decisions is a more useful drafting guide than a fixed section length.",
+  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
   "dimensions": {
     "topic_entry_and_gap_framing": {
       "comparative_reading": "The gap can concern the definition of adherence (EPB-001), the combination of two procedures (EPB-012) or the strength of an identifying restriction (EPB-030). A useful final introductory sentence names which of these problems remains open.",
@@ -1039,6 +1045,22 @@
         "fixed-effects",
         "I-squared / I2"
       ]
+    },
+    {
+      "corpus_id": "EPB-259",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Policing as a Structural Determinant of Health\".",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 5045,
+      "method_signals": []
+    },
+    {
+      "corpus_id": "EPB-260",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Eviction as a community health exposure\".",
+      "detected_subtype": "methodological_tutorial_or_framework",
+      "body_words": 6569,
+      "method_signals": []
     }
   ]
 }

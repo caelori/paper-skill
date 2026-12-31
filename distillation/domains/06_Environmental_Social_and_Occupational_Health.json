@@ -1,8 +1,8 @@
 {
   "domain": "06_Environmental_Social_and_Occupational_Health",
   "title": "Environmental, Social and Occupational Health",
-  "paper_count": 35,
-  "primary_non_supplement_count": 35,
+  "paper_count": 37,
+  "primary_non_supplement_count": 37,
   "provenance": "gpt-6.3-astra",
   "audit_status": "VERIFIED",
   "audited_by": "gpt-6.3-astra",
@@ -41,23 +41,25 @@
     "EPB-217",
     "EPB-218",
     "EPB-219",
-    "EPB-220"
+    "EPB-220",
+    "EPB-269",
+    "EPB-270"
   ],
   "probable_supplement_ids": [],
   "quantitative_profile": {
     "year_distribution": {
-      "2024": 22,
+      "2024": 24,
       "2025": 10,
       "2026": 3
     },
     "quartile_split": {
-      "Q1": 33,
+      "Q1": 35,
       "Q2": 2
     },
     "median_body_words": 10115,
     "top_journals": {
-      "Environmental Health Perspectives": 8,
-      "Environmental Health": 7,
+      "Environmental Health Perspectives": 9,
+      "Environmental Health": 8,
       "Journal of Exposure Science & Environmental Epidemiology": 5,
       "The Lancet Public Health": 3,
       "The Lancet Global Health": 3,
@@ -72,7 +74,7 @@
       "Journal of Epidemiology and Community Health": 1
     },
     "review_subtypes": {
-      "narrative_or_commission_review": 22,
+      "narrative_or_commission_review": 24,
       "scoping_review": 6,
       "systematic_review_meta_analysis": 3,
       "methodological_tutorial_or_framework": 3,
@@ -82,33 +84,35 @@
       "PRISMA": 11,
       "PRISMA-ScR": 6,
       "NOS": 2,
-      "RoB 2": 1,
       "GRADE": 1,
+      "RoB 2": 1,
       "ROBINS-I": 1,
       "SWiM": 1
     },
     "biostat_epi_methods": {
-      "Bayesian": 6,
       "random-effects": 6,
+      "Bayesian": 6,
       "sensitivity analysis": 6,
-      "meta-regression": 2,
       "fixed-effects": 2,
+      "meta-regression": 2,
       "difference-in-differences": 2,
-      "DAG": 1,
+      "I-squared / I2": 1,
       "tau-squared": 1,
+      "prediction interval": 1,
+      "DAG": 1,
       "g-computation / g-formula": 1,
       "instrumental variable / Mendelian randomization": 1,
-      "I-squared / I2": 1,
-      "prediction interval": 1
+      "survival / Cox / competing risks": 1,
+      "negative control": 1
     },
     "section_shares": {
       "abstract": {
-        "detected": 35,
-        "median_body_percent": 3.64
+        "detected": 37,
+        "median_body_percent": 3.36
       },
       "intro": {
-        "detected": 33,
-        "median_body_percent": 7.94
+        "detected": 35,
+        "median_body_percent": 7.95
       },
       "methods": {
         "detected": 18,
@@ -122,25 +126,25 @@
         "detected": 19,
         "median_body_percent": 20.21
       },
+      "limitations": {
+        "detected": 6,
+        "median_body_percent": 2.34
+      },
       "conclusions": {
-        "detected": 24,
+        "detected": 26,
         "median_body_percent": 1.61
       }
     },
     "primary_only": {
       "year_distribution": {
-        "2024": 22,
+        "2024": 24,
         "2025": 10,
         "2026": 3
       },
-      "quartile_split": {
-        "Q1": 33,
-        "Q2": 2
-      },
       "median_body_words": 10115,
       "top_journals": {
-        "Environmental Health Perspectives": 8,
-        "Environmental Health": 7,
+        "Environmental Health Perspectives": 9,
+        "Environmental Health": 8,
         "Journal of Exposure Science & Environmental Epidemiology": 5,
         "The Lancet Public Health": 3,
         "The Lancet Global Health": 3,
@@ -155,43 +159,20 @@
         "Journal of Epidemiology and Community Health": 1
       },
       "review_subtypes": {
-        "narrative_or_commission_review": 22,
+        "narrative_or_commission_review": 24,
         "scoping_review": 6,
         "systematic_review_meta_analysis": 3,
         "methodological_tutorial_or_framework": 3,
         "umbrella_review": 1
       },
-      "reporting_guidelines": {
-        "PRISMA": 11,
-        "PRISMA-ScR": 6,
-        "NOS": 2,
-        "RoB 2": 1,
-        "GRADE": 1,
-        "ROBINS-I": 1,
-        "SWiM": 1
-      },
-      "biostat_epi_methods": {
-        "Bayesian": 6,
-        "random-effects": 6,
-        "sensitivity analysis": 6,
-        "meta-regression": 2,
-        "fixed-effects": 2,
-        "difference-in-differences": 2,
-        "DAG": 1,
-        "tau-squared": 1,
-        "g-computation / g-formula": 1,
-        "instrumental variable / Mendelian randomization": 1,
-        "I-squared / I2": 1,
-        "prediction interval": 1
-      },
       "section_shares": {
         "abstract": {
-          "detected": 35,
-          "median_body_percent": 3.64
+          "detected": 37,
+          "median_body_percent": 3.36
         },
         "intro": {
-          "detected": 33,
-          "median_body_percent": 7.94
+          "detected": 35,
+          "median_body_percent": 7.95
         },
         "methods": {
           "detected": 18,
@@ -205,10 +186,43 @@
           "detected": 19,
           "median_body_percent": 20.21
         },
+        "limitations": {
+          "detected": 6,
+          "median_body_percent": 2.34
+        },
         "conclusions": {
-          "detected": 24,
+          "detected": 26,
           "median_body_percent": 1.61
         }
+      },
+      "quartile_split": {
+        "Q1": 35,
+        "Q2": 2
+      },
+      "reporting_guidelines": {
+        "PRISMA": 11,
+        "PRISMA-ScR": 6,
+        "NOS": 2,
+        "GRADE": 1,
+        "RoB 2": 1,
+        "ROBINS-I": 1,
+        "SWiM": 1
+      },
+      "biostat_epi_methods": {
+        "random-effects": 6,
+        "Bayesian": 6,
+        "sensitivity analysis": 6,
+        "fixed-effects": 2,
+        "meta-regression": 2,
+        "difference-in-differences": 2,
+        "I-squared / I2": 1,
+        "tau-squared": 1,
+        "prediction interval": 1,
+        "DAG": 1,
+        "g-computation / g-formula": 1,
+        "instrumental variable / Mendelian randomization": 1,
+        "survival / Cox / competing risks": 1,
+        "negative control": 1
       }
     },
     "measurement_note": "Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use."
@@ -726,6 +740,18 @@
       "doi": "10.1186/s12940-024-01069-z",
       "evidence_basis": "Digest",
       "analytical_focus": "Compare how rating systems translate bias judgements into certainty."
+    },
+    {
+      "corpus_id": "EPB-269",
+      "doi": "10.1186/s12940-024-01090-2",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Microbial pesticides - challenges and future perspectives for testing and safety assessment with respect to human health\"."
+    },
+    {
+      "corpus_id": "EPB-270",
+      "doi": "10.1289/ehp13878",
+      "evidence_basis": "Indexed title",
+      "analytical_focus": "Identify the population, the evidence base and the limits of inference in \"Reducing Transmission of Airborne Respiratory Pathogens: A New Beginning as the COVID-19 Emergency Ends\"."
     }
   ]
 }

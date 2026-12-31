@@ -1,8 +1,8 @@
 {
   "domain": "03_Evidence_Synthesis_Meta_Analysis_and_Reporting",
   "title": "Evidence Synthesis, Meta-Analysis and Reporting",
-  "paper_count": 38,
-  "primary_non_supplement_count": 25,
+  "paper_count": 42,
+  "primary_non_supplement_count": 42,
   "provenance": "gpt-6.3-astra",
   "audit_status": "VERIFIED",
   "audited_by": "gpt-6.3-astra",
@@ -44,208 +44,212 @@
     "EPB-108",
     "EPB-109",
     "EPB-110",
-    "EPB-111"
+    "EPB-111",
+    "EPB-261",
+    "EPB-262",
+    "EPB-263",
+    "EPB-264"
   ],
   "quantitative_profile": {
-    "n": 38,
+    "n": 42,
     "year_distribution": {
-      "2024": 23,
-      "2025": 14,
+      "2024": 30,
+      "2025": 11,
       "2026": 1
     },
     "quartiles": {
-      "Q1": 38
+      "Q1": 40,
+      "Q2": 2
     },
-    "median_body_words": 7355.5,
+    "median_body_words": 7708.0,
     "top_journals": {
+      "BMJ": 9,
       "Journal of Medical Internet Research": 9,
-      "JAMA Network Open": 9,
       "npj Digital Medicine": 5,
-      "BMJ": 4,
+      "Clinical Infectious Diseases": 2,
+      "International Journal of Behavioral Nutrition and Physical Activity": 2,
+      "BMC Public Health": 2,
       "BMC Medicine": 2,
-      "The Lancet Public Health": 2,
-      "International Journal of Behavioral Nutrition and Physical Activity": 1,
+      "Journal of Global Health": 2,
+      "PLOS Medicine": 1,
       "BMJ Global Health": 1,
+      "JAMA Network Open": 1,
       "BMC Medical Research Methodology": 1,
       "American Journal of Epidemiology": 1,
-      "Clinical Infectious Diseases": 1,
+      "The Lancet Public Health": 1,
+      "The Lancet Infectious Diseases": 1,
       "Implementation Science": 1,
       "PLOS Neglected Tropical Diseases": 1
     },
     "review_subtypes": {
-      "systematic_review_meta_analysis": 28,
+      "systematic_review_meta_analysis": 31,
       "umbrella_review": 5,
-      "network_meta_analysis": 3,
+      "network_meta_analysis": 4,
       "methodological_tutorial_or_framework": 2
     },
     "reporting_guidelines": {
-      "PRISMA": 25,
-      "GRADE": 8,
-      "RoB 2": 8,
-      "NOS": 5,
+      "PRISMA": 36,
+      "GRADE": 11,
+      "RoB 2": 10,
       "AMSTAR": 5,
       "ROBINS-I": 4,
-      "CONSORT": 3,
+      "NOS": 3,
       "QUADAS-2": 3,
-      "PROBAST": 1,
+      "CONSORT": 2,
+      "PRISMA-NMA": 1,
       "PRISMA-ScR": 1,
-      "PRISMA-NMA": 1
+      "STROBE": 1,
+      "PROBAST": 1
     },
     "biostat_epi_methods": {
-      "funnel plot": 23,
-      "random-effects": 20,
-      "I-squared / I2": 19,
-      "meta-regression": 17,
-      "sensitivity analysis": 16,
-      "Egger": 10,
-      "prediction interval": 7,
-      "fixed-effects": 4,
-      "tau-squared": 4,
+      "random-effects": 27,
+      "funnel plot": 27,
+      "I-squared / I2": 21,
+      "sensitivity analysis": 21,
+      "meta-regression": 18,
+      "Egger": 18,
+      "prediction interval": 9,
+      "fixed-effects": 7,
+      "tau-squared": 6,
       "Bayesian": 3,
-      "interrupted time series": 1,
-      "target trial": 1,
+      "DAG": 2,
       "propensity score": 1,
       "instrumental variable / Mendelian randomization": 1,
-      "DAG": 1
+      "survival / Cox / competing risks": 1
     },
     "section_shares": {
       "abstract": {
-        "detected": 25,
-        "median_body_percent": 4.84
+        "detected": 38,
+        "median_body_percent": 5.02
       },
       "intro": {
-        "detected": 19,
-        "median_body_percent": 7.42
+        "detected": 29,
+        "median_body_percent": 7.06
       },
       "methods": {
-        "detected": 26,
-        "median_body_percent": 16.35
+        "detected": 37,
+        "median_body_percent": 15.87
       },
       "results": {
-        "detected": 23,
-        "median_body_percent": 34.57
+        "detected": 35,
+        "median_body_percent": 35.73
       },
       "discussion": {
-        "detected": 23,
-        "median_body_percent": 16.18
+        "detected": 36,
+        "median_body_percent": 15.83
       },
       "limitations": {
-        "detected": 15,
-        "median_body_percent": 4.08
+        "detected": 23,
+        "median_body_percent": 3.88
       },
       "conclusions": {
-        "detected": 19,
-        "median_body_percent": 1.45
+        "detected": 30,
+        "median_body_percent": 1.49
       }
     },
     "excluding_probable_supplements": {
-      "n": 25,
       "year_distribution": {
-        "2024": 16,
-        "2025": 9
+        "2024": 30,
+        "2025": 11,
+        "2026": 1
       },
-      "quartiles": {
-        "Q1": 25
-      },
-      "median_body_words": 6788,
+      "median_body_words": 7708.0,
       "top_journals": {
+        "BMJ": 9,
         "Journal of Medical Internet Research": 9,
         "npj Digital Medicine": 5,
+        "Clinical Infectious Diseases": 2,
+        "International Journal of Behavioral Nutrition and Physical Activity": 2,
+        "BMC Public Health": 2,
         "BMC Medicine": 2,
-        "International Journal of Behavioral Nutrition and Physical Activity": 1,
+        "Journal of Global Health": 2,
+        "PLOS Medicine": 1,
         "BMJ Global Health": 1,
-        "BMJ": 1,
+        "JAMA Network Open": 1,
         "BMC Medical Research Methodology": 1,
         "American Journal of Epidemiology": 1,
         "The Lancet Public Health": 1,
-        "Clinical Infectious Diseases": 1,
+        "The Lancet Infectious Diseases": 1,
         "Implementation Science": 1,
         "PLOS Neglected Tropical Diseases": 1
       },
       "review_subtypes": {
-        "systematic_review_meta_analysis": 17,
-        "umbrella_review": 4,
-        "methodological_tutorial_or_framework": 2,
-        "network_meta_analysis": 2
-      },
-      "reporting_guidelines": {
-        "PRISMA": 23,
-        "GRADE": 5,
-        "RoB 2": 5,
-        "AMSTAR": 4,
-        "ROBINS-I": 3,
-        "QUADAS-2": 3,
-        "CONSORT": 2,
-        "PROBAST": 1,
-        "PRISMA-ScR": 1,
-        "PRISMA-NMA": 1,
-        "NOS": 1
-      },
-      "biostat_epi_methods": {
-        "random-effects": 16,
-        "funnel plot": 15,
-        "I-squared / I2": 11,
-        "meta-regression": 10,
-        "Egger": 9,
-        "sensitivity analysis": 8,
-        "prediction interval": 5,
-        "fixed-effects": 3,
-        "tau-squared": 3,
-        "Bayesian": 2,
-        "propensity score": 1,
-        "instrumental variable / Mendelian randomization": 1,
-        "DAG": 1
+        "systematic_review_meta_analysis": 31,
+        "umbrella_review": 5,
+        "network_meta_analysis": 4,
+        "methodological_tutorial_or_framework": 2
       },
       "section_shares": {
         "abstract": {
-          "detected": 25,
-          "median_body_percent": 4.84
+          "detected": 38,
+          "median_body_percent": 5.02
         },
         "intro": {
-          "detected": 19,
-          "median_body_percent": 7.42
+          "detected": 29,
+          "median_body_percent": 7.06
         },
         "methods": {
-          "detected": 23,
-          "median_body_percent": 15.94
+          "detected": 37,
+          "median_body_percent": 15.87
         },
         "results": {
-          "detected": 23,
-          "median_body_percent": 34.57
+          "detected": 35,
+          "median_body_percent": 35.73
         },
         "discussion": {
-          "detected": 23,
-          "median_body_percent": 16.18
+          "detected": 36,
+          "median_body_percent": 15.83
         },
         "limitations": {
-          "detected": 15,
-          "median_body_percent": 4.08
+          "detected": 23,
+          "median_body_percent": 3.88
         },
         "conclusions": {
-          "detected": 19,
-          "median_body_percent": 1.45
+          "detected": 30,
+          "median_body_percent": 1.49
         }
-      }
+      },
+      "quartiles": {
+        "Q1": 40,
+        "Q2": 2
+      },
+      "reporting_guidelines": {
+        "PRISMA": 36,
+        "GRADE": 11,
+        "RoB 2": 10,
+        "AMSTAR": 5,
+        "ROBINS-I": 4,
+        "NOS": 3,
+        "QUADAS-2": 3,
+        "CONSORT": 2,
+        "PRISMA-NMA": 1,
+        "PRISMA-ScR": 1,
+        "STROBE": 1,
+        "PROBAST": 1
+      },
+      "biostat_epi_methods": {
+        "random-effects": 27,
+        "funnel plot": 27,
+        "I-squared / I2": 21,
+        "sensitivity analysis": 21,
+        "meta-regression": 18,
+        "Egger": 18,
+        "prediction interval": 9,
+        "fixed-effects": 7,
+        "tau-squared": 6,
+        "Bayesian": 3,
+        "DAG": 2,
+        "propensity score": 1,
+        "instrumental variable / Mendelian randomization": 1,
+        "survival / Cox / competing risks": 1
+      },
+      "n": 42
     },
-    "probable_supplement_ids": [
-      "EPB-074",
-      "EPB-076",
-      "EPB-077",
-      "EPB-080",
-      "EPB-082",
-      "EPB-087",
-      "EPB-089",
-      "EPB-091",
-      "EPB-095",
-      "EPB-098",
-      "EPB-103",
-      "EPB-106",
-      "EPB-109"
-    ],
+    "probable_supplement_ids": [],
     "measurement_note": "Counts describe digest classifications and textual mentions. They do not establish study design, guideline compliance or implementation. Section percentages are medians conditional on heading detection and do not sum to a prescribed allocation."
   },
   "interpretive_summary": "Follow the evidence from records to studies, comparisons and judgements about certainty. In EPB-090, the network diagram describes the volume of evidence while CINeMA qualifies confidence in specific comparisons. In EPB-102, the same primary study can recur across reviews. Counting reviews therefore cannot establish independent corroboration.",
-  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Flagged records contribute to descriptive counts only. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
+  "evidence_scope": "The reading questions are editorial prompts derived from the digests. Exemplar observations paraphrase the converted articles. Source anchors are short search strings with formatting normalised. Templates are original adaptations. The pitfalls are editorial cautions, not measured error frequencies.",
   "dimensions": {
     "topic_entry_and_gap_framing": {
       "comparative_reading": "EPB-090 asks which exercise to prescribe, whereas EPB-101 asks how much morbidity services may face. A comparison network suits the first question. Condition-specific prevalence and dispersion address the second.",
@@ -650,15 +654,15 @@
   "paper_reading_guide": [
     {
       "corpus_id": "EPB-074",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check the time origin for weight regain.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Weight regain after cessation of medication for weight management: systematic review and meta-analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 5341,
+      "body_words": 7632,
       "method_signals": [
         "meta-regression",
         "funnel plot",
-        "sensitivity analysis",
-        "interrupted time series"
+        "Egger",
+        "sensitivity analysis"
       ]
     },
     {
@@ -671,20 +675,31 @@
     },
     {
       "corpus_id": "EPB-076",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check the criteria for rating chatbot advice.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Audit and Feedback Interventions for Antibiotic Prescribing in Primary Care: A Systematic Review and Meta-analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 3964,
-      "method_signals": []
+      "body_words": 4860,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "funnel plot",
+        "Egger",
+        "sensitivity analysis"
+      ]
     },
     {
       "corpus_id": "EPB-077",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check diagnostic thresholds for depression and anxiety.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Efficacy and safety of passive immunotherapies targeting amyloid beta in Alzheimer's disease: A systematic review and meta-analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 19423,
+      "body_words": 13318,
       "method_signals": [
-        "I-squared / I2",
+        "random-effects",
+        "fixed-effects",
+        "prediction interval",
+        "meta-regression",
+        "funnel plot",
+        "Egger",
         "sensitivity analysis"
       ]
     },
@@ -717,21 +732,11 @@
     },
     {
       "corpus_id": "EPB-080",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check component coding against intervention arms.",
-      "detected_subtype": "network_meta_analysis",
-      "body_words": 53451,
-      "method_signals": [
-        "random-effects",
-        "I-squared / I2",
-        "tau-squared",
-        "prediction interval",
-        "meta-regression",
-        "funnel plot",
-        "target trial",
-        "Bayesian",
-        "sensitivity analysis"
-      ]
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Physical activity and mental health: a systematic review and best-evidence synthesis of mediation and moderation studies\".",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 8134,
+      "method_signals": []
     },
     {
       "corpus_id": "EPB-081",
@@ -743,12 +748,17 @@
     },
     {
       "corpus_id": "EPB-082",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check the dose scale used for screen exposure.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Estimating the global prevalence of chronic obstructive pulmonary disease (COPD): a systematic review and meta-analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 4312,
+      "body_words": 7545,
       "method_signals": [
+        "random-effects",
+        "fixed-effects",
+        "I-squared / I2",
+        "meta-regression",
         "funnel plot",
+        "Egger",
         "sensitivity analysis"
       ]
     },
@@ -814,16 +824,11 @@
     },
     {
       "corpus_id": "EPB-087",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check comparator definitions across exercise regimens.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Interventions for the management of long covid (post-covid condition): living systematic review\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 8840,
-      "method_signals": [
-        "random-effects",
-        "I-squared / I2",
-        "meta-regression",
-        "funnel plot"
-      ]
+      "body_words": 22387,
+      "method_signals": []
     },
     {
       "corpus_id": "EPB-088",
@@ -842,14 +847,16 @@
     },
     {
       "corpus_id": "EPB-089",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check whether exposure reviews share primary cohorts.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Ultra-processed food exposure and adverse health outcomes: umbrella review of epidemiological meta-analyses\".",
       "detected_subtype": "umbrella_review",
-      "body_words": 5063,
+      "body_words": 9834,
       "method_signals": [
+        "random-effects",
         "I-squared / I2",
         "prediction interval",
-        "meta-regression"
+        "Egger",
+        "sensitivity analysis"
       ]
     },
     {
@@ -869,13 +876,16 @@
     },
     {
       "corpus_id": "EPB-091",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check whether burnout and safety share a reporting source.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Post-COVID syndrome prevalence: a systematic review and meta-analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 19568,
+      "body_words": 7713,
       "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "tau-squared",
         "funnel plot",
-        "sensitivity analysis"
+        "Egger"
       ]
     },
     {
@@ -908,11 +918,14 @@
     },
     {
       "corpus_id": "EPB-095",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check how discharge and readmission windows are defined.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Red Flag Signs and Symptoms for Patients With Early-Onset Colorectal Cancer: A Systematic Review and Meta-Analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 3562,
-      "method_signals": []
+      "body_words": 8674,
+      "method_signals": [
+        "random-effects",
+        "meta-regression"
+      ]
     },
     {
       "corpus_id": "EPB-096",
@@ -938,14 +951,17 @@
     },
     {
       "corpus_id": "EPB-098",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check temporality between physical activity and cognitive decline.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Efficacy of psilocybin for treating symptoms of depression: systematic review and meta-analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 10391,
+      "body_words": 10016,
       "method_signals": [
+        "random-effects",
         "I-squared / I2",
+        "prediction interval",
         "meta-regression",
         "funnel plot",
+        "Egger",
         "sensitivity analysis"
       ]
     },
@@ -999,15 +1015,16 @@
     },
     {
       "corpus_id": "EPB-103",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check the educational exposure increment.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Global incidence and risk factors for glaucoma: A systematic review and meta-analysis of prospective studies\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 7073,
+      "body_words": 6119,
       "method_signals": [
         "random-effects",
         "I-squared / I2",
         "meta-regression",
         "funnel plot",
+        "Egger",
         "sensitivity analysis"
       ]
     },
@@ -1033,17 +1050,14 @@
     },
     {
       "corpus_id": "EPB-106",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check dose units across exercise interventions.",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Effect of primaquine dose on the risk of recurrence in patients with uncomplicated Plasmodium vivax: a systematic review and individual patient data meta-analysis\".",
       "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 22240,
+      "body_words": 9349,
       "method_signals": [
-        "random-effects",
-        "fixed-effects",
-        "I-squared / I2",
-        "meta-regression",
-        "funnel plot",
-        "Egger"
+        "DAG",
+        "survival / Cox / competing risks",
+        "sensitivity analysis"
       ]
     },
     {
@@ -1076,12 +1090,19 @@
     },
     {
       "corpus_id": "EPB-109",
-      "role": "Descriptive counts only",
-      "reading_prompt": "Check how study populations were classified.",
-      "detected_subtype": "systematic_review_meta_analysis",
-      "body_words": 11090,
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Comparative effects of drug interventions for the acute management of migraine episodes in adults: systematic review and network meta-analysis\".",
+      "detected_subtype": "network_meta_analysis",
+      "body_words": 101661,
       "method_signals": [
+        "random-effects",
+        "fixed-effects",
         "I-squared / I2",
+        "tau-squared",
+        "prediction interval",
+        "meta-regression",
+        "funnel plot",
+        "Bayesian",
         "sensitivity analysis"
       ]
     },
@@ -1107,6 +1128,59 @@
         "random-effects",
         "I-squared / I2",
         "funnel plot"
+      ]
+    },
+    {
+      "corpus_id": "EPB-261",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Higher cardiovascular disease risks in people living with HIV: A systematic review and meta-analysis\".",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 6563,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-262",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Community based complex interventions to sustain independence in older people: systematic review and network meta-analysis\".",
+      "detected_subtype": "network_meta_analysis",
+      "body_words": 99075,
+      "method_signals": [
+        "fixed-effects",
+        "I-squared / I2",
+        "meta-regression",
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-263",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Suicide rates among physicians compared with the general population in studies from 20 countries: gender stratified systematic review and meta-analysis\".",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 4609,
+      "method_signals": [
+        "funnel plot",
+        "sensitivity analysis"
+      ]
+    },
+    {
+      "corpus_id": "EPB-264",
+      "role": "Primary corpus",
+      "reading_prompt": "Identify the population, the evidence base and the limits of inference in \"Effectiveness of behavioural interventions with motivational interviewing on physical activity outcomes in adults: systematic review and meta-analysis\".",
+      "detected_subtype": "systematic_review_meta_analysis",
+      "body_words": 7886,
+      "method_signals": [
+        "random-effects",
+        "I-squared / I2",
+        "tau-squared",
+        "funnel plot",
+        "Egger",
+        "sensitivity analysis"
       ]
     }
   ]

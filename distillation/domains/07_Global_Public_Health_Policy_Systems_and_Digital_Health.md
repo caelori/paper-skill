@@ -4,21 +4,19 @@ The unit of evidence determines the policy claim. EPB-235 counts features of def
 
 ## Corpus and evidence base
 
-38 indexed records · 37 primary records · seven manuscripts examined in depth
+40 indexed records, 40 primary records, zero probable supplements and seven manuscripts examined in depth
 
 | Measure | Distribution |
 |---|---|
-| Publication years | 2024 (21), 2025 (17) |
-| Journal quartiles | Q1 (32), Q2 (6) |
-| Median extracted body length | 7,771.5 words overall and 7,765 in primary records |
-| Leading journals | Frontiers in Public Health (6), The Lancet Digital Health (4), International Journal for Equity in Health (4), Implementation Science (4), The Lancet Public Health (3) |
-| Inferred review types | narrative or commission review (24), scoping review (7), systematic review meta analysis (5), methodological tutorial or framework (2) |
-| Reporting and appraisal terms | PRISMA (14), PRISMA-ScR (4), ROBINS-I (1), STROBE (1) |
-| Statistical and epidemiological terms | sensitivity analysis (5), Bayesian (4), meta-regression (4), random-effects (3), fixed-effects (2), survival / Cox / competing risks (1) |
+| Publication years | 2024 (23), 2025 (17) |
+| Journal quartiles | Q1 (34), Q2 (6) |
+| Median extracted body length | 7,771.5 words |
+| Leading journals | Frontiers in Public Health (6), International Journal for Equity in Health (4), BMJ Global Health (4), Implementation Science (4), The Lancet Public Health (3) |
+| Inferred review types | narrative or commission review (25), scoping review (8), systematic review meta analysis (5), methodological tutorial or framework (2) |
+| Reporting and appraisal terms | PRISMA (14), PRISMA-ScR (4), STROBE (1), ROBINS-I (1), PROBAST (1), TRIPOD (1) |
+| Statistical and epidemiological terms | sensitivity analysis (6), meta-regression (4), Bayesian (4), random-effects (3), fixed-effects (2), propensity score (1) |
 
 Counts include all indexed records unless restricted to the primary subset. Body words include extracted front matter, captions and tables. Section medians condition on heading detection and need not sum to 100%. Subtypes are heuristic. Guideline, appraisal and method counts indicate textual mentions per record, including overlapping categories. They do not establish adherence or use.
-
-The probable supplement EPB-231 contributes to overall counts only and was excluded from exemplar selection.
 
 ## Building the review
 
@@ -26,12 +24,13 @@ For a policy review, define the institution, classify its functions and identify
 
 | Detected section in primary records | Records | Median share of body words |
 |---|---:|---:|
-| Abstract | 36 | 3.63% |
-| Introduction | 34 | 8.23% |
-| Methods | 24 | 11.07% |
-| Results | 19 | 39.63% |
-| Discussion | 20 | 16.71% |
-| Conclusions | 27 | 3.45% |
+| Abstract | 39 | 3.73% |
+| Introduction | 36 | 8.23% |
+| Methods | 26 | 9.76% |
+| Results | 20 | 37.84% |
+| Discussion | 22 | 19.19% |
+| Limitations | 9 | 2.43% |
+| Conclusions | 28 | 3.43% |
 
 The proportions describe extracted text, including tables and front matter. Sparse heading detection makes them unsuitable as fixed writing targets. The sentence frames below are adaptations. All manuscript observations are paraphrases.
 
